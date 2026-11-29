@@ -16,7 +16,7 @@
   "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin66/images/sona_splash_uncentered_66.jpg",
   "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin66/images/sona_splash_tile_66.jpg",
   "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin66/images/sona_splash_centered_66.jpg",
-  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/37/37066.png",
+  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin66/chromapreview.chromaassetmigration.png",
   "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin66/sonaloadscreen_66.jpg",
   "loadingSpecialEditionPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin66/sonaloadscreen_66_le.jpg",
   "roit": {
@@ -28,6 +28,7 @@
   },
   "tencentPrice": 8900,
   "icon": "6914",
+  "emote": null,
   "tencent": {
     "price": 8900,
     "priceType": "直售",
@@ -58,7 +59,7 @@
           "price": "",
           "priceUnit": ""
         },
-        "ExquisitePath": "https://www.ghostoact.com/static/arts/img/chroma/ayhxalxoaz3tfhxtoi1hg2pakjzed0s6.jpg"
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-1e705def-72e0-43e7-8624-2a4b61e826f4.jpg"
       },
       "roit": {
         "price": 290,
@@ -67,9 +68,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "莲华温泉 娑娜 流火",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/37/37067.png",
+      "riotName": "Spirit Blossom Springs Sona (Ruby)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin67/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -87,7 +95,7 @@
       "id": 37068,
       "name": "莲华温泉 娑娜 雁来",
       "sortName": "雁来",
-      "colorName": "黄色",
+      "colorName": "金黄",
       "tencent": {
         "price": 0,
         "priceType": "臻彩",
@@ -103,7 +111,7 @@
           "price": "",
           "priceUnit": ""
         },
-        "ExquisitePath": "https://www.ghostoact.com/static/arts/img/chroma/a45bm8yc3jf41oskdgmwa81tpeiu2wey.jpg"
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-696f2def-b0cc-457e-8d03-74919e5e8abe.jpg"
       },
       "roit": {
         "price": 290,
@@ -112,9 +120,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "莲华温泉 娑娜 雁来",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/37/37068.png",
+      "riotName": "Spirit Blossom Springs Sona (Catseye)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin68/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -156,9 +171,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "莲华温泉 娑娜 云开",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/37/37069.png",
+      "riotName": "Spirit Blossom Springs Sona (Emerald)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin69/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -176,7 +198,7 @@
       "id": 37070,
       "name": "莲华温泉 娑娜 风起",
       "sortName": "风起",
-      "colorName": "青色",
+      "colorName": "青绿色",
       "tencent": {
         "price": 0,
         "priceType": "暂无",
@@ -200,9 +222,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "莲华温泉 娑娜 风起",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/37/37070.png",
+      "riotName": "Spirit Blossom Springs Sona (Turquoise)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin70/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -220,10 +249,10 @@
       "id": 37071,
       "name": "莲华温泉 娑娜 星回",
       "sortName": "星回",
-      "colorName": "紫色",
+      "colorName": "深紫",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -235,7 +264,8 @@
           "activityTitle": "",
           "price": "",
           "priceUnit": ""
-        }
+        },
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-ebd09866-f79c-40be-9ad4-d99b94860a27.jpg"
       },
       "roit": {
         "price": 290,
@@ -244,9 +274,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "莲华温泉 娑娜 星回",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/37/37071.png",
+      "riotName": "Spirit Blossom Springs Sona (Tanzanite)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin71/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -264,10 +301,10 @@
       "id": 37072,
       "name": "莲华温泉 娑娜 朝花",
       "sortName": "朝花",
-      "colorName": "白色",
+      "colorName": "珍珠白",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -279,7 +316,8 @@
           "activityTitle": "",
           "price": "",
           "priceUnit": ""
-        }
+        },
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-67ff0d89-d950-4000-980c-6c6a233ebce7.jpg"
       },
       "roit": {
         "price": 290,
@@ -288,9 +326,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "莲华温泉 娑娜 朝花",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/37/37072.png",
+      "riotName": "Spirit Blossom Springs Sona (Pearl)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin72/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -308,7 +353,7 @@
       "id": 37073,
       "name": "莲华温泉 娑娜 月升",
       "sortName": "月升",
-      "colorName": "黑色",
+      "colorName": "黑曜石",
       "tencent": {
         "price": 0,
         "priceType": "臻彩",
@@ -324,7 +369,7 @@
           "price": "",
           "priceUnit": ""
         },
-        "ExquisitePath": "https://www.ghostoact.com/static/arts/img/chroma/a0zvgr276bondg14o9mkoibzn39fftdo.jpg"
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-ddf0e01b-cf40-4fcb-8aca-2b4df2f507be.jpg"
       },
       "roit": {
         "price": 290,
@@ -333,9 +378,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "莲华温泉 娑娜 月升",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/37/37073.png",
+      "riotName": "Spirit Blossom Springs Sona (Obsidian)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin73/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -369,7 +421,7 @@
           "price": "",
           "priceUnit": ""
         },
-        "ExquisitePath": "https://www.ghostoact.com/static/arts/img/chroma/a29sxwl4m4blmsdpt56nsuxh4reku725.jpg"
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-526f0e10-62bf-47cb-9edb-0715bfd462d7.jpg"
       },
       "roit": {
         "price": 290,
@@ -378,9 +430,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "莲华温泉 娑娜 春晓",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/37/37074.png",
+      "riotName": "Spirit Blossom Springs Sona (Rose Quartz)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin74/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -395,13 +454,15 @@
       ]
     }
   ],
-  "formsCount": null,
+  "formsCount": 0,
   "forms": [],
+  "tiers": [],
   "version": {
     "push": "25.15",
     "update": "",
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "platform": "lol"
 }
