@@ -16,7 +16,7 @@
   "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin72/images/lux_splash_uncentered_72.jpg",
   "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin72/images/lux_splash_tile_72.jpg",
   "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin72/images/lux_splash_centered_72.jpg",
-  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/99/99072.png",
+  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin72/chromapreview.chromaassetmigration.png",
   "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin72/luxloadscreen_72.jpg",
   "loadingSpecialEditionPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin72/luxloadscreen_72_le.jpg",
   "roit": {
@@ -28,13 +28,14 @@
   },
   "tencentPrice": 8900,
   "icon": "7023",
+  "emote": "/lol-game-data/assets/ASSETS/Loadouts/SummonerEmotes/Events/Panda/5004_Precious_Panda_Inventory.png",
   "tencent": {
     "price": 8900,
     "priceType": "限时直售",
     "priceTypeChinese": "守护者的奉献",
     "priceStartDay": "2025年11月6日",
     "priceEndDay": "2025年12月5日23:59",
-    "description": "慈善限定 不定期返场销售",
+    "description": "慈善限定",
     "hasFullGiftPack": true
   },
   "chromas": [
@@ -51,7 +52,7 @@
         "description": "幸运之门·辉光臻彩",
         "hasFullGiftPack": false,
         "wildRiftSell": null,
-        "ExquisitePath": "https://www.ghostoact.com/static/arts/img/chroma/aoj6p5nhxnetpuij2hbzxhu7trmd4thh.jpg"
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-bf061ede-7cec-4c1f-a914-4253ec3cdc48.jpg"
       },
       "roit": {
         "price": 290,
@@ -60,9 +61,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "熊猫娃娃 拉克丝 火锅姑娘",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/99/99073.png",
+      "riotName": "Panda Pal Lux (Ruby)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin73/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#D33528",
@@ -73,7 +81,7 @@
       "id": 99074,
       "name": "熊猫娃娃 拉克丝 青城山仙子",
       "sortName": "青城山仙子",
-      "colorName": "青色",
+      "colorName": "青绿色",
       "tencent": {
         "price": 0,
         "priceType": "臻彩",
@@ -82,7 +90,7 @@
         "description": "幸运之门·辉光臻彩",
         "hasFullGiftPack": false,
         "wildRiftSell": null,
-        "ExquisitePath": "https://www.ghostoact.com/static/arts/img/chroma/at6n71vsm3gwlrnli4rkr58odchvzcq3.jpg"
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-ad61d21c-8887-47ac-815e-24755defe46e.jpg"
       },
       "roit": {
         "price": 290,
@@ -91,9 +99,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "熊猫娃娃 拉克丝 青城山仙子",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/99/99074.png",
+      "riotName": "Panda Pal Lux (Turquoise)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin74/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#73BFBE",
@@ -113,7 +128,7 @@
         "description": "幸运之门·辉光臻彩",
         "hasFullGiftPack": false,
         "wildRiftSell": null,
-        "ExquisitePath": "https://www.ghostoact.com/static/arts/img/chroma/aj59rat1w0alw8xz5pxizrrht6kjcz7x.jpg"
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-2dd13664-1978-4b31-a975-f68acd305aea.jpg"
       },
       "roit": {
         "price": 290,
@@ -122,9 +137,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "熊猫娃娃 拉克丝 蜀绣佳人",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/99/99075.png",
+      "riotName": "Panda Pal Lux (Rose Quartz)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin75/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#E58BA5",
@@ -135,7 +157,7 @@
       "id": 99076,
       "name": "熊猫娃娃 拉克丝 瑶池金辉",
       "sortName": "瑶池金辉",
-      "colorName": "黄色",
+      "colorName": "金黄",
       "tencent": {
         "price": 0,
         "priceType": "暂无",
@@ -152,9 +174,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "熊猫娃娃 拉克丝 瑶池金辉",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/99/99076.png",
+      "riotName": "Panda Pal Lux (Catseye)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin76/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#FFEE59",
@@ -165,15 +194,16 @@
       "id": 99077,
       "name": "熊猫娃娃 拉克丝 银花丝匠",
       "sortName": "银花丝匠",
-      "colorName": "紫色",
+      "colorName": "浅紫",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
         "hasFullGiftPack": false,
-        "wildRiftSell": null
+        "wildRiftSell": null,
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-8bb91ccf-820b-42a0-9f1b-0b45b222672e.jpg"
       },
       "roit": {
         "price": 290,
@@ -182,9 +212,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "熊猫娃娃 拉克丝 银花丝匠",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/99/99077.png",
+      "riotName": "Panda Pal Lux (Amethyst)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin77/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#9C68D7",
@@ -204,7 +241,7 @@
         "description": "幸运之门·召唤 第202609期",
         "hasFullGiftPack": false,
         "wildRiftSell": null,
-        "ExquisitePath": "https://www.ghostoact.com/static/arts/img/chroma/aablklaae57esrij8shgx15vigoahjji.jpg"
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-c9b92405-02cb-4aad-956a-f1f11a5c31ab.jpg"
       },
       "roit": {
         "price": 290,
@@ -213,9 +250,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "熊猫娃娃 拉克丝 水袖凝云",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/99/99078.png",
+      "riotName": "Panda Pal Lux (Sapphire)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin78/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#2756CE",
@@ -226,15 +270,16 @@
       "id": 99079,
       "name": "熊猫娃娃 拉克丝 麻将才女",
       "sortName": "麻将才女",
-      "colorName": "白色",
+      "colorName": "珍珠白",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
         "hasFullGiftPack": false,
-        "wildRiftSell": null
+        "wildRiftSell": null,
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-af1fee7a-7438-4523-b1f0-1575247794de.jpg"
       },
       "roit": {
         "price": 290,
@@ -243,9 +288,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "熊猫娃娃 拉克丝 麻将才女",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/99/99079.png",
+      "riotName": "Panda Pal Lux (Pearl)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin79/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#ECF9F8",
@@ -256,7 +308,7 @@
       "id": 99080,
       "name": "熊猫娃娃 拉克丝 墨韵流光",
       "sortName": "墨韵流光",
-      "colorName": "黑色",
+      "colorName": "黑曜石",
       "tencent": {
         "price": 0,
         "priceType": "臻彩",
@@ -265,7 +317,7 @@
         "description": "幸运之门·召唤 第202609期",
         "hasFullGiftPack": false,
         "wildRiftSell": null,
-        "ExquisitePath": "https://www.ghostoact.com/static/arts/img/chroma/amlcpanhb10wo6jk9nmr4b8bvz7wtvoa.jpg"
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-9e7070c5-23d7-4250-b704-6014bed591b8.jpg"
       },
       "roit": {
         "price": 290,
@@ -274,9 +326,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "熊猫娃娃 拉克丝 墨韵流光",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/99/99080.png",
+      "riotName": "Panda Pal Lux (Obsidian)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin80/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#27211C",
@@ -284,13 +343,15 @@
       ]
     }
   ],
-  "formsCount": null,
+  "formsCount": 0,
   "forms": [],
+  "tiers": [],
   "version": {
     "push": "25.22",
     "update": "",
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "platform": "lol"
 }
