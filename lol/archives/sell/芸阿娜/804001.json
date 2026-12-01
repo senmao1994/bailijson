@@ -16,7 +16,7 @@
   "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin01/images/yunara_splash_uncentered_1.jpg",
   "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin01/images/yunara_splash_tile_1.jpg",
   "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin01/images/yunara_splash_centered_1.jpg",
-  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/804/804001.png",
+  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin01/chromapreview.chromaassetmigration.png",
   "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin01/yunaraloadscreen_1.jpg",
   "loadingSpecialEditionPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin01/yunaraloadscreen_1_le.jpg",
   "roit": {
@@ -28,6 +28,7 @@
   },
   "tencentPrice": 8900,
   "icon": "6918",
+  "emote": null,
   "tencent": {
     "price": 8900,
     "priceType": "直售",
@@ -67,8 +68,15 @@
         "description": ""
       },
       "riotName": "莲华温泉 芸阿娜 流火",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/804/804002.png",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin02/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -111,8 +119,15 @@
         "description": ""
       },
       "riotName": "莲华温泉 芸阿娜 云开",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/804/804003.png",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin03/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -130,7 +145,7 @@
       "id": 804004,
       "name": "莲华温泉 芸阿娜 星回",
       "sortName": "星回",
-      "colorName": "深紫色",
+      "colorName": "深紫",
       "tencent": {
         "price": 0,
         "priceType": "臻彩",
@@ -156,8 +171,15 @@
         "description": ""
       },
       "riotName": "莲华温泉 芸阿娜 星回",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/804/804004.png",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin04/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -175,7 +197,7 @@
       "id": 804005,
       "name": "莲华温泉 芸阿娜 雁来",
       "sortName": "雁来",
-      "colorName": "黄色",
+      "colorName": "金黄",
       "tencent": {
         "price": 0,
         "priceType": "臻彩",
@@ -191,7 +213,7 @@
           "price": "",
           "priceUnit": ""
         },
-        "ExquisitePath": "https://www.ghostoact.com/static/arts/img/chroma/aatvkmyeg7ldnp8zlteylz52f91owu23.jpg"
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-919c7763-6298-4c15-ac14-b6f25afeb206.jpg"
       },
       "roit": {
         "price": 290,
@@ -201,8 +223,15 @@
         "description": "幸运之门 202601期 一等奖"
       },
       "riotName": "莲华温泉 芸阿娜 雁来",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/804/804005.png",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin05/chromapreview.chromaassetmigration.png",
       "mythicIcon": "",
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -246,8 +275,15 @@
         "description": ""
       },
       "riotName": "莲华温泉 芸阿娜 春晓",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/804/804006.png",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin06/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -268,10 +304,10 @@
       "colorName": "蓝色",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
-        "priceStartDay": "",
-        "priceEndDay": "",
-        "description": "",
+        "priceType": "臻彩",
+        "priceStartDay": "2026年12月1日",
+        "priceEndDay": "2026年12月31日",
+        "description": "幸运之门·召唤 特等奖",
         "hasFullGiftPack": false,
         "wildRiftSell": {
           "startDate": "",
@@ -280,7 +316,8 @@
           "activityTitle": "",
           "price": "",
           "priceUnit": ""
-        }
+        },
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-a15526cb-f504-4310-92fb-6b12fa0f4aaf.jpg"
       },
       "roit": {
         "price": 290,
@@ -290,8 +327,15 @@
         "description": ""
       },
       "riotName": "莲华温泉 芸阿娜 雪落",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/804/804007.png",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin07/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -309,7 +353,7 @@
       "id": 804008,
       "name": "莲华温泉 芸阿娜 月升",
       "sortName": "月升",
-      "colorName": "黑色",
+      "colorName": "黑曜石",
       "tencent": {
         "price": 0,
         "priceType": "暂无",
@@ -324,7 +368,8 @@
           "activityTitle": "",
           "price": "",
           "priceUnit": ""
-        }
+        },
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-a4417db7-4c16-492d-9875-885c9027674f.jpg"
       },
       "roit": {
         "price": 290,
@@ -334,8 +379,15 @@
         "description": ""
       },
       "riotName": "莲华温泉 芸阿娜 月升",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/804/804008.png",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin08/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -353,7 +405,7 @@
       "id": 804009,
       "name": "莲华温泉 芸阿娜 朝花",
       "sortName": "朝花",
-      "colorName": "白色",
+      "colorName": "珍珠白",
       "tencent": {
         "price": 0,
         "priceType": "臻彩",
@@ -369,7 +421,7 @@
           "price": "",
           "priceUnit": ""
         },
-        "ExquisitePath": "https://www.ghostoact.com/static/arts/img/chroma/ae7t9qqq2pydqnhmdev7lcaf40fu9ggl.jpg"
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-00d96bcd-35a8-416c-a628-49d920fee2b2.jpg"
       },
       "roit": {
         "price": 290,
@@ -379,8 +431,15 @@
         "description": ""
       },
       "riotName": "莲华温泉 芸阿娜 朝花",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/804/804009.png",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yunara/skins/skin09/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -395,8 +454,9 @@
       ]
     }
   ],
-  "formsCount": null,
+  "formsCount": 0,
   "forms": [],
+  "tiers": [],
   "version": {
     "push": "25.14",
     "update": "",
