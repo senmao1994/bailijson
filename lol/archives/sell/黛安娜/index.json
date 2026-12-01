@@ -1,15 +1,9 @@
 {
-  "id": "diana",
-  "name": "黛安娜",
-  "alias": "Diana",
-  "key": 131,
-  "title": "皎月女神",
-  "wr": {
-    "id": 10013,
+  "lol": {
+    "id": "diana",
     "name": "黛安娜",
-    "alias": "daianna",
-    "key": "10013",
-    "title": "皎月女神",
-    "platform": "wr"
+    "alias": "Diana",
+    "key": 131,
+    "title": "皎月女神"
   }
 }
