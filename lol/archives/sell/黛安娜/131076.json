@@ -13,12 +13,13 @@
   "series": null,
   "backstory": "银色皎月即是缔造之刃——一位从黑暗中洞悉真相的先知。她与金色烈阳并肩，向那些够格的凡人们揭示了一种超越深渊威胁的永恒正在迫近所有造物。作为一位行事沉默而隐秘的神谕者，银色皎月以如同天界利刃般冰冷锋利的智慧对抗着湮灭。",
   "accessories": [],
-  "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin76/images/diana_splash_uncentered_76.skins_diana_skin76.jpg",
-  "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin76/images/diana_splash_tile_76.skins_diana_skin76.jpg",
-  "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin76/images/diana_splash_centered_76.skins_diana_skin76.jpg",
-  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/131/131076.png",
-  "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin76/dianaloadscreen_76.skins_diana_skin76.jpg",
-  "loadingSpecialEditionPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin76/dianaloadscreen_76_le.skins_diana_skin76.jpg",
+  "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin76/images/diana_splash_uncentered_76.jpg",
+  "splashHDPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin76/images/diana_splash_uncentered_76.jpg",
+  "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin76/images/diana_splash_tile_76.jpg",
+  "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin76/images/diana_splash_centered_76.jpg",
+  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin76/chromapreview.chromaassetmigration.png",
+  "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin76/dianaloadscreen_76.jpg",
+  "loadingSpecialEditionPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin76/dianaloadscreen_76_le.jpg",
   "roit": {
     "price": 1820,
     "priceType": "直售",
@@ -28,6 +29,7 @@
   },
   "tencentPrice": 10900,
   "icon": "7137",
+  "emote": null,
   "tencent": {
     "price": 10900,
     "priceType": "直售",
@@ -45,7 +47,7 @@
       "colorName": "红色",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -66,9 +68,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "永恒星灵 黛安娜 朔月",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/131/131078.png",
+      "riotName": "Eternal Aspect Diana (Ruby)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin78/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -89,10 +98,10 @@
       "colorName": "粉色",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
-        "description": "",
+        "description": "幸运之门·召唤",
         "hasFullGiftPack": false,
         "wildRiftSell": {
           "startDate": "",
@@ -101,7 +110,8 @@
           "activityTitle": "",
           "price": "",
           "priceUnit": ""
-        }
+        },
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-6b2004aa-27b9-4765-95f1-373cbde4455f.jpg"
       },
       "roit": {
         "price": 290,
@@ -110,9 +120,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "永恒星灵 黛安娜 晦月",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/131/131079.png",
+      "riotName": "Eternal Aspect Diana (Rose Quartz)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin79/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -130,10 +147,10 @@
       "id": 131080,
       "name": "永恒星灵 黛安娜 望月",
       "sortName": "望月",
-      "colorName": "黄色",
+      "colorName": "金黄",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -154,9 +171,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "永恒星灵 黛安娜 望月",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/131/131080.png",
+      "riotName": "Eternal Aspect Diana (Catseye)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin80/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -177,7 +201,7 @@
       "colorName": "绿色",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -198,9 +222,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "永恒星灵 黛安娜 蛾眉月",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/131/131081.png",
+      "riotName": "Eternal Aspect Diana (Emerald)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin81/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -218,10 +249,10 @@
       "id": 131082,
       "name": "永恒星灵 黛安娜 弦月",
       "sortName": "弦月",
-      "colorName": "紫色",
+      "colorName": "深紫",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -242,9 +273,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "永恒星灵 黛安娜 弦月",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/131/131082.png",
+      "riotName": "Eternal Aspect Diana (Tanzanite)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin82/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -262,10 +300,10 @@
       "id": 131083,
       "name": "永恒星灵 黛安娜 凸月",
       "sortName": "凸月",
-      "colorName": "白色",
+      "colorName": "珍珠白",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -286,9 +324,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "永恒星灵 黛安娜 凸月",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/131/131083.png",
+      "riotName": "Eternal Aspect Diana (Pearl)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/diana/skins/skin83/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -303,13 +348,15 @@
       ]
     }
   ],
-  "formsCount": null,
+  "formsCount": 0,
   "forms": [],
+  "tiers": [],
   "version": {
     "push": "26.11",
     "update": "",
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "platform": "lol"
 }
