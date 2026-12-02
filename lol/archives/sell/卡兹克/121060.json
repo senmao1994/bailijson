@@ -121,8 +121,8 @@
       "tencent": {
         "price": 35,
         "priceType": "神话商店",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "priceStartDay": "2020年10月16日12:00",
+        "priceEndDay": "2020年11月9日9:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -232,8 +232,8 @@
       "tencent": {
         "price": 10000,
         "priceType": "创作者的观众赠品",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "priceStartDay": "2021年11月19日10:00",
+        "priceEndDay": "2021年12月3日9:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
