@@ -1,0 +1,55 @@
+{
+  "id": 1014108,
+  "name": "宇航员 薇古丝",
+  "roitName": "Astronaut Vex",
+  "sortName": "宇航员",
+  "rarity": "史诗",
+  "raritySubType": "超级联赛",
+  "price": "890",
+  "priceUnit": "点券",
+  "skinline": "宇航员",
+  "universe": "",
+  "pushDate": "7.3",
+  "series": null,
+  "backstory": "薇古丝望向舷窗外漆黑冰冷的宇宙，“约德尔人的一大步？”她缩在太空服里翻了个白眼，“关我什么事？”飞船飞得越高，就能离那些吵闹又快乐的人越远。她第一次觉得待在太空里比任何地方都要舒服。毕竟没有比这儿更漆黑，更冰冷的地方了。",
+  "accessories": [
+    "边框",
+    "姿态：同游"
+  ],
+  "splashPath": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Vex_7.jpg",
+  "squarePath": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/S_vex_skin07.jpg",
+  "circlePath": "https://cdn.jsdelivr.net/gh/senmao1994/bailiGallery@main/heroes/vex/宇航员 头像.png",
+  "loadingPath": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1014108.jpg",
+  "loadingSpecialEditionPath": "https://cdn.jsdelivr.net/gh/senmao1994/bailiGallery@main/heroes/vex/宇航员 边框.webp",
+  "roit": {
+    "price": 0,
+    "priceType": "直售",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": ""
+  },
+  "tencentPrice": 0,
+  "icon": "",
+  "emote": null,
+  "tencent": {
+    "price": 0,
+    "priceType": "",
+    "priceTypeChinese": "",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": "",
+    "hasFullGiftPack": false
+  },
+  "chromas": [],
+  "formsCount": 0,
+  "forms": [],
+  "tiers": [],
+  "sell": {
+    "startDate": "2026年12月4日",
+    "endDate": "2026年12月18日前",
+    "description": "限时5.5折490点券",
+    "activityTitle": "",
+    "price": "",
+    "priceUnit": ""
+  }
+}
