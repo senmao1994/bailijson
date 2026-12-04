@@ -1,0 +1,55 @@
+{
+  "id": 1002214,
+  "name": "宇航员 烬",
+  "roitName": "Astronaut Jhin",
+  "sortName": "宇航员",
+  "rarity": "史诗",
+  "raritySubType": "超级联赛",
+  "price": "890",
+  "priceUnit": "点券",
+  "skinline": "宇航员",
+  "universe": "",
+  "pushDate": "7.3",
+  "series": null,
+  "backstory": "烬在“太空计划”里的公开身份是能源研究员，负责研究野生木灵的能量构成。但他的私人实验记录显示，他早已掌握了提取木灵生命能量的方法，并将其压缩成一种能产生“艺术效果”的弹药。没人知道那些能量耗尽的木灵去了哪里，任务报告上只写着：“样本已无害化处理，还挺好看的。”",
+  "accessories": [
+    "边框",
+    "姿态：悠闲"
+  ],
+  "splashPath": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Jhin_13.jpg",
+  "squarePath": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/S_jhin_skin13.jpg",
+  "circlePath": "https://cdn.jsdelivr.net/gh/senmao1994/bailiGallery@main/heroes/jhin/宇航员 头像.png",
+  "loadingPath": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1002214.jpg",
+  "loadingSpecialEditionPath": "https://cdn.jsdelivr.net/gh/senmao1994/bailiGallery@main/heroes/jhin/宇航员 边框.webp",
+  "roit": {
+    "price": 0,
+    "priceType": "直售",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": ""
+  },
+  "tencentPrice": 0,
+  "icon": "",
+  "emote": null,
+  "tencent": {
+    "price": 0,
+    "priceType": "",
+    "priceTypeChinese": "",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": "",
+    "hasFullGiftPack": false
+  },
+  "chromas": [],
+  "formsCount": 0,
+  "forms": [],
+  "tiers": [],
+  "sell": {
+    "startDate": "2026年12月4日",
+    "endDate": "2026年12月18日前",
+    "description": "限时5.5折490点券",
+    "activityTitle": "",
+    "price": "",
+    "priceUnit": ""
+  }
+}
