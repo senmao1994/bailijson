@@ -13,11 +13,12 @@
   "series": null,
   "backstory": "玩家们在排位赛中积累了足够赛段点后，就会获得【胜利之心 布隆】作为奖励。布隆的坚韧证明了他是一位值得获得神圣赐福的英雄。配备着凤凰之霜、公羊之铠和巨熊之爪的布隆成为了弗雷尔卓德的永恒守护者。在他坚实护盾的后面，整个大地都感受到了和平的力量和温暖的笑容。",
   "accessories": [],
-  "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_uncentered_51.skins_braum_skin51.jpg",
-  "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_tile_51.skins_braum_skin51.jpg",
-  "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_centered_51.skins_braum_skin51.jpg",
-  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/201/201051.png",
-  "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/braumloadscreen_51.skins_braum_skin51.jpg",
+  "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_uncentered_51.jpg",
+  "splashHDPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_uncentered_51.jpg",
+  "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_tile_51.jpg",
+  "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_centered_51.jpg",
+  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/chromapreview.chromaassetmigration.png",
+  "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/braumloadscreen_51.jpg",
   "roit": {
     "price": 0,
     "priceType": "赛季奖励",
@@ -27,13 +28,14 @@
   },
   "tencentPrice": 0,
   "icon": "",
+  "emote": null,
   "tencent": {
     "price": 0,
     "priceType": "赛季奖励",
     "priceTypeChinese": "S16赛季皮肤",
     "priceStartDay": "2026年1月8日版本更新后",
-    "priceEndDay": "2026年4月29日23:59",
-    "description": "2026年第一主题赛季期间赢得15场排位，赛季结束后发放",
+    "priceEndDay": "2026年4月30日前",
+    "description": "赛季期间赢得15场排位 2026年4月30日后发放",
     "hasFullGiftPack": false
   },
   "chromas": [
@@ -45,9 +47,9 @@
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "",
-        "priceEndDay": "",
-        "description": "",
+        "priceStartDay": "2026年1月8日",
+        "priceEndDay": "2026年4月30日前",
+        "description": "至少赢得15场排位赛对局",
         "hasFullGiftPack": false,
         "wildRiftSell": {
           "startDate": "",
@@ -63,11 +65,18 @@
         "priceType": "赛季奖励",
         "priceStartDay": "",
         "priceEndDay": "",
-        "description": "在2026 - 第1赛季中累积赢得至少15场排位赛对局，并在任一【召唤师峡谷】排位队列中达到【英勇黄铜】段位"
+        "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "胜利之心 布隆 英勇黄铜",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/201/201052.png",
+      "riotName": "Victorious Braum (Bronze)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin52/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -89,9 +98,9 @@
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "",
-        "priceEndDay": "",
-        "description": "",
+        "priceStartDay": "2026年1月8日",
+        "priceEndDay": "2026年4月30日前",
+        "description": "至少赢得15场排位赛对局",
         "hasFullGiftPack": false,
         "wildRiftSell": {
           "startDate": "",
@@ -107,11 +116,18 @@
         "priceType": "赛季奖励",
         "priceStartDay": "",
         "priceEndDay": "",
-        "description": "在2026 - 第1赛季中累积赢得至少15场排位赛对局，并在任一【召唤师峡谷】排位队列中达到【不屈白银】段位"
+        "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "胜利之心 布隆 不屈白银",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/201/201053.png",
+      "riotName": "Victorious Braum (Silver)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin53/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -133,9 +149,9 @@
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "",
-        "priceEndDay": "",
-        "description": "",
+        "priceStartDay": "2026年1月8日",
+        "priceEndDay": "2026年4月30日前",
+        "description": "至少赢得15场排位赛对局",
         "hasFullGiftPack": false,
         "wildRiftSell": {
           "startDate": "",
@@ -151,11 +167,18 @@
         "priceType": "赛季奖励",
         "priceStartDay": "",
         "priceEndDay": "",
-        "description": "在2026 - 第1赛季中累积赢得至少15场排位赛对局，并在任一【召唤师峡谷】排位队列中达到【荣耀黄金】段位"
+        "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "胜利之心 布隆 荣耀黄金",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/201/201054.png",
+      "riotName": "Victorious Braum (Gold)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin54/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -177,9 +200,9 @@
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "",
-        "priceEndDay": "",
-        "description": "",
+        "priceStartDay": "2026年1月8日",
+        "priceEndDay": "2026年4月30日前",
+        "description": "至少赢得15场排位赛对局",
         "hasFullGiftPack": false,
         "wildRiftSell": {
           "startDate": "",
@@ -195,11 +218,18 @@
         "priceType": "赛季奖励",
         "priceStartDay": "",
         "priceEndDay": "",
-        "description": "在2026 - 第1赛季中累积赢得至少15场排位赛对局，并在任一【召唤师峡谷】排位队列中达到【华贵铂金】段位"
+        "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "胜利之心 布隆 华贵铂金",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/201/201055.png",
+      "riotName": "Victorious Braum (Platinum)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin55/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -221,9 +251,9 @@
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "",
-        "priceEndDay": "",
-        "description": "",
+        "priceStartDay": "2026年1月8日",
+        "priceEndDay": "2026年4月30日前",
+        "description": "至少赢得15场排位赛对局",
         "hasFullGiftPack": false,
         "wildRiftSell": {
           "startDate": "",
@@ -239,11 +269,18 @@
         "priceType": "赛季奖励",
         "priceStartDay": "",
         "priceEndDay": "",
-        "description": "在2026 - 第1赛季中累积赢得至少15场排位赛对局，并在任一【召唤师峡谷】排位队列中达到【流光翡翠】段位"
+        "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "胜利之心 布隆 流光翡翠",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/201/201056.png",
+      "riotName": "Victorious Braum (Emerald)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin56/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -265,9 +302,9 @@
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "",
-        "priceEndDay": "",
-        "description": "",
+        "priceStartDay": "2026年1月8日",
+        "priceEndDay": "2026年4月30日前",
+        "description": "至少赢得15场排位赛对局",
         "hasFullGiftPack": false,
         "wildRiftSell": {
           "startDate": "",
@@ -283,11 +320,18 @@
         "priceType": "赛季奖励",
         "priceStartDay": "",
         "priceEndDay": "",
-        "description": "在2026 - 第1赛季中累积赢得至少15场排位赛对局，并在任一【召唤师峡谷】排位队列中达到【璀璨钻石】段位"
+        "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "胜利之心 布隆 璀璨钻石",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/201/201057.png",
+      "riotName": "Victorious Braum (Diamond)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin57/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -309,9 +353,9 @@
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "",
-        "priceEndDay": "",
-        "description": "",
+        "priceStartDay": "2026年1月8日",
+        "priceEndDay": "2026年4月30日前",
+        "description": "至少赢得15场排位赛对局",
         "hasFullGiftPack": false,
         "wildRiftSell": {
           "startDate": "",
@@ -327,11 +371,18 @@
         "priceType": "赛季奖励",
         "priceStartDay": "",
         "priceEndDay": "",
-        "description": "在2026 - 第1赛季中累积赢得至少15场排位赛对局，并在任一【召唤师峡谷】排位队列中达到【超凡大师】段位"
+        "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "胜利之心 布隆 超凡大师",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/201/201058.png",
+      "riotName": "Victorious Braum (Master)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin58/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -353,9 +404,9 @@
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "",
-        "priceEndDay": "",
-        "description": "",
+        "priceStartDay": "2026年1月8日",
+        "priceEndDay": "2026年4月30日前",
+        "description": "至少赢得15场排位赛对局",
         "hasFullGiftPack": false,
         "wildRiftSell": {
           "startDate": "",
@@ -371,11 +422,18 @@
         "priceType": "赛季奖励",
         "priceStartDay": "",
         "priceEndDay": "",
-        "description": "在2026 - 第1赛季中累积赢得至少15场排位赛对局，并在任一【召唤师峡谷】排位队列中达到【傲世宗师】段位"
+        "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "胜利之心 布隆 傲世宗师",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/201/201059.png",
+      "riotName": "Victorious Braum (Grandmaster)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin59/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -397,9 +455,9 @@
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "",
-        "priceEndDay": "",
-        "description": "",
+        "priceStartDay": "2026年1月8日",
+        "priceEndDay": "2026年4月30日前",
+        "description": "至少赢得15场排位赛对局",
         "hasFullGiftPack": false,
         "wildRiftSell": {
           "startDate": "",
@@ -415,11 +473,18 @@
         "priceType": "赛季奖励",
         "priceStartDay": "",
         "priceEndDay": "",
-        "description": "在2026 - 第1赛季中累积赢得至少15场排位赛对局，并在任一【召唤师峡谷】排位队列中达到【最强王者】段位"
+        "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "胜利之心 布隆 最强王者",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/201/201060.png",
+      "riotName": "Victorious Braum (Challenger)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin60/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -434,13 +499,15 @@
       ]
     }
   ],
-  "formsCount": null,
+  "formsCount": 0,
   "forms": [],
+  "tiers": [],
   "version": {
     "push": "26.08",
     "update": "",
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "platform": "lol"
 }
