@@ -1,7 +1,7 @@
 {
   "id": 92073,
   "name": "胜利女神 锐雯",
-  "roitName": "Victorious Rengar",
+  "roitName": "Victorious Riven",
   "sortName": null,
   "rarity": "史诗",
   "raritySubType": null,
@@ -9,7 +9,7 @@
   "priceUnit": null,
   "skinline": "胜利诸神",
   "universe": "胜利诸神",
-  "pushDate": "2026年06月23日",
+  "pushDate": "2026年6月23日",
   "series": null,
   "backstory": "玩家们在排位赛中积累了足够赛段点后，就会获得【胜利女神 锐雯】作为奖励。锐雯因拒绝向残暴的独裁者低头而遭到流放，如今她手持蕴含古老魔法的利刃重返故土。无论她为了获得这份力量付出了怎样的代价，她的使命都很明确：以力量与团结为旗帜，重铸她的国家。",
   "accessories": [],
@@ -40,14 +40,14 @@
   "chromas": [
     {
       "id": 92074,
-      "name": "胜利之傲 雷恩加尔 英勇黄铜",
+      "name": "胜利女神 锐雯 英勇黄铜",
       "sortName": "英勇黄铜",
       "colorName": "赛季",
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "2026年4月29日",
-        "priceEndDay": "2026年7月30日前",
+        "priceStartDay": "2026年7月30日",
+        "priceEndDay": "2027年1月7日前",
         "description": "赢得15场排位赛",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -59,7 +59,7 @@
         "priceEndDay": "",
         "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "Victorious Rengar (Bronze)",
+      "riotName": "Victorious Riven (Bronze)",
       "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin74/chromapreview.chroma_riven_victorious.png",
       "mythicIcon": null,
       "type": "normal",
@@ -77,14 +77,14 @@
     },
     {
       "id": 92075,
-      "name": "胜利之傲 雷恩加尔 不屈白银",
+      "name": "胜利女神 锐雯 不屈白银",
       "sortName": "不屈白银",
       "colorName": "赛季",
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "2026年4月29日",
-        "priceEndDay": "2026年7月30日前",
+        "priceStartDay": "2026年7月30日",
+        "priceEndDay": "2027年1月7日前",
         "description": "赢得15场排位赛",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -96,7 +96,7 @@
         "priceEndDay": "",
         "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "Victorious Rengar (Silver)",
+      "riotName": "Victorious Riven (Silver)",
       "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin75/chromapreview.chroma_riven_victorious.png",
       "mythicIcon": null,
       "type": "normal",
@@ -114,14 +114,14 @@
     },
     {
       "id": 92076,
-      "name": "胜利之傲 雷恩加尔 荣耀黄金",
+      "name": "胜利女神 锐雯 荣耀黄金",
       "sortName": "荣耀黄金",
       "colorName": "赛季",
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "2026年4月29日",
-        "priceEndDay": "2026年7月30日前",
+        "priceStartDay": "2026年7月30日",
+        "priceEndDay": "2027年1月7日前",
         "description": "赢得15场排位赛",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -133,7 +133,7 @@
         "priceEndDay": "",
         "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "Victorious Rengar (Gold)",
+      "riotName": "Victorious Riven (Gold)",
       "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin76/chromapreview.chroma_riven_victorious.png",
       "mythicIcon": null,
       "type": "normal",
@@ -151,14 +151,14 @@
     },
     {
       "id": 92077,
-      "name": "胜利之傲 雷恩加尔 华贵铂金",
+      "name": "胜利女神 锐雯 华贵铂金",
       "sortName": "华贵铂金",
       "colorName": "赛季",
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "2026年4月29日",
-        "priceEndDay": "2026年7月30日前",
+        "priceStartDay": "2026年7月30日",
+        "priceEndDay": "2027年1月7日前",
         "description": "赢得15场排位赛",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -170,7 +170,7 @@
         "priceEndDay": "",
         "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "Victorious Rengar (Platinum)",
+      "riotName": "Victorious Riven (Platinum)",
       "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin77/chromapreview.chroma_riven_victorious.png",
       "mythicIcon": null,
       "type": "normal",
@@ -188,14 +188,14 @@
     },
     {
       "id": 92078,
-      "name": "胜利之傲 雷恩加尔 流光翡翠",
+      "name": "胜利女神 锐雯 流光翡翠",
       "sortName": "流光翡翠",
       "colorName": "赛季",
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "2026年4月29日",
-        "priceEndDay": "2026年7月30日前",
+        "priceStartDay": "2026年7月30日",
+        "priceEndDay": "2027年1月7日前",
         "description": "赢得15场排位赛",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -207,7 +207,7 @@
         "priceEndDay": "",
         "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "Victorious Rengar (Emerald)",
+      "riotName": "Victorious Riven (Emerald)",
       "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin78/chromapreview.chroma_riven_victorious.png",
       "mythicIcon": null,
       "type": "normal",
@@ -225,14 +225,14 @@
     },
     {
       "id": 92079,
-      "name": "胜利之傲 雷恩加尔 璀璨钻石",
+      "name": "胜利女神 锐雯 璀璨钻石",
       "sortName": "璀璨钻石",
       "colorName": "赛季",
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "2026年4月29日",
-        "priceEndDay": "2026年7月30日前",
+        "priceStartDay": "2026年7月30日",
+        "priceEndDay": "2027年1月7日前",
         "description": "赢得15场排位赛",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -244,7 +244,7 @@
         "priceEndDay": "",
         "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "Victorious Rengar (Diamond)",
+      "riotName": "Victorious Riven (Diamond)",
       "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin79/chromapreview.chroma_riven_victorious.png",
       "mythicIcon": null,
       "type": "normal",
@@ -262,14 +262,14 @@
     },
     {
       "id": 92080,
-      "name": "胜利之傲 雷恩加尔 超凡大师",
+      "name": "胜利女神 锐雯 超凡大师",
       "sortName": "超凡大师",
       "colorName": "赛季",
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "2026年4月29日",
-        "priceEndDay": "2026年7月30日前",
+        "priceStartDay": "2026年7月30日",
+        "priceEndDay": "2027年1月7日前",
         "description": "赢得15场排位赛",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -281,7 +281,7 @@
         "priceEndDay": "",
         "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "Victorious Rengar (Master)",
+      "riotName": "Victorious Riven (Master)",
       "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin80/chromapreview.chroma_riven_victorious.png",
       "mythicIcon": null,
       "type": "normal",
@@ -299,14 +299,14 @@
     },
     {
       "id": 92081,
-      "name": "胜利之傲 雷恩加尔 傲世宗师",
+      "name": "胜利女神 锐雯 傲世宗师",
       "sortName": "傲世宗师",
       "colorName": "赛季",
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "2026年4月29日",
-        "priceEndDay": "2026年7月30日前",
+        "priceStartDay": "2026年7月30日",
+        "priceEndDay": "2027年1月7日前",
         "description": "赢得15场排位赛",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -318,7 +318,7 @@
         "priceEndDay": "",
         "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "Victorious Rengar (Grandmaster)",
+      "riotName": "Victorious Riven (Grandmaster)",
       "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin81/chromapreview.chroma_riven_victorious.png",
       "mythicIcon": null,
       "type": "normal",
@@ -336,14 +336,14 @@
     },
     {
       "id": 92082,
-      "name": "胜利之傲 雷恩加尔 最强王者",
+      "name": "胜利女神 锐雯 最强王者",
       "sortName": "最强王者",
       "colorName": "赛季",
       "tencent": {
         "price": 0,
         "priceType": "赛季奖励",
-        "priceStartDay": "2026年4月29日",
-        "priceEndDay": "2026年7月30日前",
+        "priceStartDay": "2026年7月30日",
+        "priceEndDay": "2027年1月7日前",
         "description": "赢得15场排位赛",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -355,7 +355,7 @@
         "priceEndDay": "",
         "description": "达到该排位等级并获取荣誉2级"
       },
-      "riotName": "Victorious Rengar (Challenger)",
+      "riotName": "Victorious Riven (Challenger)",
       "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin82/chromapreview.chroma_riven_victorious.png",
       "mythicIcon": null,
       "type": "normal",
