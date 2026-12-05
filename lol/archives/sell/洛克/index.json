@@ -1,7 +1,9 @@
 {
-  "id": "locke",
-  "name": "洛克",
-  "alias": "Locke",
-  "key": 805,
-  "title": "灰烬驱魔人"
+  "lol": {
+    "id": "locke",
+    "name": "洛克",
+    "alias": "Locke",
+    "key": 805,
+    "title": "灰烬驱魔人"
+  }
 }
