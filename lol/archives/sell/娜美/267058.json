@@ -14,9 +14,10 @@
   "backstory": "娜美控制波涛的野心让她与神帝嘉文四世之间引发了一场毁灭性的战斗，给这个仙境带来了巨大的灾难。但当这个世界面临更大的威胁——至恶的人类天性——时，娜美必须放下她的骄傲，与她以前的敌人们合作，从而阻止他们的故事被改写。",
   "accessories": [],
   "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin58/images/nami_splash_uncentered_58.jpg",
+  "splashHDPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin58/images/nami_splash_uncentered_58.jpg",
   "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin58/images/nami_splash_tile_58.jpg",
   "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin58/images/nami_splash_centered_58.jpg",
-  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/267/267058.png",
+  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin58/chromapreview.chromaassetmigration.png",
   "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin58/namiloadscreen_58.jpg",
   "roit": {
     "price": 1350,
@@ -27,6 +28,7 @@
   },
   "tencentPrice": 10900,
   "icon": "",
+  "emote": "/lol-game-data/assets/ASSETS/Loadouts/SummonerEmotes/Events/LNY/4816_Charming_Waters_Inventory.png",
   "tencent": {
     "price": 10900,
     "priceType": "直售",
@@ -58,9 +60,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "剪纸仙灵 娜美 恭喜发财",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/267/267059.png",
+      "riotName": "Mythmaker Nami (Ruby)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin59/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#D33528",
@@ -71,7 +80,7 @@
       "id": 267060,
       "name": "剪纸仙灵 娜美 龙马精神",
       "sortName": "龙马精神",
-      "colorName": "青色",
+      "colorName": "青绿色",
       "tencent": {
         "price": 0,
         "priceType": "臻彩",
@@ -88,9 +97,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "剪纸仙灵 娜美 龙马精神",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/267/267060.png",
+      "riotName": "Mythmaker Nami (Turquoise)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin60/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#73BFBE",
@@ -101,7 +117,7 @@
       "id": 267061,
       "name": "剪纸仙灵 娜美 年年有余",
       "sortName": "年年有余",
-      "colorName": "紫色",
+      "colorName": "深紫",
       "tencent": {
         "price": 0,
         "priceType": "臻彩",
@@ -118,9 +134,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "剪纸仙灵 娜美 年年有余",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/267/267061.png",
+      "riotName": "Mythmaker Nami (Tanzanite)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin61/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#54209B",
@@ -149,9 +172,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "剪纸仙灵 娜美 喜气洋洋",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/267/267062.png",
+      "riotName": "Mythmaker Nami (Sapphire)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin62/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#2756CE",
@@ -179,9 +209,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "剪纸仙灵 娜美 前程似锦",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/267/267063.png",
+      "riotName": "Mythmaker Nami (Rose Quartz)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin63/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#E58BA5",
@@ -192,7 +229,7 @@
       "id": 267064,
       "name": "剪纸仙灵 娜美 日进斗金",
       "sortName": "日进斗金",
-      "colorName": "黄色",
+      "colorName": "金黄",
       "tencent": {
         "price": 0,
         "priceType": "臻彩",
@@ -210,9 +247,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "剪纸仙灵 娜美 日进斗金",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/267/267064.png",
+      "riotName": "Mythmaker Nami (Catseye)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin64/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#FFEE59",
@@ -223,7 +267,7 @@
       "id": 267065,
       "name": "剪纸仙灵 娜美 团团圆圆",
       "sortName": "团团圆圆",
-      "colorName": "黑色",
+      "colorName": "黑曜石",
       "tencent": {
         "price": 0,
         "priceType": "臻彩",
@@ -240,9 +284,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "剪纸仙灵 娜美 团团圆圆",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/267/267065.png",
+      "riotName": "Mythmaker Nami (Obsidian)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin65/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#27211C",
@@ -253,7 +304,7 @@
       "id": 267066,
       "name": "剪纸仙灵 娜美 吉祥如意",
       "sortName": "吉祥如意",
-      "colorName": "白色",
+      "colorName": "珍珠白",
       "tencent": {
         "price": 56400,
         "priceType": "臻彩",
@@ -262,7 +313,7 @@
         "description": "蛇年限定(2025)究极大礼包",
         "hasFullGiftPack": false,
         "wildRiftSell": null,
-        "ExquisitePath": "https://static.gametalk.qq.com/image/3/1737377229_98e64933f8b376556eaa347200f4a3e2.jpg"
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-f711d146-b79d-42f3-9bcd-f7970fc498c4.jpg"
       },
       "roit": {
         "price": 290,
@@ -271,9 +322,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "剪纸仙灵 娜美 吉祥如意",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/267/267066.png",
+      "riotName": "Mythmaker Nami (Pearl)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin66/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": null,
       "colors": [
         "#ECF9F8",
@@ -281,13 +339,15 @@
       ]
     }
   ],
-  "formsCount": null,
+  "formsCount": 0,
   "forms": [],
+  "tiers": [],
   "version": {
     "push": "25.2",
     "update": "",
     "updateChinese": "",
     "updateName": "",
     "video": "26.13"
-  }
+  },
+  "platform": "lol"
 }
