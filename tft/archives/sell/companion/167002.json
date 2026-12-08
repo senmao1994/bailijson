@@ -39,7 +39,7 @@
     },
     "ecommerce": {
       "price": "888",
-      "bundleName": ""
+      "bundleName": "离子火花 小小阿萝拉梦幻大礼包"
     }
   },
   "boom": {
@@ -49,14 +49,28 @@
     "image": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/boom_chibiaurora_ionicspark/content/tier1/textures/t_boom_chibiaurora_ionicspark.png",
     "largeImage": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/boom_chibiaurora_ionicspark/content/textures/t_mythicstore_chibiaurora_ionicspark.png",
     "sale": {
-      "lottery": null,
-      "shop": null,
-      "ecommerce": null
+      "lottery": {
+        "activityName": "离子火花 小小阿罗拉",
+        "start": "2026年12月3日",
+        "end": "2027年02月24日 23:59:00",
+        "exchangeQuantity": "200",
+        "guaranteeDraws": "110",
+        "probability": "0.3",
+        "coinIcon": "https://game.gtimg.cn/images/lol/act/a20261203ionicsparkaurora/tc-iocn2.png"
+      },
+      "shop": {
+        "currency": "medal",
+        "price": "2"
+      },
+      "ecommerce": {
+        "price": "888",
+        "bundleName": "离子火花 小小阿萝拉梦幻大礼包"
+      }
     },
     "remark": ""
   },
   "zoom": null,
   "hasFinisher": true,
   "remark": "",
-  "updatedAt": "2026-12-08T19:18:02.276581"
+  "updatedAt": "2026-12-08T19:21:32.578267"
 }
