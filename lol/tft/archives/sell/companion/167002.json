@@ -1,0 +1,78 @@
+{
+  "key": "167002",
+  "itemId": 167002,
+  "contentId": "9e261a2e-84fa-4115-9aaa-75d84900e4fa",
+  "name": "离子火花 小小阿萝拉",
+  "nameEn": "ChibiAurora IonicSpark",
+  "speciesName": "阿萝拉",
+  "speciesEn": "Aurora",
+  "rarity": "神话",
+  "description": "据说胡萝卜对视力很有帮助，不过这些对耳朵大有好处！",
+  "patch": "",
+  "image": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/tactician_chibiaurora_ionicspark/content/textures/t_icon_chibiaurora_ionicspark_ionicspark_tier1_chibi_aurora_ionicspark.png",
+  "cardImage": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/tactician_chibiaurora_ionicspark/content/textures/t_loot_chibiaurora_ionicspark_ionicspark_tier1_chibi_aurora_ionicspark.png",
+  "splashImage": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/tactician_chibiaurora_ionicspark/content/textures/t_mythic_chibi_ionicspark-aurora_2048x1152.png",
+  "tagImage": "",
+  "loadscreenImage": "",
+  "promoImage": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/ui_store/content/textures/promobanners/t_pc_homehub_banner_large_chibi_ionicspark_aurora.png",
+  "emoteImage": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/emote_summoner/content/10163/textures/t_em_10163_chibi_aurora_ionicsparkdance_inventory_tft_accessories_1901.png",
+  "tiers": [
+    {
+      "level": 1,
+      "itemId": 167002,
+      "contentId": "9e261a2e-84fa-4115-9aaa-75d84900e4fa"
+    }
+  ],
+  "sale": {
+    "lottery": {
+      "activityName": "离子火花 小小阿罗拉",
+      "start": "2026年12月3日",
+      "end": "2027年02月24日 23:59:00",
+      "exchangeQuantity": "1000",
+      "guaranteeDraws": "110",
+      "probability": "0.3",
+      "coinIcon": "https://game.gtimg.cn/images/lol/act/a20261203ionicsparkaurora/tc-iocn2.png",
+      "description": ""
+    },
+    "shop": {
+      "currency": "medal",
+      "price": "10"
+    },
+    "ecommerce": {
+      "price": "888",
+      "bundleName": "离子火花 小小阿萝拉梦幻大礼包"
+    }
+  },
+  "boom": {
+    "contentId": "025d0546-9c8e-4139-86a0-bc950ce5b05e",
+    "itemId": 262003,
+    "name": "离子火花 小小阿萝拉 怪奇喷涌",
+    "image": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/boom_chibiaurora_ionicspark/content/tier1/textures/t_boom_chibiaurora_ionicspark.png",
+    "largeImage": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/boom_chibiaurora_ionicspark/content/textures/t_mythicstore_chibiaurora_ionicspark.png",
+    "sale": {
+      "lottery": {
+        "activityName": "离子火花 小小阿罗拉",
+        "start": "2026年12月3日",
+        "end": "2027年02月24日 23:59:00",
+        "exchangeQuantity": "200",
+        "guaranteeDraws": "110",
+        "probability": "0.3",
+        "coinIcon": "https://game.gtimg.cn/images/lol/act/a20261203ionicsparkaurora/tc-iocn2.png",
+        "description": ""
+      },
+      "shop": {
+        "currency": "medal",
+        "price": "2"
+      },
+      "ecommerce": {
+        "price": "888",
+        "bundleName": "离子火花 小小阿萝拉梦幻大礼包"
+      }
+    },
+    "remark": ""
+  },
+  "zoom": null,
+  "hasFinisher": true,
+  "remark": "",
+  "updatedAt": "2026-12-08T19:32:35.372581"
+}
