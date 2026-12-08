@@ -8,7 +8,7 @@
   "speciesEn": "Aurora",
   "rarity": "神话",
   "description": "据说胡萝卜对视力很有帮助，不过这些对耳朵大有好处！",
-  "patch": "",
+  "patch": "19.01",
   "image": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/tactician_chibiaurora_ionicspark/content/textures/t_icon_chibiaurora_ionicspark_ionicspark_tier1_chibi_aurora_ionicspark.png",
   "cardImage": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/tactician_chibiaurora_ionicspark/content/textures/t_loot_chibiaurora_ionicspark_ionicspark_tier1_chibi_aurora_ionicspark.png",
   "splashImage": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/tactician_chibiaurora_ionicspark/content/textures/t_mythic_chibi_ionicspark-aurora_2048x1152.png",
@@ -74,5 +74,5 @@
   "zoom": null,
   "hasFinisher": true,
   "remark": "",
-  "updatedAt": "2026-12-08T19:32:35.372581"
+  "updatedAt": "2026-12-08T20:49:24.186766"
 }
