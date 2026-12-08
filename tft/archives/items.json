@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:12:43.383876",
+  "updatedAt": "2026-12-08T16:13:10.799820",
   "version": "16.24 / 2026.S19",
   "counts": {
     "booms": 361,
@@ -615,9 +615,9 @@
     {
       "contentId": "025d0546-9c8e-4139-86a0-bc950ce5b05e",
       "itemId": 262003,
-      "name": "离子火花 小小阿萝拉 进攻特效",
+      "name": "离子火花 小小阿萝拉 怪奇喷涌",
       "rawName": "tft_damageskin_chibiaurora_ionicspark",
-      "image": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/loadouts/tftdamageskins/boom_chibi_yone.png",
+      "image": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/loadouts/tftdamageskins/boom_chibibriar_ionicspark.png",
       "largeImage": "",
       "rarity": "神话",
       "rarityValue": 1,
@@ -626,7 +626,7 @@
     {
       "contentId": "2c927260-cba5-48a1-80e3-ad927d5e53dc",
       "itemId": 253003,
-      "name": "离子火花 小小贝蕾亚 进攻特效",
+      "name": "离子火花 小小贝蕾亚 毙除",
       "rawName": "tft_damageskin_chibibriar_ionicspark",
       "image": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/loadouts/tftdamageskins/boom_chibibriar_ionicspark.png",
       "largeImage": "",
@@ -1759,7 +1759,7 @@
     {
       "contentId": "34adb2dd-d1ab-4e57-8be6-b79e2bf7e1f8",
       "itemId": 252003,
-      "name": "Ionicspark Fs",
+      "name": "离子心心火花！",
       "rawName": "tft_damageskin_ionicspark_fs",
       "image": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/loadouts/tftdamageskins/boom_fullscreen_ionicspark_lv7.png",
       "largeImage": "",
@@ -2058,7 +2058,7 @@
       "itemId": 131003,
       "name": "小小厄运小姐 枪林弹雨",
       "rawName": "小小厄运小姐 枪林弹雨",
-      "image": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/loadouts/tftdamageskins/boom_chibi_makeitrain.png",
+      "image": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/loadouts/tftdamageskins/chibi_boom_missfortune_battlebunny.png",
       "largeImage": "",
       "rarity": "传说",
       "rarityValue": 1,
@@ -3554,7 +3554,7 @@
       "itemId": 197003,
       "name": "不朽亚索 狂风绝息斩",
       "rawName": "不朽亚索 狂风绝息斩",
-      "image": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/loadouts/tftdamageskins/boom_chibi_yasuo_base.png",
+      "image": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/loadouts/tftdamageskins/boom_unboundyasuo_nightbringer.png",
       "largeImage": "",
       "rarity": "传说",
       "rarityValue": 1,
@@ -3851,7 +3851,7 @@
       "itemId": 121003,
       "name": "小小永恩 封尘绝念斩",
       "rawName": "小小永恩 封尘绝念斩",
-      "image": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/loadouts/tftdamageskins/boom_chibi_yone.png",
+      "image": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/loadouts/tftdamageskins/boom_chibi_yone_spiritblossom.png",
       "largeImage": "",
       "rarity": "传说",
       "rarityValue": 1,
