@@ -15,7 +15,7 @@
   "tagImage": "",
   "loadscreenImage": "",
   "promoImage": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/ui_store/content/textures/promobanners/t_pc_homehub_banner_large_chibi_ionicspark_aurora.png",
-  "emoteImage": "",
+  "emoteImage": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/emote_summoner/content/10163/textures/t_em_10163_chibi_aurora_ionicsparkdance_inventory_tft_accessories_1901.png",
   "tiers": [
     {
       "level": 1,
@@ -44,7 +44,7 @@
     "itemId": 262003,
     "name": "离子火花 小小阿萝拉 怪奇喷涌",
     "image": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/boom_chibiaurora_ionicspark/content/tier1/textures/t_boom_chibiaurora_ionicspark.png",
-    "largeImage": "",
+    "largeImage": "https://explore.communitydragon.org/tft/19.1.0/tft/plugins/gamefeatures/boom_chibiaurora_ionicspark/content/textures/t_mythicstore_chibiaurora_ionicspark.png",
     "sale": {
       "lottery": null,
       "shop": null,
@@ -55,5 +55,5 @@
   "zoom": null,
   "hasFinisher": true,
   "remark": "",
-  "updatedAt": "2026-12-08T19:14:46.413276"
+  "updatedAt": "2026-12-08T19:16:10.118374"
 }
