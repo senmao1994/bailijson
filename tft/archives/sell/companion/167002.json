@@ -25,19 +25,22 @@
   ],
   "sale": {
     "lottery": {
-      "activityName": "",
-      "start": "",
-      "end": "",
-      "exchangeQuantity": "",
-      "guaranteeDraws": "",
-      "probability": "",
-      "coinIcon": ""
+      "activityName": "离子火花 小小阿罗拉",
+      "start": "2026年12月3日",
+      "end": "2027年02月24日 23:59:00",
+      "exchangeQuantity": "1000",
+      "guaranteeDraws": "110",
+      "probability": "0.3",
+      "coinIcon": "https://game.gtimg.cn/images/lol/act/a20261203ionicsparkaurora/tc-iocn2.png"
     },
     "shop": {
       "currency": "medal",
-      "price": ""
+      "price": "10"
     },
-    "ecommerce": null
+    "ecommerce": {
+      "price": "888",
+      "bundleName": ""
+    }
   },
   "boom": {
     "contentId": "025d0546-9c8e-4139-86a0-bc950ce5b05e",
@@ -55,5 +58,5 @@
   "zoom": null,
   "hasFinisher": true,
   "remark": "",
-  "updatedAt": "2026-12-08T19:16:10.118374"
+  "updatedAt": "2026-12-08T19:18:02.276581"
 }
