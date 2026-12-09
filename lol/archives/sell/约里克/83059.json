@@ -34,7 +34,7 @@
     "priceType": "限定",
     "priceTypeChinese": "冰雪节",
     "priceStartDay": "2026年12月10日",
-    "priceEndDay": "预计2027年1月7日前下架",
+    "priceEndDay": "2026年12月31日23:59",
     "description": "",
     "hasFullGiftPack": false
   },
@@ -45,10 +45,10 @@
       "sortName": "小圣诞帽老公公 约里克",
       "colorName": "红色",
       "tencent": {
-        "price": 0,
-        "priceType": "暂无",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "price": 2000,
+        "priceType": "礼包",
+        "priceStartDay": "2026年12月10日",
+        "priceEndDay": "2026年12月31日23:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -82,10 +82,10 @@
       "sortName": "小胡须",
       "colorName": "蓝色",
       "tencent": {
-        "price": 0,
-        "priceType": "暂无",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "price": 2000,
+        "priceType": "限时直售",
+        "priceStartDay": "2026年12月10日",
+        "priceEndDay": "2026年12月31日23:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -119,10 +119,10 @@
       "sortName": "小铃铛",
       "colorName": "金黄",
       "tencent": {
-        "price": 0,
-        "priceType": "暂无",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "price": 2000,
+        "priceType": "限时直售",
+        "priceStartDay": "2026年12月10日",
+        "priceEndDay": "2026年12月31日23:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -156,10 +156,10 @@
       "sortName": "小礼物",
       "colorName": "深紫",
       "tencent": {
-        "price": 0,
-        "priceType": "暂无",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "price": 2000,
+        "priceType": "限时直售",
+        "priceStartDay": "2026年12月10日",
+        "priceEndDay": "2026年12月31日23:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -230,10 +230,10 @@
       "sortName": "小麋鹿",
       "colorName": "黑曜石",
       "tencent": {
-        "price": 0,
-        "priceType": "暂无",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "price": 2000,
+        "priceType": "限时直售",
+        "priceStartDay": "2026年12月10日",
+        "priceEndDay": "2026年12月31日23:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -304,10 +304,10 @@
       "sortName": "小圣诞树老公公 约里克",
       "colorName": "绿色",
       "tencent": {
-        "price": 0,
-        "priceType": "暂无",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "price": 2000,
+        "priceType": "限时直售",
+        "priceStartDay": "2026年12月10日",
+        "priceEndDay": "2026年12月31日23:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
