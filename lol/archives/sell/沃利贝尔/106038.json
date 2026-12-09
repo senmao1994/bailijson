@@ -34,7 +34,7 @@
     "priceType": "直售",
     "priceTypeChinese": "冰雪节",
     "priceStartDay": "2026年12月10日",
-    "priceEndDay": "预计2027年1月7日前下架",
+    "priceEndDay": "2026年12月31日23:59",
     "description": "",
     "hasFullGiftPack": true
   },
@@ -45,10 +45,10 @@
       "sortName": "会移动的圣诞树",
       "colorName": "红色",
       "tencent": {
-        "price": 0,
-        "priceType": "暂无",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "price": 2000,
+        "priceType": "礼包",
+        "priceStartDay": "2026年12月10日",
+        "priceEndDay": "2026年12月31日23:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -82,10 +82,10 @@
       "sortName": "给冰河一点颜色",
       "colorName": "蓝色",
       "tencent": {
-        "price": 0,
-        "priceType": "暂无",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "price": 2000,
+        "priceType": "限时直售",
+        "priceStartDay": "2026年12月10日",
+        "priceEndDay": "2026年12月31日23:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -119,10 +119,10 @@
       "sortName": "姜饼人代言人",
       "colorName": "橙色",
       "tencent": {
-        "price": 0,
-        "priceType": "暂无",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "price": 2000,
+        "priceType": "限时直售",
+        "priceStartDay": "2026年12月10日",
+        "priceEndDay": "2026年12月31日23:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -156,10 +156,10 @@
       "sortName": "冬夜里的气氛组",
       "colorName": "深紫",
       "tencent": {
-        "price": 0,
-        "priceType": "暂无",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "price": 2000,
+        "priceType": "限时直售",
+        "priceStartDay": "2026年12月10日",
+        "priceEndDay": "2026年12月31日23:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -230,10 +230,10 @@
       "sortName": "给大家的煤好祝福",
       "colorName": "黑曜石",
       "tencent": {
-        "price": 0,
-        "priceType": "暂无",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "price": 2000,
+        "priceType": "限时直售",
+        "priceStartDay": "2026年12月10日",
+        "priceEndDay": "2026年12月31日23:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
@@ -304,10 +304,10 @@
       "sortName": "参赛前的上门礼物",
       "colorName": "绿色",
       "tencent": {
-        "price": 0,
-        "priceType": "暂无",
-        "priceStartDay": "",
-        "priceEndDay": "",
+        "price": 2000,
+        "priceType": "限时直售",
+        "priceStartDay": "2026年12月10日",
+        "priceEndDay": "2026年12月31日23:59",
         "description": "",
         "hasFullGiftPack": false,
         "wildRiftSell": null
