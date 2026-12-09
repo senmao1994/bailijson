@@ -34,7 +34,7 @@
     "priceType": "限定",
     "priceTypeChinese": "冰雪节",
     "priceStartDay": "2026年12月10日",
-    "priceEndDay": "预计2027年1月7日前下架",
+    "priceEndDay": "2026年12月31日23:59",
     "description": "",
     "hasFullGiftPack": true
   },
@@ -46,7 +46,7 @@
       "colorName": "红色",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -83,7 +83,7 @@
       "colorName": "金黄",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -120,7 +120,7 @@
       "colorName": "浅紫",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -157,7 +157,7 @@
       "colorName": "绿色",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -194,7 +194,7 @@
       "colorName": "青绿色",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -231,7 +231,7 @@
       "colorName": "粉色",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -268,7 +268,7 @@
       "colorName": "珍珠白",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
@@ -305,7 +305,7 @@
       "colorName": "黑曜石",
       "tencent": {
         "price": 0,
-        "priceType": "暂无",
+        "priceType": "臻彩",
         "priceStartDay": "",
         "priceEndDay": "",
         "description": "",
