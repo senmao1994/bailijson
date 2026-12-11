@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-08T09:47:27.966668",
+  "updatedAt": "2026-12-11T19:55:56.446919",
   "count": 1106,
   "wikiMatched": 1094,
   "withRelease": 1083,
   "withCost": 805,
-  "wikiOnly": 16,
+  "wikiOnly": 15,
   "skins": [
     {
       "heroId": 10001,
@@ -18250,12 +18250,12 @@
     {
       "heroId": 10081,
       "skinId": 1008111,
-      "name": "",
+      "name": "午夜酋长 小利斯塔",
       "isBase": false,
-      "quality": "",
-      "price": 0,
+      "quality": "SKIN_QUALITY_EPIC",
+      "price": 890,
       "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Alistar_10.jpg",
-      "card": null,
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1008111.png",
       "wikiName": "Little Midnight Overlord",
       "heroEnName": "Alistar",
       "release": "2026-12-11",
@@ -18268,7 +18268,7 @@
       "newAnimations": true,
       "newRecall": true,
       "transforming": false,
-      "origin": "wiki",
+      "origin": "both",
       "wikiMatched": true
     },
     {
