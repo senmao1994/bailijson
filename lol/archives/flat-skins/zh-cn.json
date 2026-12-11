@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:47:26.072343",
+  "updatedAt": "2026-12-11T19:43:10.774635",
   "skins": [
     {
       "id": 1000,
@@ -1165,6 +1165,9 @@
       "artists": [
         3
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         167
       ],
@@ -1209,6 +1212,9 @@
       "artists": [
         37
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         39
       ],
@@ -1251,6 +1257,9 @@
       "lootEligible": 1,
       "release": "2012-10-26",
       "artists": [
+        4
+      ],
+      "features": [
         4
       ],
       "lineIds": [
@@ -1297,6 +1306,9 @@
       "artists": [
         7
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         49
       ],
@@ -1320,6 +1332,11 @@
         30,
         31
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         12
       ],
@@ -1341,6 +1358,11 @@
       "release": "2018-05-17",
       "artists": [
         21
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         36
@@ -1365,6 +1387,11 @@
         12,
         38
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         73
       ],
@@ -1386,6 +1413,11 @@
       "release": "2021-04-29",
       "artists": [
         39
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         145
@@ -1410,6 +1442,11 @@
         12,
         40
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         149
       ],
@@ -1433,6 +1470,11 @@
         12,
         41
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         144
       ],
@@ -1454,6 +1496,11 @@
       "release": "2025-04-30",
       "artists": [
         42
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         7
@@ -1586,6 +1633,9 @@
         0,
         1
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         53
       ],
@@ -1607,6 +1657,10 @@
       "release": "2015-03-16",
       "artists": [
         20
+      ],
+      "features": [
+        2,
+        3
       ],
       "lineIds": [
         121
@@ -1630,6 +1684,11 @@
       "artists": [
         46
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         13
       ],
@@ -1651,6 +1710,11 @@
       "release": "2018-08-21",
       "artists": [
         47
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         43
@@ -1675,6 +1739,11 @@
         12,
         48
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         45
       ],
@@ -1698,6 +1767,11 @@
         12,
         49
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         54
       ],
@@ -1716,9 +1790,15 @@
       "cost": 5,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2025-10-08",
       "artists": [
         15,
         45
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         178
@@ -1736,11 +1816,17 @@
       "championId": 4,
       "rarity": 2,
       "cost": 5,
-      "availability": 0,
+      "availability": 2,
       "lootEligible": 1,
+      "release": "2026-07-15",
       "artists": [
         12,
         16
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         232
@@ -2081,6 +2167,11 @@
       "artists": [
         55
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         88
       ],
@@ -2102,6 +2193,11 @@
       "release": "2016-03-10",
       "artists": [
         46
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         58
@@ -2125,6 +2221,11 @@
       "artists": [
         51
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         17
       ],
@@ -2147,6 +2248,11 @@
       "artists": [
         19
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         107
       ],
@@ -2168,6 +2274,11 @@
       "release": "2020-04-16",
       "artists": [
         10
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         92
@@ -2192,6 +2303,11 @@
         12,
         53
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         8
       ],
@@ -2215,6 +2331,11 @@
       "artists": [
         12
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         92
       ],
@@ -2236,6 +2357,11 @@
       "release": "2021-12-09",
       "artists": [
         39
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         23
@@ -2260,6 +2386,11 @@
         12,
         13
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         172
       ],
@@ -2282,6 +2413,11 @@
       "artists": [
         29
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         204
       ],
@@ -2298,12 +2434,18 @@
       "championId": 6,
       "rarity": 1,
       "cost": 6,
-      "availability": 0,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2026-06-10",
       "isPrestige": 1,
       "artists": [
         15,
         43
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         230
@@ -3503,9 +3645,9 @@
       "universeIds": [
         92
       ],
-      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/images/kayle_splash_tile_88.project_jade.jpg",
-      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/images/kayle_splash_uncentered_88.project_jade.jpg",
-      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/kayleloadscreen_88.project_jade.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/images/kayle_splash_tile_88.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/images/kayle_splash_uncentered_88.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/kayleloadscreen_88.jpg"
     },
     {
       "id": 11000,
@@ -3647,6 +3789,12 @@
       "artists": [
         19
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         18
       ],
@@ -3668,6 +3816,11 @@
       "release": "2017-04-26",
       "artists": [
         68
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         43
@@ -3691,6 +3844,11 @@
       "artists": [
         46
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         81
       ],
@@ -3712,6 +3870,11 @@
       "release": "2018-12-06",
       "artists": [
         32
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         47
@@ -3736,6 +3899,11 @@
         12,
         23
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         12
       ],
@@ -3759,6 +3927,11 @@
         12,
         48
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         133
       ],
@@ -3780,6 +3953,11 @@
       "release": "2021-12-09",
       "artists": [
         12
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         23
@@ -3804,6 +3982,11 @@
         12,
         69
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         171
       ],
@@ -3826,6 +4009,11 @@
       "isPrestige": 1,
       "artists": [
         39
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         171
@@ -3850,6 +4038,12 @@
         12,
         16
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         192
       ],
@@ -3871,6 +4065,11 @@
       "release": "2024-02-07",
       "artists": [
         42
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         201
@@ -3895,6 +4094,11 @@
         15,
         70
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         7
       ],
@@ -3911,10 +4115,17 @@
       "championId": 10,
       "rarity": 1,
       "cost": 8,
-      "availability": 0,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2026-04-15",
       "artists": [
         3
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         18
@@ -7322,6 +7533,9 @@
       "artists": [
         39
       ],
+      "features": [
+        1
+      ],
       "lineIds": [
         48
       ],
@@ -7345,6 +7559,9 @@
         30,
         31
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         61
       ],
@@ -7366,6 +7583,12 @@
       "release": "2011-05-05",
       "artists": [
         84
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         118
@@ -7389,6 +7612,10 @@
       "artists": [
         59
       ],
+      "features": [
+        1,
+        4
+      ],
       "lineIds": [
         38
       ],
@@ -7410,6 +7637,9 @@
       "release": "2013-05-23",
       "artists": [
         76
+      ],
+      "features": [
+        1
       ],
       "lineIds": [
         2
@@ -7433,6 +7663,12 @@
       "artists": [
         7
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         89
       ],
@@ -7454,6 +7690,11 @@
       "release": "2019-02-21",
       "artists": [
         59
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         96
@@ -7478,6 +7719,11 @@
         12,
         85
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         144
       ],
@@ -7499,6 +7745,11 @@
       "release": "2022-03-03",
       "artists": [
         9
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         143
@@ -7523,6 +7774,11 @@
         12,
         16
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         43
       ],
@@ -7545,6 +7801,11 @@
       "artists": [
         12,
         53
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         170
@@ -7584,6 +7845,9 @@
       "release": "2010-09-08",
       "artists": [
         61
+      ],
+      "features": [
+        4
       ],
       "lineIds": [
         39
@@ -7629,6 +7893,9 @@
       "artists": [
         51
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         121
       ],
@@ -7650,6 +7917,9 @@
       "release": "2010-12-14",
       "artists": [
         87
+      ],
+      "features": [
+        4
       ],
       "lineIds": [
         48
@@ -7695,6 +7965,9 @@
       "artists": [
         64
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         51
       ],
@@ -7716,6 +7989,11 @@
       "release": "2014-08-12",
       "artists": [
         5
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         10
@@ -7739,6 +8017,10 @@
       "artists": [
         86
       ],
+      "features": [
+        2,
+        3
+      ],
       "lineIds": [
         49
       ],
@@ -7760,6 +8042,11 @@
       "release": "2016-07-13",
       "artists": [
         22
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         15
@@ -7784,6 +8071,11 @@
         22,
         47
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         20
       ],
@@ -7805,6 +8097,12 @@
       "release": "2018-03-22",
       "artists": [
         19
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         65
@@ -7828,6 +8126,11 @@
       "artists": [
         10
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         20
       ],
@@ -7849,6 +8152,11 @@
       "release": "2019-10-24",
       "artists": [
         59
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         172
@@ -7874,6 +8182,11 @@
         15,
         78
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         172
       ],
@@ -7895,6 +8208,11 @@
       "release": "2021-07-22",
       "artists": [
         58
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         138
@@ -7918,6 +8236,12 @@
       "artists": [
         19
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         156
       ],
@@ -7940,6 +8264,12 @@
       "artists": [
         42,
         89
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         156
@@ -7965,6 +8295,11 @@
         15,
         78
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         172
       ],
@@ -7986,6 +8321,11 @@
       "release": "2023-03-09",
       "artists": [
         39
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         190
@@ -8010,6 +8350,11 @@
       "artists": [
         25
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         190
       ],
@@ -8033,6 +8378,11 @@
         12,
         56
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         154
       ],
@@ -8055,6 +8405,11 @@
       "artists": [
         29
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         137
       ],
@@ -8071,11 +8426,17 @@
       "championId": 20,
       "rarity": 1,
       "cost": 0,
-      "availability": 0,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2026-07-15",
       "artists": [
         12,
         53
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         232
@@ -9418,9 +9779,9 @@
       "universeIds": [
         139
       ],
-      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/images/jax_splash_tile_42.skins_jax_skin42.jpg",
-      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/images/jax_splash_uncentered_42.skins_jax_skin42.jpg",
-      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/jaxloadscreen_42.skins_jax_skin42.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/images/jax_splash_tile_42.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/images/jax_splash_uncentered_42.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/jaxloadscreen_42.jpg"
     },
     {
       "id": 25000,
@@ -11604,6 +11965,9 @@
       "artists": [
         3
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         167
       ],
@@ -11625,6 +11989,12 @@
       "release": "2010-05-11",
       "artists": [
         3
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         102
@@ -11648,6 +12018,9 @@
       "artists": [
         3
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         72
       ],
@@ -11670,6 +12043,9 @@
       "artists": [
         3
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         100
       ],
@@ -11691,6 +12067,12 @@
       "release": "2012-08-03",
       "artists": [
         96
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         25
@@ -11715,6 +12097,9 @@
         0,
         20
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         32
       ],
@@ -11736,6 +12121,11 @@
       "release": "2018-07-13",
       "artists": [
         32
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         44
@@ -11760,6 +12150,11 @@
         12,
         25
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         139
       ],
@@ -11783,6 +12178,11 @@
         12,
         16
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         190
       ],
@@ -11805,6 +12205,11 @@
       "artists": [
         60
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         61
       ],
@@ -11821,11 +12226,17 @@
       "championId": 30,
       "rarity": 2,
       "cost": 6,
-      "availability": 0,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2026-01-08",
       "artists": [
         12,
         16
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         224
@@ -12518,9 +12929,9 @@
       "features": [
         4
       ],
-      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/images/rammus_splash_tile_35.project_jade.jpg",
-      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/images/rammus_splash_uncentered_35.project_jade.jpg",
-      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/rammusloadscreen_35.project_jade.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/images/rammus_splash_tile_35.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/images/rammus_splash_uncentered_35.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/rammusloadscreen_35.jpg"
     },
     {
       "id": 34000,
@@ -13385,6 +13796,12 @@
         12,
         25
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         100
       ],
@@ -13407,6 +13824,9 @@
       "artists": [
         12,
         100
+      ],
+      "features": [
+        4
       ],
       "lineIds": [
         88
@@ -13431,6 +13851,9 @@
         12,
         24
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         80
       ],
@@ -13454,6 +13877,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         38
       ],
@@ -13475,6 +13903,9 @@
       "release": "2013-05-23",
       "artists": [
         76
+      ],
+      "features": [
+        4
       ],
       "lineIds": [
         2
@@ -13498,6 +13929,11 @@
       "artists": [
         20
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         15
       ],
@@ -13519,6 +13955,11 @@
       "release": "2016-06-01",
       "artists": [
         46
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         34
@@ -13542,6 +13983,11 @@
       "artists": [
         72
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         47
       ],
@@ -13564,6 +14010,11 @@
       "artists": [
         12,
         56
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         197
@@ -16883,9 +17334,9 @@
       "universeIds": [
         139
       ],
-      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/images/veigar_splash_tile_67.skins_veigar_skin67.jpg",
-      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/images/veigar_splash_uncentered_67.skins_veigar_skin67.jpg",
-      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/veigarloadscreen_67.skins_veigar_skin67.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/images/veigar_splash_tile_67.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/images/veigar_splash_uncentered_67.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/veigarloadscreen_67.jpg"
     },
     {
       "id": 48000,
@@ -18405,16 +18856,16 @@
       "universeIds": [
         67
       ],
-      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/images/blitzcrank_splash_tile_75.project_jade.jpg",
-      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/images/blitzcrank_splash_uncentered_75.project_jade.jpg",
-      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/blitzcrankloadscreen_75.project_jade.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/images/blitzcrank_splash_tile_75.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/images/blitzcrank_splash_uncentered_75.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/blitzcrankloadscreen_75.jpg"
     },
     {
       "id": 53076,
       "name": "铁锈浓浓 布里茨",
       "championId": 48,
       "rarity": 0,
-      "cost": 0,
+      "cost": 10,
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-07-29",
@@ -18430,9 +18881,9 @@
       "universeIds": [
         67
       ],
-      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_tile_76.project_jade.jpg",
-      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_uncentered_76.project_jade.jpg",
-      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/blitzcrankloadscreen_76.project_jade.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_tile_76.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_uncentered_76.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/blitzcrankloadscreen_76.jpg"
     },
     {
       "id": 54000,
@@ -20414,6 +20865,9 @@
       "artists": [
         118
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         7
       ],
@@ -20435,6 +20889,10 @@
       "release": "2013-02-08",
       "artists": [
         3
+      ],
+      "features": [
+        1,
+        4
       ],
       "lineIds": [
         53
@@ -20480,6 +20938,12 @@
       "artists": [
         21
       ],
+      "features": [
+        1,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         44
       ],
@@ -20503,6 +20967,11 @@
         19,
         32
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         75
       ],
@@ -20525,6 +20994,11 @@
       "artists": [
         59
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         40
       ],
@@ -20546,6 +21020,11 @@
       "release": "2020-07-02",
       "artists": [
         12
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         15
@@ -20570,6 +21049,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         142
       ],
@@ -20593,6 +21077,11 @@
         12,
         85
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         8
       ],
@@ -20614,6 +21103,11 @@
       "release": "2023-04-20",
       "artists": [
         29
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         193
@@ -20638,6 +21132,11 @@
         12,
         24
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         188
       ],
@@ -20654,12 +21153,18 @@
       "championId": 54,
       "rarity": 1,
       "cost": 6,
-      "availability": 0,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2025-08-27",
       "isPrestige": 1,
       "artists": [
         12,
         16
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         219
@@ -21356,6 +21861,9 @@
       "artists": [
         3
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         55
       ],
@@ -21377,6 +21885,12 @@
       "release": "2014-10-28",
       "artists": [
         55
+      ],
+      "features": [
+        1,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         87
@@ -21400,6 +21914,12 @@
       "artists": [
         20
       ],
+      "features": [
+        1,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         55
       ],
@@ -21421,6 +21941,12 @@
       "release": "2018-04-04",
       "artists": [
         29
+      ],
+      "features": [
+        1,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         69
@@ -21446,6 +21972,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         113
       ],
@@ -21469,6 +22000,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         58
       ],
@@ -21487,8 +22023,14 @@
       "cost": 5,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2025-11-05",
       "artists": [
         42
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         127
@@ -21937,6 +22479,9 @@
       "artists": [
         42
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         55
       ],
@@ -21960,6 +22505,10 @@
         15,
         45
       ],
+      "features": [
+        2,
+        3
+      ],
       "lineIds": [
         99
       ],
@@ -21981,6 +22530,11 @@
       "release": "2013-09-09",
       "artists": [
         97
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         15
@@ -22027,6 +22581,11 @@
         15,
         44
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         51
       ],
@@ -22048,6 +22607,12 @@
       "release": "2017-04-05",
       "artists": [
         47
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         81
@@ -22071,6 +22636,11 @@
       "artists": [
         22
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         31
       ],
@@ -22092,6 +22662,11 @@
       "release": "2019-12-12",
       "artists": [
         12
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         193
@@ -22117,6 +22692,11 @@
         15,
         104
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         193
       ],
@@ -22139,6 +22719,11 @@
       "artists": [
         19
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         130
       ],
@@ -22160,6 +22745,12 @@
       "release": "2020-10-01",
       "artists": [
         19
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         135
@@ -22185,6 +22776,11 @@
         15,
         104
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         193
       ],
@@ -22207,6 +22803,11 @@
       "artists": [
         12,
         41
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         165
@@ -22231,6 +22832,12 @@
         15,
         45
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         201
       ],
@@ -22253,6 +22860,12 @@
       "artists": [
         42,
         89
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         201
@@ -22277,6 +22890,11 @@
         36,
         69
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         207
       ],
@@ -22299,6 +22917,11 @@
       "artists": [
         15,
         44
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         192
@@ -26935,9 +27558,9 @@
       "championId": 73,
       "rarity": 2,
       "cost": 5,
-      "availability": 4,
+      "availability": 0,
       "lootEligible": 1,
-      "isUpcoming": 1,
+      "release": "2026-12-09",
       "artists": [
         3
       ],
@@ -26952,9 +27575,9 @@
       "universeIds": [
         28
       ],
-      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/images/yorick_splash_tile_59.skins_yorick_skin59.jpg",
-      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/images/yorick_splash_uncentered_59.skins_yorick_skin59.jpg",
-      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/yorickloadscreen_59.skins_yorick_skin59.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/images/yorick_splash_tile_59.skins_yorick_skin59.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/images/yorick_splash_uncentered_59.skins_yorick_skin59.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/yorickloadscreen_59.skins_yorick_skin59.jpg"
     },
     {
       "id": 84000,
@@ -29921,9 +30544,9 @@
       "championId": 80,
       "rarity": 0,
       "cost": 0,
-      "availability": 4,
-      "lootEligible": 1,
-      "isUpcoming": 1,
+      "availability": 3,
+      "lootEligible": 0,
+      "release": "2026-12-09",
       "artists": [
         3
       ],
@@ -29938,9 +30561,9 @@
       "universeIds": [
         80
       ],
-      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_tile_73.skins_riven_skin73.jpg",
-      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_uncentered_73.skins_riven_skin73.jpg",
-      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/rivenloadscreen_73.skins_riven_skin73.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_tile_73.skins_riven_skin73.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_uncentered_73.skins_riven_skin73.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/rivenloadscreen_73.skins_riven_skin73.jpg"
     },
     {
       "id": 96000,
@@ -30015,6 +30638,10 @@
       "artists": [
         3
       ],
+      "features": [
+        2,
+        3
+      ],
       "lineIds": [
         167
       ],
@@ -30036,6 +30663,10 @@
       "release": "2010-12-14",
       "artists": [
         3
+      ],
+      "features": [
+        1,
+        4
       ],
       "lineIds": [
         48
@@ -30059,6 +30690,9 @@
       "artists": [
         3
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         54
       ],
@@ -30079,6 +30713,9 @@
       "lootEligible": 1,
       "release": "2011-09-19",
       "artists": [
+        4
+      ],
+      "features": [
         4
       ],
       "lineIds": [
@@ -30103,6 +30740,11 @@
       "artists": [
         3
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         100
       ],
@@ -30124,6 +30766,11 @@
       "release": "2014-11-25",
       "artists": [
         3
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         25
@@ -30147,6 +30794,11 @@
       "artists": [
         19
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         61
       ],
@@ -30168,6 +30820,11 @@
       "release": "2017-12-07",
       "artists": [
         39
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         40
@@ -30192,6 +30849,11 @@
         12,
         38
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         95
       ],
@@ -30213,6 +30875,11 @@
       "release": "2021-03-04",
       "artists": [
         77
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         143
@@ -30237,6 +30904,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         162
       ],
@@ -30259,6 +30931,11 @@
       "artists": [
         12,
         13
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         139
@@ -30283,6 +30960,11 @@
         12,
         16
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         7
       ],
@@ -30299,11 +30981,16 @@
       "championId": 81,
       "rarity": 1,
       "cost": 0,
-      "availability": 0,
+      "availability": 4,
       "lootEligible": 1,
       "isPrestige": 1,
       "artists": [
         3
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         234
@@ -33322,9 +34009,9 @@
       "championId": 89,
       "rarity": 2,
       "cost": 5,
-      "availability": 4,
+      "availability": 0,
       "lootEligible": 1,
-      "isUpcoming": 1,
+      "release": "2026-12-09",
       "artists": [
         3
       ],
@@ -33339,9 +34026,9 @@
       "universeIds": [
         28
       ],
-      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/images/volibear_splash_tile_38.skins_volibear_skin38.jpg",
-      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/images/volibear_splash_uncentered_38.skins_volibear_skin38.jpg",
-      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/volibearloadscreen_38.skins_volibear_skin38.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/images/volibear_splash_tile_38.skins_volibear_skin38.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/images/volibear_splash_uncentered_38.skins_volibear_skin38.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/volibearloadscreen_38.skins_volibear_skin38.jpg"
     },
     {
       "id": 107000,
@@ -36846,6 +37533,10 @@
       "artists": [
         3
       ],
+      "features": [
+        1,
+        4
+      ],
       "lineIds": [
         35
       ],
@@ -36867,6 +37558,11 @@
       "release": "2014-09-09",
       "artists": [
         55
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         66
@@ -36890,6 +37586,11 @@
       "artists": [
         68
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         62
       ],
@@ -36912,6 +37613,11 @@
       "artists": [
         72
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         44
       ],
@@ -36933,6 +37639,11 @@
       "release": "2018-09-27",
       "artists": [
         59
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         8
@@ -36957,6 +37668,11 @@
         12,
         120
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         73
       ],
@@ -36980,6 +37696,11 @@
         12,
         13
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         55
       ],
@@ -37001,6 +37722,11 @@
       "release": "2024-03-20",
       "artists": [
         42
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         202
@@ -39097,6 +39823,11 @@
       "artists": [
         97
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         86
       ],
@@ -39118,6 +39849,11 @@
       "release": "2018-08-16",
       "artists": [
         72
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         35
@@ -39142,6 +39878,11 @@
         15,
         75
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         135
       ],
@@ -39164,6 +39905,11 @@
       "artists": [
         15,
         54
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         192
@@ -39188,6 +39934,12 @@
         12,
         53
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         154
       ],
@@ -39204,10 +39956,17 @@
       "championId": 107,
       "rarity": 1,
       "cost": 8,
-      "availability": 0,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2026-02-19",
       "artists": [
         25
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         154
@@ -40125,6 +40884,12 @@
       "artists": [
         51
       ],
+      "features": [
+        1,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         65
       ],
@@ -40149,6 +40914,11 @@
         22,
         29
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         91
       ],
@@ -40172,6 +40942,11 @@
       "artists": [
         19
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         91
       ],
@@ -40193,6 +40968,11 @@
       "release": "2019-04-23",
       "artists": [
         19
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         107
@@ -40216,6 +40996,11 @@
       "artists": [
         22
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         10
       ],
@@ -40237,6 +41022,11 @@
       "release": "2020-10-29",
       "artists": [
         29
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         91
@@ -40261,6 +41051,11 @@
       "artists": [
         29
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         91
       ],
@@ -40282,6 +41077,11 @@
       "release": "2021-10-21",
       "artists": [
         12
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         135
@@ -40306,6 +41106,11 @@
       "artists": [
         19
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         91
       ],
@@ -40328,6 +41133,12 @@
       "artists": [
         58
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         161
       ],
@@ -40349,6 +41160,11 @@
       "release": "2023-05-03",
       "artists": [
         39
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         192
@@ -40373,6 +41189,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         201
       ],
@@ -40396,6 +41217,11 @@
         42,
         89
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         44
       ],
@@ -40418,6 +41244,12 @@
       "artists": [
         14
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         204
       ],
@@ -40436,8 +41268,14 @@
       "cost": 5,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2026-11-04",
       "artists": [
         3
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         91
@@ -41840,6 +42678,11 @@
         0,
         1
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         25
       ],
@@ -41861,6 +42704,11 @@
       "release": "2015-01-28",
       "artists": [
         20
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         24
@@ -41907,6 +42755,11 @@
         12,
         23
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         86
       ],
@@ -41929,6 +42782,11 @@
       "artists": [
         12,
         139
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         129
@@ -41953,6 +42811,11 @@
         12,
         26
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         143
       ],
@@ -41971,9 +42834,16 @@
       "cost": 2,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2026-05-28",
       "artists": [
         12,
         56
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         203
@@ -42559,6 +43429,11 @@
         12,
         40
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         11
       ],
@@ -42581,6 +43456,11 @@
       "artists": [
         12,
         13
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         43
@@ -42605,6 +43485,11 @@
         15,
         45
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         206
       ],
@@ -42623,9 +43508,15 @@
       "cost": 5,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2026-08-12",
       "artists": [
         12,
         24
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         191
@@ -44176,6 +45067,11 @@
       "artists": [
         47
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         26
       ],
@@ -44220,6 +45116,11 @@
       "artists": [
         19
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         55
       ],
@@ -44241,6 +45142,11 @@
       "release": "2021-05-13",
       "artists": [
         12
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         146
@@ -44265,6 +45171,11 @@
         12,
         93
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         39
       ],
@@ -44287,6 +45198,11 @@
       "artists": [
         60
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         139
       ],
@@ -44305,8 +45221,14 @@
       "cost": 5,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2026-04-01",
       "artists": [
         60
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         210
@@ -47677,9 +48599,9 @@
       "championId": 137,
       "rarity": 2,
       "cost": 5,
-      "availability": 4,
+      "availability": 0,
       "lootEligible": 1,
-      "isUpcoming": 1,
+      "release": "2026-12-09",
       "artists": [
         3
       ],
@@ -47694,9 +48616,9 @@
       "universeIds": [
         28
       ],
-      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/images/nami_splash_tile_69.skins_nami_skin69.jpg",
-      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/images/nami_splash_uncentered_69.skins_nami_skin69.jpg",
-      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/namiloadscreen_69.skins_nami_skin69.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/images/nami_splash_tile_69.skins_nami_skin69.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/images/nami_splash_uncentered_69.skins_nami_skin69.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/namiloadscreen_69.skins_nami_skin69.jpg"
     },
     {
       "id": 268000,
@@ -49049,6 +49971,11 @@
         0,
         20
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         59
       ],
@@ -49070,6 +49997,11 @@
       "release": "2015-06-25",
       "artists": [
         20
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         15
@@ -49093,6 +50025,11 @@
       "artists": [
         12
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         129
       ],
@@ -49114,6 +50051,11 @@
       "release": "2022-01-06",
       "artists": [
         12
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         58
@@ -49137,6 +50079,11 @@
       "artists": [
         12,
         53
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         206
@@ -53336,6 +54283,11 @@
         12,
         33
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         65
       ],
@@ -53359,6 +54311,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         170
       ],
@@ -53381,6 +54338,11 @@
       "artists": [
         15,
         70
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         198
@@ -53406,6 +54368,11 @@
         15,
         70
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         198
       ],
@@ -53428,6 +54395,9 @@
       "artists": [
         15,
         43
+      ],
+      "features": [
+        4
       ],
       "lineIds": [
         211
@@ -53636,6 +54606,34 @@
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin21/nilahloadscreen_21.jpg"
     },
     {
+      "id": 895030,
+      "name": "暗星侍长 尼菈",
+      "championId": 166,
+      "rarity": 2,
+      "cost": 5,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "features": [
+        2,
+        3,
+        4
+      ],
+      "lineIds": [
+        43,
+        44
+      ],
+      "universeIds": [
+        5
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/images/nilah_splash_tile_30.skins_nilah_skin30.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/images/nilah_splash_uncentered_30.skins_nilah_skin30.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/nilahloadscreen_30.skins_nilah_skin30.jpg"
+    },
+    {
       "id": 897000,
       "name": "纳祖芒荣耀",
       "championId": 167,
@@ -53665,6 +54663,11 @@
         12,
         53
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         186
       ],
@@ -53687,6 +54690,11 @@
       "isPrestige": 1,
       "artists": [
         2
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         186
@@ -53712,6 +54720,11 @@
         29,
         39
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         199
       ],
@@ -53730,9 +54743,15 @@
       "cost": 5,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2026-10-07",
       "artists": [
         15,
         45
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         199

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:47:26.191867",
+  "updatedAt": "2026-12-11T19:43:10.894134",
   "skins": [
     {
       "id": 1000,
@@ -1165,6 +1165,9 @@
       "artists": [
         3
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         167
       ],
@@ -1209,6 +1212,9 @@
       "artists": [
         37
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         39
       ],
@@ -1251,6 +1257,9 @@
       "lootEligible": 1,
       "release": "2012-10-26",
       "artists": [
+        4
+      ],
+      "features": [
         4
       ],
       "lineIds": [
@@ -1297,6 +1306,9 @@
       "artists": [
         7
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         49
       ],
@@ -1320,6 +1332,11 @@
         30,
         31
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         12
       ],
@@ -1341,6 +1358,11 @@
       "release": "2018-05-17",
       "artists": [
         21
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         36
@@ -1365,6 +1387,11 @@
         12,
         38
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         73
       ],
@@ -1386,6 +1413,11 @@
       "release": "2021-04-29",
       "artists": [
         39
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         145
@@ -1410,6 +1442,11 @@
         12,
         40
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         149
       ],
@@ -1433,6 +1470,11 @@
         12,
         41
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         144
       ],
@@ -1455,6 +1497,11 @@
       "artists": [
         42
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         7
       ],
@@ -1464,6 +1511,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin45/images/twistedfate_splash_tile_45.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin45/images/twistedfate_splash_uncentered_45.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin45/twistedfateloadscreen_45.jpg"
+    },
+    {
+      "id": 4055,
+      "name": "Timeless Victorious Twisted Fate",
+      "championId": 3,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin45/images/twistedfate_splash_tile_45.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin45/images/twistedfate_splash_uncentered_45.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin45/twistedfateloadscreen_45.jpg"
     },
     {
       "id": 5000,
@@ -1586,6 +1655,9 @@
         0,
         1
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         53
       ],
@@ -1607,6 +1679,10 @@
       "release": "2015-03-16",
       "artists": [
         20
+      ],
+      "features": [
+        2,
+        3
       ],
       "lineIds": [
         121
@@ -1630,6 +1706,11 @@
       "artists": [
         46
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         13
       ],
@@ -1651,6 +1732,11 @@
       "release": "2018-08-21",
       "artists": [
         47
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         43
@@ -1675,6 +1761,11 @@
         12,
         48
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         45
       ],
@@ -1698,6 +1789,11 @@
         12,
         49
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         54
       ],
@@ -1716,9 +1812,15 @@
       "cost": 5,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2025-10-08",
       "artists": [
         15,
         45
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         178
@@ -1736,11 +1838,17 @@
       "championId": 4,
       "rarity": 3,
       "cost": 5,
-      "availability": 0,
+      "availability": 2,
       "lootEligible": 1,
+      "release": "2026-07-15",
       "artists": [
         12,
         16
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         232
@@ -2081,6 +2189,11 @@
       "artists": [
         55
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         88
       ],
@@ -2102,6 +2215,11 @@
       "release": "2016-03-10",
       "artists": [
         46
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         58
@@ -2125,6 +2243,11 @@
       "artists": [
         51
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         17
       ],
@@ -2147,6 +2270,11 @@
       "artists": [
         19
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         107
       ],
@@ -2168,6 +2296,11 @@
       "release": "2020-04-16",
       "artists": [
         10
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         92
@@ -2192,6 +2325,11 @@
         12,
         53
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         8
       ],
@@ -2215,6 +2353,11 @@
       "artists": [
         12
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         92
       ],
@@ -2236,6 +2379,11 @@
       "release": "2021-12-09",
       "artists": [
         39
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         23
@@ -2260,6 +2408,11 @@
         12,
         13
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         172
       ],
@@ -2282,6 +2435,11 @@
       "artists": [
         29
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         204
       ],
@@ -2298,12 +2456,18 @@
       "championId": 6,
       "rarity": 2,
       "cost": 6,
-      "availability": 0,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2026-06-10",
       "isPrestige": 1,
       "artists": [
         15,
         43
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         230
@@ -3503,9 +3667,9 @@
       "universeIds": [
         92
       ],
-      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/images/kayle_splash_tile_88.project_jade.jpg",
-      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/images/kayle_splash_uncentered_88.project_jade.jpg",
-      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/kayleloadscreen_88.project_jade.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/images/kayle_splash_tile_88.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/images/kayle_splash_uncentered_88.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/kayleloadscreen_88.jpg"
     },
     {
       "id": 11000,
@@ -3647,6 +3811,12 @@
       "artists": [
         19
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         18
       ],
@@ -3668,6 +3838,11 @@
       "release": "2017-04-26",
       "artists": [
         68
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         43
@@ -3691,6 +3866,11 @@
       "artists": [
         46
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         81
       ],
@@ -3712,6 +3892,11 @@
       "release": "2018-12-06",
       "artists": [
         32
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         47
@@ -3736,6 +3921,11 @@
         12,
         23
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         12
       ],
@@ -3759,6 +3949,11 @@
         12,
         48
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         133
       ],
@@ -3780,6 +3975,11 @@
       "release": "2021-12-09",
       "artists": [
         12
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         23
@@ -3804,6 +4004,11 @@
         12,
         69
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         171
       ],
@@ -3826,6 +4031,11 @@
       "isPrestige": 1,
       "artists": [
         39
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         171
@@ -3850,6 +4060,12 @@
         12,
         16
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         192
       ],
@@ -3871,6 +4087,11 @@
       "release": "2024-02-07",
       "artists": [
         42
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         201
@@ -3895,6 +4116,11 @@
         15,
         70
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         7
       ],
@@ -3911,10 +4137,17 @@
       "championId": 10,
       "rarity": 2,
       "cost": 8,
-      "availability": 0,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2026-04-15",
       "artists": [
         3
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         18
@@ -3925,6 +4158,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin116/images/masteryi_splash_tile_116.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin116/images/masteryi_splash_uncentered_116.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin116/masteryiloadscreen_116.jpg"
+    },
+    {
+      "id": 11117,
+      "name": "Timeless Victorious Master Yi",
+      "championId": 10,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin106/images/masteryi_splash_tile_106.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin106/images/masteryi_splash_uncentered_106.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin106/masteryiloadscreen_106.jpg"
     },
     {
       "id": 12000,
@@ -5478,6 +5733,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin72/images/sivir_splash_tile_72.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin72/images/sivir_splash_uncentered_72.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin72/sivirloadscreen_72.jpg"
+    },
+    {
+      "id": 15081,
+      "name": "Timeless Victorious Sivir",
+      "championId": 14,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/images/sivir_splash_tile_8.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/images/sivir_splash_uncentered_8.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/sivirloadscreen_8.jpg"
     },
     {
       "id": 16000,
@@ -7322,6 +7599,9 @@
       "artists": [
         39
       ],
+      "features": [
+        1
+      ],
       "lineIds": [
         48
       ],
@@ -7345,6 +7625,9 @@
         30,
         31
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         61
       ],
@@ -7366,6 +7649,12 @@
       "release": "2011-05-05",
       "artists": [
         84
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         118
@@ -7389,6 +7678,10 @@
       "artists": [
         59
       ],
+      "features": [
+        1,
+        4
+      ],
       "lineIds": [
         38
       ],
@@ -7410,6 +7703,9 @@
       "release": "2013-05-23",
       "artists": [
         76
+      ],
+      "features": [
+        1
       ],
       "lineIds": [
         2
@@ -7433,6 +7729,12 @@
       "artists": [
         7
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         89
       ],
@@ -7454,6 +7756,11 @@
       "release": "2019-02-21",
       "artists": [
         59
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         96
@@ -7478,6 +7785,11 @@
         12,
         85
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         144
       ],
@@ -7499,6 +7811,11 @@
       "release": "2022-03-03",
       "artists": [
         9
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         143
@@ -7523,6 +7840,11 @@
         12,
         16
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         43
       ],
@@ -7545,6 +7867,11 @@
       "artists": [
         12,
         53
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         170
@@ -7584,6 +7911,9 @@
       "release": "2010-09-08",
       "artists": [
         61
+      ],
+      "features": [
+        4
       ],
       "lineIds": [
         39
@@ -7629,6 +7959,9 @@
       "artists": [
         51
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         121
       ],
@@ -7650,6 +7983,9 @@
       "release": "2010-12-14",
       "artists": [
         87
+      ],
+      "features": [
+        4
       ],
       "lineIds": [
         48
@@ -7695,6 +8031,9 @@
       "artists": [
         64
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         51
       ],
@@ -7716,6 +8055,11 @@
       "release": "2014-08-12",
       "artists": [
         5
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         10
@@ -7739,6 +8083,10 @@
       "artists": [
         86
       ],
+      "features": [
+        2,
+        3
+      ],
       "lineIds": [
         49
       ],
@@ -7760,6 +8108,11 @@
       "release": "2016-07-13",
       "artists": [
         22
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         15
@@ -7784,6 +8137,11 @@
         22,
         47
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         20
       ],
@@ -7805,6 +8163,12 @@
       "release": "2018-03-22",
       "artists": [
         19
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         65
@@ -7828,6 +8192,11 @@
       "artists": [
         10
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         20
       ],
@@ -7849,6 +8218,11 @@
       "release": "2019-10-24",
       "artists": [
         59
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         172
@@ -7874,6 +8248,11 @@
         15,
         78
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         172
       ],
@@ -7895,6 +8274,11 @@
       "release": "2021-07-22",
       "artists": [
         58
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         138
@@ -7918,6 +8302,12 @@
       "artists": [
         19
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         156
       ],
@@ -7940,6 +8330,12 @@
       "artists": [
         42,
         89
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         156
@@ -7965,6 +8361,11 @@
         15,
         78
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         172
       ],
@@ -7986,6 +8387,11 @@
       "release": "2023-03-09",
       "artists": [
         39
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         190
@@ -8010,6 +8416,11 @@
       "artists": [
         25
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         190
       ],
@@ -8033,6 +8444,11 @@
         12,
         56
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         154
       ],
@@ -8055,6 +8471,11 @@
       "artists": [
         29
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         137
       ],
@@ -8071,11 +8492,17 @@
       "championId": 20,
       "rarity": 2,
       "cost": 0,
-      "availability": 0,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2026-07-15",
       "artists": [
         12,
         53
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         232
@@ -8970,6 +9397,28 @@
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin37/tryndamereloadscreen_37.jpg"
     },
     {
+      "id": 23047,
+      "name": "Timeless Victorious Tryndamere",
+      "championId": 22,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin27/images/tryndamere_splash_tile_27.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin27/images/tryndamere_splash_uncentered_27.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin27/tryndamereloadscreen_27.jpg"
+    },
+    {
       "id": 24000,
       "name": "Jax",
       "championId": 23,
@@ -9418,9 +9867,9 @@
       "universeIds": [
         139
       ],
-      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/images/jax_splash_tile_42.skins_jax_skin42.jpg",
-      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/images/jax_splash_uncentered_42.skins_jax_skin42.jpg",
-      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/jaxloadscreen_42.skins_jax_skin42.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/images/jax_splash_tile_42.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/images/jax_splash_uncentered_42.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/jaxloadscreen_42.jpg"
     },
     {
       "id": 25000,
@@ -9895,6 +10344,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin81/images/morgana_splash_tile_81.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin81/images/morgana_splash_uncentered_81.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin81/morganaloadscreen_81.jpg"
+    },
+    {
+      "id": 25085,
+      "name": "Timeless Victorious Morgana",
+      "championId": 24,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin06/images/morgana_splash_tile_6.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin06/images/morgana_splash_uncentered_6.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin06/morganaloadscreen_6.jpg"
     },
     {
       "id": 26000,
@@ -11604,6 +12075,9 @@
       "artists": [
         3
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         167
       ],
@@ -11625,6 +12099,12 @@
       "release": "2010-05-11",
       "artists": [
         3
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         102
@@ -11648,6 +12128,9 @@
       "artists": [
         3
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         72
       ],
@@ -11670,6 +12153,9 @@
       "artists": [
         3
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         100
       ],
@@ -11691,6 +12177,12 @@
       "release": "2012-08-03",
       "artists": [
         96
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         25
@@ -11715,6 +12207,9 @@
         0,
         20
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         32
       ],
@@ -11736,6 +12231,11 @@
       "release": "2018-07-13",
       "artists": [
         32
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         44
@@ -11760,6 +12260,11 @@
         12,
         25
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         139
       ],
@@ -11783,6 +12288,11 @@
         12,
         16
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         190
       ],
@@ -11805,6 +12315,11 @@
       "artists": [
         60
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         61
       ],
@@ -11821,11 +12336,17 @@
       "championId": 30,
       "rarity": 3,
       "cost": 6,
-      "availability": 0,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2026-01-08",
       "artists": [
         12,
         16
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         224
@@ -11836,6 +12357,33 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/images/chogath_splash_tile_41.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/images/chogath_splash_uncentered_41.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/chogathloadscreen_41.jpg"
+    },
+    {
+      "id": 31050,
+      "name": "Vilemaw Cho'Gath",
+      "championId": 30,
+      "rarity": 3,
+      "cost": 5,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "features": [
+        2,
+        3,
+        4
+      ],
+      "lineIds": [
+        234
+      ],
+      "universeIds": [
+        139
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/images/chogath_splash_tile_50.skins_chogath_skin50.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/images/chogath_splash_uncentered_50.skins_chogath_skin50.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/chogathloadscreen_50.skins_chogath_skin50.jpg"
     },
     {
       "id": 32000,
@@ -12518,9 +13066,9 @@
       "features": [
         4
       ],
-      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/images/rammus_splash_tile_35.project_jade.jpg",
-      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/images/rammus_splash_uncentered_35.project_jade.jpg",
-      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/rammusloadscreen_35.project_jade.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/images/rammus_splash_tile_35.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/images/rammus_splash_uncentered_35.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/rammusloadscreen_35.jpg"
     },
     {
       "id": 34000,
@@ -12869,6 +13417,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin56/images/anivia_splash_tile_56.skins_anivia_skin56.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin56/images/anivia_splash_uncentered_56.skins_anivia_skin56.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin56/anivialoadscreen_56.skins_anivia_skin56.jpg"
+    },
+    {
+      "id": 34065,
+      "name": "Timeless Victorious Anivia",
+      "championId": 33,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin46/images/anivia_splash_tile_46.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin46/images/anivia_splash_uncentered_46.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin46/anivialoadscreen_46.jpg"
     },
     {
       "id": 35000,
@@ -13385,6 +13955,12 @@
         12,
         25
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         100
       ],
@@ -13407,6 +13983,9 @@
       "artists": [
         12,
         100
+      ],
+      "features": [
+        4
       ],
       "lineIds": [
         88
@@ -13431,6 +14010,9 @@
         12,
         24
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         80
       ],
@@ -13454,6 +14036,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         38
       ],
@@ -13475,6 +14062,9 @@
       "release": "2013-05-23",
       "artists": [
         76
+      ],
+      "features": [
+        4
       ],
       "lineIds": [
         2
@@ -13498,6 +14088,11 @@
       "artists": [
         20
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         15
       ],
@@ -13519,6 +14114,11 @@
       "release": "2016-06-01",
       "artists": [
         46
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         34
@@ -13542,6 +14142,11 @@
       "artists": [
         72
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         47
       ],
@@ -13564,6 +14169,11 @@
       "artists": [
         12,
         56
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         197
@@ -14055,6 +14665,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin77/images/sona_splash_tile_77.skins_sona_skin77.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin77/images/sona_splash_uncentered_77.skins_sona_skin77.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin77/sonaloadscreen_77.skins_sona_skin77.jpg"
+    },
+    {
+      "id": 37078,
+      "name": "Timeless Victorious Sona",
+      "championId": 36,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin56/images/sona_splash_tile_56.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin56/images/sona_splash_uncentered_56.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin56/sonaloadscreen_56.jpg"
     },
     {
       "id": 38000,
@@ -15226,6 +15858,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin67/images/janna_splash_tile_67.skins_janna_skin67.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin67/images/janna_splash_uncentered_67.skins_janna_skin67.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin67/jannaloadscreen_67.skins_janna_skin67.jpg"
+    },
+    {
+      "id": 40075,
+      "name": "Timeless Victorious Janna",
+      "championId": 39,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin04/images/janna_splash_tile_4.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin04/images/janna_splash_uncentered_4.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin04/jannaloadscreen_4.jpg"
     },
     {
       "id": 41000,
@@ -16883,9 +17537,9 @@
       "universeIds": [
         139
       ],
-      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/images/veigar_splash_tile_67.skins_veigar_skin67.jpg",
-      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/images/veigar_splash_uncentered_67.skins_veigar_skin67.jpg",
-      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/veigarloadscreen_67.skins_veigar_skin67.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/images/veigar_splash_tile_67.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/images/veigar_splash_uncentered_67.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/veigarloadscreen_67.jpg"
     },
     {
       "id": 48000,
@@ -18405,16 +19059,16 @@
       "universeIds": [
         67
       ],
-      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/images/blitzcrank_splash_tile_75.project_jade.jpg",
-      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/images/blitzcrank_splash_uncentered_75.project_jade.jpg",
-      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/blitzcrankloadscreen_75.project_jade.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/images/blitzcrank_splash_tile_75.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/images/blitzcrank_splash_uncentered_75.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/blitzcrankloadscreen_75.jpg"
     },
     {
       "id": 53076,
       "name": "Rustiest Blitzcrank",
       "championId": 48,
       "rarity": 0,
-      "cost": 0,
+      "cost": 10,
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-07-29",
@@ -18430,9 +19084,31 @@
       "universeIds": [
         67
       ],
-      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_tile_76.project_jade.jpg",
-      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_uncentered_76.project_jade.jpg",
-      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/blitzcrankloadscreen_76.project_jade.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_tile_76.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_uncentered_76.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/blitzcrankloadscreen_76.jpg"
+    },
+    {
+      "id": 53077,
+      "name": "Timeless Victorious Blitzcrank",
+      "championId": 48,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin36/images/blitzcrank_splash_tile_36.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin36/images/blitzcrank_splash_uncentered_36.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin36/blitzcrankloadscreen_36.jpg"
     },
     {
       "id": 54000,
@@ -19910,6 +20586,28 @@
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin35/maokailoadscreen_35.jpg"
     },
     {
+      "id": 57037,
+      "name": "Timeless Victorious Maokai",
+      "championId": 52,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin07/images/maokai_splash_tile_7.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin07/images/maokai_splash_uncentered_7.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin07/maokailoadscreen_7.jpg"
+    },
+    {
       "id": 58000,
       "name": "Renekton",
       "championId": 53,
@@ -20414,6 +21112,9 @@
       "artists": [
         118
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         7
       ],
@@ -20435,6 +21136,10 @@
       "release": "2013-02-08",
       "artists": [
         3
+      ],
+      "features": [
+        1,
+        4
       ],
       "lineIds": [
         53
@@ -20480,6 +21185,12 @@
       "artists": [
         21
       ],
+      "features": [
+        1,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         44
       ],
@@ -20503,6 +21214,11 @@
         19,
         32
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         75
       ],
@@ -20525,6 +21241,11 @@
       "artists": [
         59
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         40
       ],
@@ -20546,6 +21267,11 @@
       "release": "2020-07-02",
       "artists": [
         12
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         15
@@ -20570,6 +21296,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         142
       ],
@@ -20593,6 +21324,11 @@
         12,
         85
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         8
       ],
@@ -20614,6 +21350,11 @@
       "release": "2023-04-20",
       "artists": [
         29
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         193
@@ -20638,6 +21379,11 @@
         12,
         24
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         188
       ],
@@ -20654,12 +21400,18 @@
       "championId": 54,
       "rarity": 2,
       "cost": 6,
-      "availability": 0,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2025-08-27",
       "isPrestige": 1,
       "artists": [
         12,
         16
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         219
@@ -20670,6 +21422,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin54/images/jarvaniv_splash_tile_54.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin54/images/jarvaniv_splash_uncentered_54.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin54/jarvanivloadscreen_54.jpg"
+    },
+    {
+      "id": 59057,
+      "name": "Timeless Victorious Jarvan IV",
+      "championId": 54,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin04/images/jarvaniv_splash_tile_4.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin04/images/jarvaniv_splash_uncentered_4.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin04/jarvanivloadscreen_4.jpg"
     },
     {
       "id": 60000,
@@ -20927,6 +21701,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin34/images/elise_splash_tile_34.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin34/images/elise_splash_uncentered_34.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin34/eliseloadscreen_34.jpg"
+    },
+    {
+      "id": 60036,
+      "name": "Timeless Victorious Elise",
+      "championId": 55,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin02/images/elise_splash_tile_2.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin02/images/elise_splash_uncentered_2.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin02/eliseloadscreen_2.jpg"
     },
     {
       "id": 61000,
@@ -21284,6 +22080,28 @@
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin40/oriannaloadscreen_40.skins_orianna_skin40.jpg"
     },
     {
+      "id": 61043,
+      "name": "Timeless Victorious Orianna",
+      "championId": 56,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin08/images/orianna_splash_tile_8.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin08/images/orianna_splash_uncentered_8.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin08/oriannaloadscreen_8.jpg"
+    },
+    {
       "id": 62000,
       "name": "Wukong",
       "championId": 57,
@@ -21356,6 +22174,9 @@
       "artists": [
         3
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         55
       ],
@@ -21377,6 +22198,12 @@
       "release": "2014-10-28",
       "artists": [
         55
+      ],
+      "features": [
+        1,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         87
@@ -21400,6 +22227,12 @@
       "artists": [
         20
       ],
+      "features": [
+        1,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         55
       ],
@@ -21421,6 +22254,12 @@
       "release": "2018-04-04",
       "artists": [
         29
+      ],
+      "features": [
+        1,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         69
@@ -21446,6 +22285,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         113
       ],
@@ -21469,6 +22313,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         58
       ],
@@ -21487,8 +22336,14 @@
       "cost": 5,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2025-11-05",
       "artists": [
         42
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         127
@@ -21937,6 +22792,9 @@
       "artists": [
         42
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         55
       ],
@@ -21960,6 +22818,10 @@
         15,
         45
       ],
+      "features": [
+        2,
+        3
+      ],
       "lineIds": [
         99
       ],
@@ -21981,6 +22843,11 @@
       "release": "2013-09-09",
       "artists": [
         97
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         15
@@ -22027,6 +22894,11 @@
         15,
         44
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         51
       ],
@@ -22048,6 +22920,12 @@
       "release": "2017-04-05",
       "artists": [
         47
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         81
@@ -22071,6 +22949,11 @@
       "artists": [
         22
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         31
       ],
@@ -22092,6 +22975,11 @@
       "release": "2019-12-12",
       "artists": [
         12
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         193
@@ -22117,6 +23005,11 @@
         15,
         104
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         193
       ],
@@ -22139,6 +23032,11 @@
       "artists": [
         19
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         130
       ],
@@ -22160,6 +23058,12 @@
       "release": "2020-10-01",
       "artists": [
         19
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         135
@@ -22185,6 +23089,11 @@
         15,
         104
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         193
       ],
@@ -22207,6 +23116,11 @@
       "artists": [
         12,
         41
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         165
@@ -22231,6 +23145,12 @@
         15,
         45
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         201
       ],
@@ -22253,6 +23173,12 @@
       "artists": [
         42,
         89
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         201
@@ -22277,6 +23203,11 @@
         36,
         69
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         207
       ],
@@ -22299,6 +23230,11 @@
       "artists": [
         15,
         44
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         192
@@ -26935,9 +27871,9 @@
       "championId": 73,
       "rarity": 3,
       "cost": 5,
-      "availability": 4,
+      "availability": 0,
       "lootEligible": 1,
-      "isUpcoming": 1,
+      "release": "2026-12-09",
       "artists": [
         3
       ],
@@ -26952,9 +27888,9 @@
       "universeIds": [
         28
       ],
-      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/images/yorick_splash_tile_59.skins_yorick_skin59.jpg",
-      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/images/yorick_splash_uncentered_59.skins_yorick_skin59.jpg",
-      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/yorickloadscreen_59.skins_yorick_skin59.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/images/yorick_splash_tile_59.skins_yorick_skin59.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/images/yorick_splash_uncentered_59.skins_yorick_skin59.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/yorickloadscreen_59.skins_yorick_skin59.jpg"
     },
     {
       "id": 84000,
@@ -29921,9 +30857,9 @@
       "championId": 80,
       "rarity": 0,
       "cost": 0,
-      "availability": 4,
-      "lootEligible": 1,
-      "isUpcoming": 1,
+      "availability": 3,
+      "lootEligible": 0,
+      "release": "2026-12-09",
       "artists": [
         3
       ],
@@ -29931,6 +30867,28 @@
         2,
         3,
         4
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_tile_73.skins_riven_skin73.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_uncentered_73.skins_riven_skin73.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/rivenloadscreen_73.skins_riven_skin73.jpg"
+    },
+    {
+      "id": 92083,
+      "name": "Timeless Victorious Riven",
+      "championId": 80,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
       ],
       "lineIds": [
         7
@@ -30015,6 +30973,10 @@
       "artists": [
         3
       ],
+      "features": [
+        2,
+        3
+      ],
       "lineIds": [
         167
       ],
@@ -30036,6 +30998,10 @@
       "release": "2010-12-14",
       "artists": [
         3
+      ],
+      "features": [
+        1,
+        4
       ],
       "lineIds": [
         48
@@ -30059,6 +31025,9 @@
       "artists": [
         3
       ],
+      "features": [
+        4
+      ],
       "lineIds": [
         54
       ],
@@ -30079,6 +31048,9 @@
       "lootEligible": 1,
       "release": "2011-09-19",
       "artists": [
+        4
+      ],
+      "features": [
         4
       ],
       "lineIds": [
@@ -30103,6 +31075,11 @@
       "artists": [
         3
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         100
       ],
@@ -30124,6 +31101,11 @@
       "release": "2014-11-25",
       "artists": [
         3
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         25
@@ -30147,6 +31129,11 @@
       "artists": [
         19
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         61
       ],
@@ -30168,6 +31155,11 @@
       "release": "2017-12-07",
       "artists": [
         39
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         40
@@ -30192,6 +31184,11 @@
         12,
         38
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         95
       ],
@@ -30213,6 +31210,11 @@
       "release": "2021-03-04",
       "artists": [
         77
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         143
@@ -30237,6 +31239,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         162
       ],
@@ -30259,6 +31266,11 @@
       "artists": [
         12,
         13
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         139
@@ -30283,6 +31295,11 @@
         12,
         16
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         7
       ],
@@ -30299,11 +31316,16 @@
       "championId": 81,
       "rarity": 2,
       "cost": 0,
-      "availability": 0,
+      "availability": 4,
       "lootEligible": 1,
       "isPrestige": 1,
       "artists": [
         3
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         234
@@ -30314,6 +31336,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin65/images/kogmaw_splash_tile_65.skins_kogmaw_skin65.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin65/images/kogmaw_splash_uncentered_65.skins_kogmaw_skin65.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin65/kogmawloadscreen_65.skins_kogmaw_skin65.jpg"
+    },
+    {
+      "id": 96067,
+      "name": "Timeless Victorious Kog'Maw",
+      "championId": 81,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin55/images/kogmaw_splash_tile_55.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin55/images/kogmaw_splash_uncentered_55.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin55/kogmawloadscreen_55.jpg"
     },
     {
       "id": 98000,
@@ -32676,6 +33720,28 @@
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin45/gravesloadscreen_45.jpg"
     },
     {
+      "id": 104056,
+      "name": "Timeless Victorious Graves",
+      "championId": 87,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin14/images/graves_splash_tile_14.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin14/images/graves_splash_uncentered_14.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin14/gravesloadscreen_14.jpg"
+    },
+    {
       "id": 105000,
       "name": "Fizz",
       "championId": 88,
@@ -33322,9 +34388,9 @@
       "championId": 89,
       "rarity": 3,
       "cost": 5,
-      "availability": 4,
+      "availability": 0,
       "lootEligible": 1,
-      "isUpcoming": 1,
+      "release": "2026-12-09",
       "artists": [
         3
       ],
@@ -33339,9 +34405,9 @@
       "universeIds": [
         28
       ],
-      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/images/volibear_splash_tile_38.skins_volibear_skin38.jpg",
-      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/images/volibear_splash_uncentered_38.skins_volibear_skin38.jpg",
-      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/volibearloadscreen_38.skins_volibear_skin38.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/images/volibear_splash_tile_38.skins_volibear_skin38.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/images/volibear_splash_uncentered_38.skins_volibear_skin38.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/volibearloadscreen_38.skins_volibear_skin38.jpg"
     },
     {
       "id": 107000,
@@ -33602,6 +34668,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/images/rengar_splash_tile_49.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/images/rengar_splash_uncentered_49.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/rengarloadscreen_49.jpg"
+    },
+    {
+      "id": 107059,
+      "name": "Timeless Victorious Rengar",
+      "championId": 90,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/images/rengar_splash_tile_49.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/images/rengar_splash_uncentered_49.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/rengarloadscreen_49.jpg"
     },
     {
       "id": 110000,
@@ -34919,6 +36007,28 @@
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin48/sejuaniloadscreen_48.jpg"
     },
     {
+      "id": 113057,
+      "name": "Timeless Victorious Sejuani",
+      "championId": 94,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin36/images/sejuani_splash_tile_36.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin36/images/sejuani_splash_uncentered_36.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin36/sejuaniloadscreen_36.jpg"
+    },
+    {
       "id": 114000,
       "name": "Fiora",
       "championId": 95,
@@ -35360,6 +36470,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin98/images/fiora_splash_tile_98.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin98/images/fiora_splash_uncentered_98.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin98/fioraloadscreen_98.jpg"
+    },
+    {
+      "id": 114110,
+      "name": "Timeless Victorious Fiora",
+      "championId": 95,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin98/images/fiora_splash_tile_98.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin98/images/fiora_splash_uncentered_98.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin98/fioraloadscreen_98.jpg"
     },
     {
       "id": 115000,
@@ -36482,6 +37614,28 @@
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin68/dravenloadscreen_68.jpg"
     },
     {
+      "id": 119078,
+      "name": "Timeless Victorious Draven",
+      "championId": 98,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin68/images/draven_splash_tile_68.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin68/images/draven_splash_uncentered_68.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin68/dravenloadscreen_68.jpg"
+    },
+    {
       "id": 120000,
       "name": "Hecarim",
       "championId": 99,
@@ -36846,6 +38000,10 @@
       "artists": [
         3
       ],
+      "features": [
+        1,
+        4
+      ],
       "lineIds": [
         35
       ],
@@ -36867,6 +38025,11 @@
       "release": "2014-09-09",
       "artists": [
         55
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         66
@@ -36890,6 +38053,11 @@
       "artists": [
         68
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         62
       ],
@@ -36912,6 +38080,11 @@
       "artists": [
         72
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         44
       ],
@@ -36933,6 +38106,11 @@
       "release": "2018-09-27",
       "artists": [
         59
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         8
@@ -36957,6 +38135,11 @@
         12,
         120
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         73
       ],
@@ -36980,6 +38163,11 @@
         12,
         13
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         55
       ],
@@ -37001,6 +38189,11 @@
       "release": "2024-03-20",
       "artists": [
         42
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         202
@@ -39097,6 +40290,11 @@
       "artists": [
         97
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         86
       ],
@@ -39118,6 +40316,11 @@
       "release": "2018-08-16",
       "artists": [
         72
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         35
@@ -39142,6 +40345,11 @@
         15,
         75
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         135
       ],
@@ -39164,6 +40372,11 @@
       "artists": [
         15,
         54
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         192
@@ -39188,6 +40401,12 @@
         12,
         53
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         154
       ],
@@ -39204,10 +40423,17 @@
       "championId": 107,
       "rarity": 2,
       "cost": 8,
-      "availability": 0,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2026-02-19",
       "artists": [
         25
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         154
@@ -40125,6 +41351,12 @@
       "artists": [
         51
       ],
+      "features": [
+        1,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         65
       ],
@@ -40149,6 +41381,11 @@
         22,
         29
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         91
       ],
@@ -40172,6 +41409,11 @@
       "artists": [
         19
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         91
       ],
@@ -40193,6 +41435,11 @@
       "release": "2019-04-23",
       "artists": [
         19
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         107
@@ -40216,6 +41463,11 @@
       "artists": [
         22
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         10
       ],
@@ -40237,6 +41489,11 @@
       "release": "2020-10-29",
       "artists": [
         29
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         91
@@ -40261,6 +41518,11 @@
       "artists": [
         29
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         91
       ],
@@ -40282,6 +41544,11 @@
       "release": "2021-10-21",
       "artists": [
         12
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         135
@@ -40306,6 +41573,11 @@
       "artists": [
         19
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         91
       ],
@@ -40328,6 +41600,12 @@
       "artists": [
         58
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         161
       ],
@@ -40349,6 +41627,11 @@
       "release": "2023-05-03",
       "artists": [
         39
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         192
@@ -40373,6 +41656,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         201
       ],
@@ -40396,6 +41684,11 @@
         42,
         89
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         44
       ],
@@ -40418,6 +41711,12 @@
       "artists": [
         14
       ],
+      "features": [
+        0,
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         204
       ],
@@ -40436,8 +41735,14 @@
       "cost": 5,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2026-11-04",
       "artists": [
         3
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         91
@@ -41840,6 +43145,11 @@
         0,
         1
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         25
       ],
@@ -41861,6 +43171,11 @@
       "release": "2015-01-28",
       "artists": [
         20
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         24
@@ -41907,6 +43222,11 @@
         12,
         23
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         86
       ],
@@ -41929,6 +43249,11 @@
       "artists": [
         12,
         139
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         129
@@ -41953,6 +43278,11 @@
         12,
         26
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         143
       ],
@@ -41971,9 +43301,16 @@
       "cost": 2,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2026-05-28",
       "artists": [
         12,
         56
+      ],
+      "features": [
+        0,
+        2,
+        3,
+        4
       ],
       "lineIds": [
         203
@@ -42559,6 +43896,11 @@
         12,
         40
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         11
       ],
@@ -42581,6 +43923,11 @@
       "artists": [
         12,
         13
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         43
@@ -42605,6 +43952,11 @@
         15,
         45
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         206
       ],
@@ -42623,9 +43975,15 @@
       "cost": 5,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2026-08-12",
       "artists": [
         12,
         24
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         191
@@ -42895,6 +44253,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_tile_51.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_uncentered_51.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/braumloadscreen_51.jpg"
+    },
+    {
+      "id": 201061,
+      "name": "Timeless Victorious Braum",
+      "championId": 121,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_tile_51.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_uncentered_51.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/braumloadscreen_51.jpg"
     },
     {
       "id": 202000,
@@ -44176,6 +45556,11 @@
       "artists": [
         47
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         26
       ],
@@ -44220,6 +45605,11 @@
       "artists": [
         19
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         55
       ],
@@ -44241,6 +45631,11 @@
       "release": "2021-05-13",
       "artists": [
         12
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         146
@@ -44265,6 +45660,11 @@
         12,
         93
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         39
       ],
@@ -44287,6 +45687,11 @@
       "artists": [
         60
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         139
       ],
@@ -44305,8 +45710,14 @@
       "cost": 5,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2026-04-01",
       "artists": [
         60
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         210
@@ -45378,6 +46789,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin72/images/lucian_splash_tile_72.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin72/images/lucian_splash_uncentered_72.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin72/lucianloadscreen_72.jpg"
+    },
+    {
+      "id": 236073,
+      "name": "Timeless Victorious Lucian",
+      "championId": 130,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin25/images/lucian_splash_tile_25.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin25/images/lucian_splash_uncentered_25.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin25/lucianloadscreen_25.jpg"
     },
     {
       "id": 238000,
@@ -47275,6 +48708,28 @@
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin33/aatroxloadscreen_33.jpg"
     },
     {
+      "id": 266041,
+      "name": "Timeless Victorious Aatrox",
+      "championId": 136,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin09/images/aatrox_splash_tile_9.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin09/images/aatrox_splash_uncentered_9.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin09/aatroxloadscreen_9.jpg"
+    },
+    {
       "id": 267000,
       "name": "Nami",
       "championId": 137,
@@ -47677,9 +49132,9 @@
       "championId": 137,
       "rarity": 3,
       "cost": 5,
-      "availability": 4,
+      "availability": 0,
       "lootEligible": 1,
-      "isUpcoming": 1,
+      "release": "2026-12-09",
       "artists": [
         3
       ],
@@ -47694,9 +49149,9 @@
       "universeIds": [
         28
       ],
-      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/images/nami_splash_tile_69.skins_nami_skin69.jpg",
-      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/images/nami_splash_uncentered_69.skins_nami_skin69.jpg",
-      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/namiloadscreen_69.skins_nami_skin69.jpg"
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/images/nami_splash_tile_69.skins_nami_skin69.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/images/nami_splash_uncentered_69.skins_nami_skin69.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/namiloadscreen_69.skins_nami_skin69.jpg"
     },
     {
       "id": 268000,
@@ -49049,6 +50504,11 @@
         0,
         20
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         59
       ],
@@ -49070,6 +50530,11 @@
       "release": "2015-06-25",
       "artists": [
         20
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         15
@@ -49093,6 +50558,11 @@
       "artists": [
         12
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         129
       ],
@@ -49114,6 +50584,11 @@
       "release": "2022-01-06",
       "artists": [
         12
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         58
@@ -49137,6 +50612,11 @@
       "artists": [
         12,
         53
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         206
@@ -53336,6 +54816,11 @@
         12,
         33
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         65
       ],
@@ -53359,6 +54844,11 @@
         12,
         67
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         170
       ],
@@ -53381,6 +54871,11 @@
       "artists": [
         15,
         70
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         198
@@ -53406,6 +54901,11 @@
         15,
         70
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         198
       ],
@@ -53428,6 +54928,9 @@
       "artists": [
         15,
         43
+      ],
+      "features": [
+        4
       ],
       "lineIds": [
         211
@@ -53636,6 +55139,34 @@
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin21/nilahloadscreen_21.jpg"
     },
     {
+      "id": 895030,
+      "name": "Dark Cosmic Nilah",
+      "championId": 166,
+      "rarity": 3,
+      "cost": 5,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "features": [
+        2,
+        3,
+        4
+      ],
+      "lineIds": [
+        43,
+        44
+      ],
+      "universeIds": [
+        5
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/images/nilah_splash_tile_30.skins_nilah_skin30.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/images/nilah_splash_uncentered_30.skins_nilah_skin30.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/nilahloadscreen_30.skins_nilah_skin30.jpg"
+    },
+    {
       "id": 897000,
       "name": "K'Sante",
       "championId": 167,
@@ -53665,6 +55196,11 @@
         12,
         53
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         186
       ],
@@ -53687,6 +55223,11 @@
       "isPrestige": 1,
       "artists": [
         2
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         186
@@ -53712,6 +55253,11 @@
         29,
         39
       ],
+      "features": [
+        2,
+        3,
+        4
+      ],
       "lineIds": [
         199
       ],
@@ -53730,9 +55276,15 @@
       "cost": 5,
       "availability": 0,
       "lootEligible": 1,
+      "release": "2026-10-07",
       "artists": [
         15,
         45
+      ],
+      "features": [
+        2,
+        3,
+        4
       ],
       "lineIds": [
         199
@@ -53814,6 +55366,34 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin11/images/smolder_splash_tile_11.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin11/images/smolder_splash_uncentered_11.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin11/smolderloadscreen_11.jpg"
+    },
+    {
+      "id": 901020,
+      "name": "Prestige Dark Star Smolder",
+      "championId": 168,
+      "rarity": 2,
+      "cost": 6,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "isPrestige": 1,
+      "artists": [
+        3
+      ],
+      "features": [
+        2,
+        3,
+        4
+      ],
+      "lineIds": [
+        44
+      ],
+      "universeIds": [
+        5
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/images/smolder_splash_tile_20.skins_smolder_skin20.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/images/smolder_splash_uncentered_20.skins_smolder_skin20.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/smolderloadscreen_20.skins_smolder_skin20.jpg"
     },
     {
       "id": 902000,
