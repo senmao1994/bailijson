@@ -13,12 +13,13 @@
   "series": null,
   "backstory": "乐芙兰很享受她作为大恶魔的角色，但即使是制造折磨的主脑也需要偶尔来一场休假。在海边，她一心只想好好休息，只有一种情况会暂停下来，那就是将诅咒像防晒油一样涂抹给毫无疑心的日光浴者们。并且当她渴望品尝痛楚的滋味时，她那宠溺的执事披风“别西泡泡”就会把它甜美地奉上。",
   "accessories": [],
-  "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/leblanc/skins/skin59/images/leblanc_splash_uncentered_59.skins_leblanc_skin59.jpg",
-  "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/leblanc/skins/skin59/images/leblanc_splash_tile_59.skins_leblanc_skin59.jpg",
-  "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/leblanc/skins/skin59/images/leblanc_splash_centered_59.skins_leblanc_skin59.jpg",
-  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/7/7059.png",
-  "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/leblanc/skins/skin59/leblancloadscreen_59.skins_leblanc_skin59.jpg",
-  "loadingSpecialEditionPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/leblanc/skins/skin59/leblancloadscreen_59_le.skins_leblanc_skin59.jpg",
+  "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/leblanc/skins/skin59/images/leblanc_splash_uncentered_59.jpg",
+  "splashHDPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/leblanc/skins/skin59/images/leblanc_splash_uncentered_59.jpg",
+  "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/leblanc/skins/skin59/images/leblanc_splash_tile_59.jpg",
+  "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/leblanc/skins/skin59/images/leblanc_splash_centered_59.jpg",
+  "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/leblanc/skins/skin59/chromapreview.chromaassetmigration.png",
+  "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/leblanc/skins/skin59/leblancloadscreen_59.jpg",
+  "loadingSpecialEditionPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/leblanc/skins/skin59/leblancloadscreen_59_le.jpg",
   "roit": {
     "price": 0,
     "priceType": "通行证",
@@ -28,6 +29,7 @@
   },
   "tencentPrice": 0,
   "icon": "7154",
+  "emote": "/lol-game-data/assets/ASSETS/Loadouts/SummonerEmotes/Events/SinfulShores/5099_Cheers_Dears_Inventory.png",
   "tencent": {
     "price": 0,
     "priceType": "通行证",
@@ -66,9 +68,16 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": "至臻 恶魔假日 乐芙兰 至强",
-      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-chroma-images/7/7060.png",
+      "riotName": "Prestige Sinful Shores LeBlanc (Vivid)",
+      "chromasPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/leblanc/skins/skin60/chromapreview.chromaassetmigration.png",
       "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
       "wildRiftSell": {
         "startDate": "",
         "endDate": "",
@@ -83,13 +92,15 @@
       ]
     }
   ],
-  "formsCount": null,
+  "formsCount": 0,
   "forms": [],
+  "tiers": [],
   "version": {
     "push": "26.12",
     "update": "",
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "platform": "lol"
 }
