@@ -1,0 +1,4585 @@
+{
+ "schema": 1,
+ "collection": "https://space.bilibili.com/9385598/lists/2350876?type=season",
+ "episodes": {
+  "25.06-第一周": {
+   "start": "2025-03-20",
+   "published": "2025-03-21",
+   "bvid": "BV1GBXrYCEpq",
+   "special": false,
+   "items": [
+    {
+     "name": "真实伤害 艾克 即兴说唱",
+     "skinId": 245019,
+     "chromaId": 245022
+    },
+    {
+     "name": "星之守护者 芮尔 希望之光",
+     "skinId": 526010,
+     "chromaId": 526019
+    },
+    {
+     "name": "斗魂觉醒 派克 无限斗志",
+     "skinId": 555053,
+     "chromaId": 555063
+    },
+    {
+     "name": "至高天 扎克 霓虹耀斑",
+     "skinId": 154014,
+     "chromaId": 154023
+    },
+    {
+     "name": "墨影之灵 沃利贝尔 灵墨刻影",
+     "skinId": 106019,
+     "chromaId": 106028
+    },
+    {
+     "name": "魔女 尼菈 不畏",
+     "skinId": 895011,
+     "chromaId": 895020
+    },
+    {
+     "name": "未来战士 菲奥娜 无尽永前",
+     "skinId": 114041,
+     "chromaId": 114049
+    },
+    {
+     "name": "北极星神 赛娜 花冠极光",
+     "skinId": 235056,
+     "chromaId": 235062
+    }
+   ]
+  },
+  "25.06-第二周": {
+   "start": "2025-03-27",
+   "published": "2025-03-28",
+   "bvid": "BV1mFZVYYEcP",
+   "special": false,
+   "items": [
+    {
+     "name": "青花瓷 拉克丝 天青",
+     "skinId": 99029,
+     "chromaId": 99041
+    },
+    {
+     "name": "北极星使者 安妮 花冠极光",
+     "skinId": 1040,
+     "chromaId": 1049
+    },
+    {
+     "name": "魔女 丽桑卓 狂信",
+     "skinId": 127004,
+     "chromaId": 127022
+    },
+    {
+     "name": "春晖海神 卡兹克 灿烂辉煌",
+     "skinId": 121069,
+     "chromaId": 121078,
+     "chapter": "春节众神 卡兹克 灿烂辉煌"
+    },
+    {
+     "name": "剪纸仙灵 加里奥 金玉满堂",
+     "skinId": 3028,
+     "chromaId": 3038
+    },
+    {
+     "name": "魔女 辛德拉 不畏",
+     "skinId": 134054,
+     "chromaId": 134063
+    },
+    {
+     "name": "魔女 伊莉丝 不畏",
+     "skinId": 60024,
+     "chromaId": 60033
+    },
+    {
+     "name": "黑夜使者 凯隐 陨夜",
+     "skinId": 141008,
+     "chromaId": 141014
+    }
+   ]
+  },
+  "25.07-第一周": {
+   "start": "2025-04-03",
+   "published": "2025-04-04",
+   "bvid": "BV1EXZRYuEzv",
+   "special": false,
+   "items": [
+    {
+     "name": "永恒之森 洛 余烬重生",
+     "skinId": 497009,
+     "chromaId": 497016
+    },
+    {
+     "name": "宇航员 纳尔 无尽永前",
+     "skinId": 150015,
+     "chromaId": 150021
+    },
+    {
+     "name": "神凰行者 幽羽玄凰 萨勒芬妮 玉虎呈祥",
+     "skinId": 147004,
+     "chromaId": 147013,
+     "chapter": "神凰行者 幽羽玄凰 萨勒芬妮 玉虎"
+    },
+    {
+     "name": "星之吞噬者 费德提克 希望之末",
+     "skinId": 9027,
+     "chromaId": 9036
+    },
+    {
+     "name": "灵魂莲华 锤石 霜见",
+     "skinId": 412017,
+     "chromaId": 412026,
+     "chapter": "灵魂莲华 锤石 霜见之时"
+    },
+    {
+     "name": "灵能特工 慎 代号：猎人",
+     "skinId": 98022,
+     "chromaId": 98039
+    },
+    {
+     "name": "破败军团 厄运小姐 咒缚征伐使",
+     "skinId": 21021,
+     "chromaId": 21030
+    },
+    {
+     "name": "“闪耀灯球” 拉克丝 我又发呆了",
+     "skinId": 99019,
+     "chromaId": 99028
+    }
+   ]
+  },
+  "25.07-第二周": {
+   "start": "2025-04-10",
+   "published": "2025-04-12",
+   "bvid": "BV1hXdRYHEHM",
+   "special": false,
+   "items": [
+    {
+     "name": "古神 莫德凯撒 不畏",
+     "skinId": 82044,
+     "chromaId": 82053
+    },
+    {
+     "name": "“猫猫” 布里和里茨 小紫抓不到与我小绿有啥关系",
+     "skinId": 53029,
+     "chromaId": 53035,
+     "chapter": "布里茨小紫抓不到与我小绿有啥关系"
+    },
+    {
+     "name": "神龙尊者 魔龙布兰德 翠屏",
+     "skinId": 63008,
+     "chromaId": 63017
+    },
+    {
+     "name": "福牛守护者 厄斐琉斯 如意",
+     "skinId": 523009,
+     "chromaId": 523012
+    },
+    {
+     "name": "灵魂莲华 辛德拉 绽夜",
+     "skinId": 134044,
+     "chromaId": 134053
+    },
+    {
+     "name": "圣龙 奥瑞利安 · 索尔 翠屏",
+     "skinId": 136011,
+     "chromaId": 136014
+    },
+    {
+     "name": "心之钢 奎桑提 摇滚明星",
+     "skinId": 897008,
+     "chromaId": 897017
+    },
+    {
+     "name": "青花瓷 阿木木 天青",
+     "skinId": 32034,
+     "chromaId": 32043
+    }
+   ]
+  },
+  "25.08-第一周": {
+   "start": "2025-04-17",
+   "published": "2025-04-19",
+   "bvid": "BV1ps5WzsEnx",
+   "special": false,
+   "items": [
+    {
+     "name": "花仙使者 卡特琳娜 迷人幻翼",
+     "skinId": 55047,
+     "chromaId": 55057
+    },
+    {
+     "name": "至高天 奎桑提 霓虹耀斑",
+     "skinId": 897001,
+     "chromaId": 897007
+    },
+    {
+     "name": "至尊魔女 莫甘娜 狂信",
+     "skinId": 25026,
+     "chromaId": 25040
+    },
+    {
+     "name": "K/DA ALL OUT 阿卡丽 BADDEST",
+     "skinId": 84032,
+     "chromaId": 84047,
+     "chapter": "KDA ALLOUT 阿卡丽 BADBEST"
+    },
+    {
+     "name": "灵魂莲华 阿狸 霜见",
+     "skinId": 103027,
+     "chromaId": 103033,
+     "chapter": "灵魂莲华 阿狸 霜见之时"
+    },
+    {
+     "name": "招财进宝 提莫 玉虎呈祥",
+     "skinId": 17037,
+     "chromaId": 17046
+    },
+    {
+     "name": "女帝 迦娜 纹章·神圣加冕礼",
+     "skinId": 40027,
+     "chromaId": 40033
+    },
+    {
+     "name": "西部魔影 持枪女巫 莎弥拉 虔信",
+     "skinId": 360020,
+     "chromaId": 360029
+    }
+   ]
+  },
+  "25.08-第二周": {
+   "start": "2025-04-24",
+   "published": "2025-04-24",
+   "bvid": "BV1MiLgzYEDJ",
+   "special": false,
+   "items": [
+    {
+     "name": "幻执事 乐芙兰 碧空",
+     "skinId": 7035,
+     "chromaId": 7044
+    },
+    {
+     "name": "至高天 扎克 霓虹耀斑",
+     "skinId": 154014,
+     "chromaId": 154023
+    },
+    {
+     "name": "魔女 阿卡丽 不畏",
+     "skinId": 84070,
+     "chromaId": 84081
+    },
+    {
+     "name": "古神 沃里克 狂信",
+     "skinId": 19035,
+     "chromaId": 19044
+    },
+    {
+     "name": "神龙尊者 圣龙李青 翠屏",
+     "skinId": 64031,
+     "chromaId": 64033
+    },
+    {
+     "name": "暗星 嘉文四世 万神殿之陷",
+     "skinId": 59007,
+     "chromaId": 59012
+    },
+    {
+     "name": "女帝 芮尔 纹章·神圣加冕礼",
+     "skinId": 526001,
+     "chromaId": 526008
+    },
+    {
+     "name": "黑夜使者 莉莉娅 陨夜",
+     "skinId": 876010,
+     "chromaId": 876018
+    }
+   ]
+  },
+  "25.09-第一周": {
+   "start": "2025-05-01",
+   "published": "2025-05-01",
+   "bvid": "BV1uZGizYEp2",
+   "special": false,
+   "items": [
+    {
+     "name": "暗星 奥莉安娜 万神殿之陷",
+     "skinId": 61007,
+     "chromaId": 61012
+    },
+    {
+     "name": "电玩女神 厄运小姐 K.O.",
+     "skinId": 21007,
+     "chromaId": 21019
+    },
+    {
+     "name": "龙腾虎跃 瑟提 玉虎呈祥",
+     "skinId": 875019,
+     "chromaId": 875037
+    },
+    {
+     "name": "青花瓷 艾瑞莉娅 锦鲤",
+     "skinId": 39045,
+     "chromaId": 39054
+    },
+    {
+     "name": "地下都市 梦魇 崔斯特 孽影",
+     "skinId": 4025,
+     "chromaId": 4034
+    },
+    {
+     "name": "灵魂莲华 伊芙琳 绽夜",
+     "skinId": 28032,
+     "chromaId": 28041
+    },
+    {
+     "name": "提莫:'约德尔人的一大步' 无尽永前",
+     "skinId": 17004,
+     "chromaId": 17026,
+     "chapter": "提莫 约德尔人的一大步 无尽永前"
+    },
+    {
+     "name": "魔女 乐芙兰 狂信",
+     "skinId": 7020,
+     "chromaId": 7034
+    }
+   ]
+  },
+  "25.09-第二周": {
+   "start": "2025-05-08",
+   "published": "2025-05-08",
+   "bvid": "BV17H5KzYEfD",
+   "special": false,
+   "items": [
+    {
+     "name": "海珀利安小队 X09-星环灵风 迦娜 暗夜王牌",
+     "skinId": 40045,
+     "chromaId": 40055,
+     "chapter": "海珀利安小队 迦娜 暗夜王牌"
+    },
+    {
+     "name": "女帝 卡特琳娜 纹章·神圣加冕礼",
+     "skinId": 55029,
+     "chromaId": 55036
+    },
+    {
+     "name": "源计划：末日 沃里克 惩戒",
+     "skinId": 19016,
+     "chromaId": 19034
+    },
+    {
+     "name": "古神 艾翁 余烬重生",
+     "skinId": 427011,
+     "chromaId": 427018
+    },
+    {
+     "name": "星之吞噬者 莫甘娜 希望之末",
+     "skinId": 25050,
+     "chromaId": 25059
+    },
+    {
+     "name": "“串烧大师” 兰博 免费果汁机-葡萄汁",
+     "skinId": 68013,
+     "chromaId": 68022,
+     "chapter": "“串烧大师” 兰博 免费果汁机-葡"
+    },
+    {
+     "name": "宇航员 纳尔 无尽永前",
+     "skinId": 150015,
+     "chromaId": 150021
+    },
+    {
+     "name": "花仙骑士 菲奥娜 迷人幻翼",
+     "skinId": 114069,
+     "chromaId": 114078
+    }
+   ]
+  },
+  "25.10-第一周": {
+   "start": "2025-05-15",
+   "published": "2025-05-16",
+   "bvid": "BV1ZrEnzSESe",
+   "special": false,
+   "items": [
+    {
+     "name": "影执事 劫 碧空",
+     "skinId": 238031,
+     "chromaId": 238037
+    },
+    {
+     "name": "暗星 锤石 万神殿之陷",
+     "skinId": 412005,
+     "chromaId": 412016
+    },
+    {
+     "name": "源计划：统帅 瑟庄妮 惩戒",
+     "skinId": 113016,
+     "chromaId": 113025
+    },
+    {
+     "name": "黑夜使者 厄斐琉斯 堕夜",
+     "skinId": 523001,
+     "chromaId": 523003
+    },
+    {
+     "name": "“闪耀灯球” 拉克丝 我又发呆了",
+     "skinId": 99019,
+     "chromaId": 99028
+    },
+    {
+     "name": "暗星 韦鲁斯 万神殿之陷",
+     "skinId": 110006,
+     "chromaId": 110015
+    },
+    {
+     "name": "西部魔影 伊芙琳 正午幻日",
+     "skinId": 28052,
+     "chromaId": 28062
+    },
+    {
+     "name": "未来战士 凯特琳 无尽永前",
+     "skinId": 51011,
+     "chromaId": 51021
+    }
+   ]
+  },
+  "25.10-第二周": {
+   "start": "2025-05-22",
+   "published": "2025-05-22",
+   "bvid": "BV1gxJHzyE9y",
+   "special": false,
+   "items": [
+    {
+     "name": "未来战士 凯特琳 无尽永前",
+     "skinId": 51011,
+     "chromaId": 51021
+    },
+    {
+     "name": "墨之影武者 亚索 灵墨刻影",
+     "skinId": 157056,
+     "chromaId": 157066
+    },
+    {
+     "name": "魔女 婕拉 狂信",
+     "skinId": 143005,
+     "chromaId": 143025
+    },
+    {
+     "name": "灵魂莲华 锐雯 霜见",
+     "skinId": 92023,
+     "chromaId": 92033
+    },
+    {
+     "name": "青花瓷 艾瑞莉娅 锦鲤",
+     "skinId": 39045,
+     "chromaId": 39054
+    },
+    {
+     "name": "福牛守护者 厄斐琉斯 如意",
+     "skinId": 523009,
+     "chromaId": 523012
+    },
+    {
+     "name": "光明哨兵 黛安娜 坚定抗击者",
+     "skinId": 131027,
+     "chromaId": 131036
+    },
+    {
+     "name": "宇航员 诺提勒斯 无尽永前",
+     "skinId": 111003,
+     "chromaId": 111008
+    }
+   ]
+  },
+  "25.11-第一周": {
+   "start": "2025-05-29",
+   "published": "2025-05-29",
+   "bvid": "BV12T7LzyEc6",
+   "special": false,
+   "items": [
+    {
+     "name": "墨之影武者 亚索 灵墨刻影",
+     "skinId": 157056,
+     "chromaId": 157066
+    },
+    {
+     "name": "天龙之子 迦娜 赫赫龙威",
+     "skinId": 40056,
+     "chromaId": 40065
+    },
+    {
+     "name": "西部魔影 持枪女巫 莎弥拉 虔信",
+     "skinId": 360020,
+     "chromaId": 360029
+    },
+    {
+     "name": "西部魔影 古拉加斯 正午幻日",
+     "skinId": 79029,
+     "chromaId": 79038
+    },
+    {
+     "name": "战斗学院 杰斯 盛典礼服",
+     "skinId": 126005,
+     "chromaId": 126014
+    },
+    {
+     "name": "魔女 婕拉 狂信",
+     "skinId": 143005,
+     "chromaId": 143025
+    },
+    {
+     "name": "糖果大战 吉格斯 嗜甜之齿",
+     "skinId": 115014,
+     "chromaId": 115021
+    },
+    {
+     "name": "战场BOSS 奇亚娜 K.O.",
+     "skinId": 246001,
+     "chromaId": 246008
+    }
+   ]
+  },
+  "25.11-第二周": {
+   "start": "2025-06-05",
+   "published": "2025-06-05",
+   "bvid": "BV1mpTtzdEsv",
+   "special": false,
+   "items": [
+    {
+     "name": "女帝 迦娜 纹章·神圣加冕礼",
+     "skinId": 40027,
+     "chromaId": 40033
+    },
+    {
+     "name": "至臻 双城之战2 指挥官 凯特琳 华星",
+     "skinId": 51051,
+     "chromaId": 51053,
+     "chapter": "至臻 双城之战 指挥官 凯特琳 华星"
+    },
+    {
+     "name": "春晖海神 卡兹克 灿烂辉煌",
+     "skinId": 121069,
+     "chromaId": 121078
+    },
+    {
+     "name": "神龙尊者 均衡之龙 沃利贝尔 烬爪",
+     "skinId": 106007,
+     "chromaId": 106018
+    },
+    {
+     "name": "灵魂莲华 卡西奥佩娅 霜见",
+     "skinId": 69009,
+     "chromaId": 69017
+    },
+    {
+     "name": "至高天 薇古丝 霓虹耀斑",
+     "skinId": 711010,
+     "chromaId": 711019
+    },
+    {
+     "name": "烈阳执事 蕾欧娜 碧空",
+     "skinId": 89033,
+     "chromaId": 89043
+    },
+    {
+     "name": "灵魂莲华 锐雯 霜见",
+     "skinId": 92023,
+     "chromaId": 92033
+    }
+   ]
+  },
+  "25.12-第一周": {
+   "start": "2025-06-12",
+   "published": "2025-06-12",
+   "bvid": "BV1nJMAz1E3s",
+   "special": false,
+   "items": [
+    {
+     "name": "北极星神 赛娜 花冠极光",
+     "skinId": 235056,
+     "chromaId": 235062
+    },
+    {
+     "name": "虚空执事 玛尔扎哈 碧空",
+     "skinId": 90028,
+     "chromaId": 90037
+    },
+    {
+     "name": "机神白虎 贾克斯 光",
+     "skinId": 24014,
+     "chromaId": 24018,
+     "chapter": "王国机神白虎 贾克斯 光"
+    },
+    {
+     "name": "黎明使者 卡尔玛 圣辉",
+     "skinId": 43019,
+     "chromaId": 43024
+    },
+    {
+     "name": "西部魔影 恶魔大亨 塔姆 虔信",
+     "skinId": 223020,
+     "chromaId": 223029
+    },
+    {
+     "name": "黎明使者 薇古丝 生辉",
+     "skinId": 711001,
+     "chromaId": 711009
+    },
+    {
+     "name": "剪纸仙灵 婕拉 金玉满堂",
+     "skinId": 143036,
+     "chromaId": 143045
+    },
+    {
+     "name": "地下都市 梦魇 崔斯特 孽影",
+     "skinId": 4025,
+     "chromaId": 4034
+    }
+   ]
+  },
+  "25.12-第二周": {
+   "start": "2025-06-19",
+   "published": "2025-06-19",
+   "bvid": "BV1tWN4zJEyM",
+   "special": false,
+   "items": [
+    {
+     "name": "“闪耀灯球” 拉克丝 我又发呆了",
+     "skinId": 99019,
+     "chromaId": 99028
+    },
+    {
+     "name": "至尊魔女 莫甘娜 狂信",
+     "skinId": 25026,
+     "chromaId": 25040
+    },
+    {
+     "name": "海珀利安小队 Z01-猎户座 卢锡安",
+     "pending": true
+    },
+    {
+     "name": "黎明使者 锐雯 圣辉",
+     "skinId": 92016,
+     "chromaId": 92024
+    },
+    {
+     "name": "星之守护者 塔莉垭 希望之光",
+     "skinId": 163011,
+     "chromaId": 163020
+    },
+    {
+     "name": "墨之影武者 亚索 灵墨刻影",
+     "skinId": 157056,
+     "chromaId": 157066
+    },
+    {
+     "name": "北极星使者 萨科 花冠极光",
+     "skinId": 35033,
+     "chromaId": 35042
+    },
+    {
+     "name": "剪纸仙灵 婕拉 金玉满堂",
+     "skinId": 143036,
+     "chromaId": 143045
+    }
+   ]
+  },
+  "25.13-第一周": {
+   "start": "2025-06-26",
+   "published": "2025-06-26",
+   "bvid": "BV1aoKdzVEAo",
+   "special": false,
+   "items": [
+    {
+     "name": "魔女 阿卡丽 百炼成金",
+     "skinId": 84070,
+     "chromaId": 84080
+    },
+    {
+     "name": "春晖海神 卡兹克 灿烂辉煌",
+     "skinId": 121069,
+     "chromaId": 121078
+    },
+    {
+     "name": "星之守护者 奎因 希望之光",
+     "skinId": 133014,
+     "chromaId": 133023
+    },
+    {
+     "name": "心之钢 凯隐 摇滚明星",
+     "skinId": 141020,
+     "chromaId": 141025
+    },
+    {
+     "name": "奥德赛 亚托克斯 宇宙探索者",
+     "skinId": 266011,
+     "chromaId": 266019
+    },
+    {
+     "name": "青花瓷 丽桑卓 天青",
+     "skinId": 127023,
+     "chromaId": 127032
+    },
+    {
+     "name": "青花瓷 德莱厄斯 锦鲤",
+     "skinId": 122054,
+     "chromaId": 122063
+    },
+    {
+     "name": "灵魂莲华 约里克 绽夜",
+     "skinId": 83030,
+     "chromaId": 83039
+    }
+   ]
+  },
+  "25.13-第二周": {
+   "start": "2025-07-03",
+   "published": "2025-07-03",
+   "bvid": "BV1wB33zjERq",
+   "special": false,
+   "items": [
+    {
+     "name": "灵魂莲华 阿狸 霜见",
+     "skinId": 103027,
+     "chromaId": 103033
+    },
+    {
+     "name": "青花瓷 莫甘娜 锦鲤",
+     "skinId": 25070,
+     "chromaId": 25079
+    },
+    {
+     "name": "“闪耀灯球” 拉克丝 我又发呆了",
+     "skinId": 99019,
+     "chromaId": 99028
+    },
+    {
+     "name": "灵魂莲华 辛德拉 绽夜",
+     "skinId": 134044,
+     "chromaId": 134053
+    },
+    {
+     "name": "“舞林双子” 努努和威朗普 路过打个碟",
+     "skinId": 20016,
+     "chromaId": 20025,
+     "chapter": "“舞林双子” 努努和威朗普 路过打"
+    },
+    {
+     "name": "魔女 卡西奥佩娅 狂信",
+     "skinId": 69018,
+     "chromaId": 69027
+    },
+    {
+     "name": "灵魂莲华 薇恩 霜见",
+     "skinId": 67014,
+     "chromaId": 67024
+    },
+    {
+     "name": "魔女 婕拉 狂信",
+     "skinId": 143005,
+     "chromaId": 143025
+    }
+   ]
+  },
+  "25.13-第三周": {
+   "start": "2025-07-10",
+   "published": "2025-07-10",
+   "bvid": "BV1VcG3zvEqH",
+   "special": false,
+   "items": [
+    {
+     "name": "钢铁之翼 凯尔 暗夜王牌",
+     "skinId": 10006,
+     "chromaId": 10056
+    },
+    {
+     "name": "灵魂莲华 卡西奥佩娅 霜见",
+     "skinId": 69009,
+     "chromaId": 69017
+    },
+    {
+     "name": "青花瓷 艾瑞莉娅 锦鲤",
+     "skinId": 39045,
+     "chromaId": 39054
+    },
+    {
+     "name": "恐惧新星 普朗克 星间霸主",
+     "skinId": 41008,
+     "chromaId": 41032
+    },
+    {
+     "name": "魔女 乐芙兰 狂信",
+     "skinId": 7020,
+     "chromaId": 7034
+    },
+    {
+     "name": "青花瓷 千珏 天青",
+     "skinId": 203012,
+     "chromaId": 203021
+    },
+    {
+     "name": "源计划：阴 劫 惩戒",
+     "skinId": 238003,
+     "chromaId": 238014
+    },
+    {
+     "name": "灵魂莲华 锤石 霜见",
+     "skinId": 412017,
+     "chromaId": 412026
+    }
+   ]
+  },
+  "25.14-第一周": {
+   "start": "2025-07-17",
+   "published": "2025-07-17",
+   "bvid": "BV1ncgNzWEpP",
+   "special": false,
+   "items": [
+    {
+     "name": "神龙尊者 炎龙瑟提 烬爪",
+     "skinId": 875008,
+     "chromaId": 875020
+    },
+    {
+     "name": "至尊魔女 莫甘娜 狂信",
+     "skinId": 25026,
+     "chromaId": 25040
+    },
+    {
+     "name": "招财进宝 提莫 玉虎呈祥",
+     "skinId": 17037,
+     "chromaId": 17046
+    },
+    {
+     "name": "烈焰仙子 黛安娜 玉虎呈祥",
+     "skinId": 131037,
+     "chromaId": 131046
+    },
+    {
+     "name": "战斗学院 杰斯 盛典礼服",
+     "skinId": 126005,
+     "chromaId": 126014
+    },
+    {
+     "name": "幻灵战斗狼 塞拉斯 隐秘夜影",
+     "skinId": 517024,
+     "chromaId": 517033
+    },
+    {
+     "name": "未来战士 锐雯 无尽永前",
+     "skinId": 92018,
+     "chromaId": 92025
+    },
+    {
+     "name": "黎明使者 莫甘娜 生辉",
+     "skinId": 25039,
+     "chromaId": 25049
+    }
+   ]
+  },
+  "25.14-第二周": {
+   "start": "2025-07-24",
+   "published": "2025-07-24",
+   "bvid": "BV18JbCz8ES2",
+   "special": false,
+   "items": [
+    {
+     "name": "灵能特工 维克托 代号：猎人",
+     "skinId": 112005,
+     "chromaId": 112013
+    },
+    {
+     "name": "机神朱雀 蕾欧娜 光",
+     "skinId": 89012,
+     "chromaId": 89013,
+     "chapter": "王国机神朱雀 蕾欧娜 光"
+    },
+    {
+     "name": "暗星 泽拉斯 万神殿之陷",
+     "skinId": 101005,
+     "chromaId": 101006
+    },
+    {
+     "name": "灵能特工 莎弥拉 代号：猎人",
+     "skinId": 360001,
+     "chromaId": 360008
+    },
+    {
+     "name": "刃执事 德莱文 碧空",
+     "skinId": 119029,
+     "chromaId": 119038
+    },
+    {
+     "name": "幻灵战斗蝠 薇恩 隐秘夜影",
+     "skinId": 67032,
+     "chromaId": 67043
+    },
+    {
+     "name": "灵能特工 慎 代号：猎人",
+     "skinId": 98022,
+     "chromaId": 98039
+    },
+    {
+     "name": "宇航员 波比 无尽永前",
+     "skinId": 78016,
+     "chromaId": 78023
+    }
+   ]
+  },
+  "25.15-第一周": {
+   "start": "2025-07-31",
+   "published": "2025-07-31",
+   "bvid": "BV1LC81z1Eph",
+   "special": false,
+   "items": [
+    {
+     "name": "心之钢 永恩 摇滚明星",
+     "skinId": 777045,
+     "chromaId": 777056
+    },
+    {
+     "name": "幻灵战斗猫 金克丝 隐秘夜影",
+     "skinId": 222038,
+     "chromaId": 222049
+    },
+    {
+     "name": "北极星发明家 塞拉斯 花冠极光",
+     "skinId": 517036,
+     "chromaId": 517045
+    },
+    {
+     "name": "海珀利安小队 Y03-权天使 卡",
+     "pending": true
+    },
+    {
+     "name": "至高天 贾克斯 霓虹耀斑",
+     "skinId": 24022,
+     "chromaId": 24031
+    },
+    {
+     "name": "真实伤害 赛娜 即兴说唱",
+     "skinId": 235001,
+     "chromaId": 235002
+    },
+    {
+     "name": "暗星 奥莉安娜 万神殿之陷",
+     "skinId": 61007,
+     "chromaId": 61012
+    },
+    {
+     "name": "玉剑传说 苍鸾 鹤雪",
+     "skinId": 25017,
+     "chromaId": 25024
+    }
+   ]
+  },
+  "25.15-第二周": {
+   "start": "2025-08-07",
+   "published": "2025-08-07",
+   "bvid": "BV1aVtvzBEgU",
+   "special": false,
+   "items": [
+    {
+     "name": "招财进宝 提莫 玉虎呈祥",
+     "skinId": 17037,
+     "chromaId": 17046
+    },
+    {
+     "name": "天龙之子 易 赫赫龙威",
+     "skinId": 11096,
+     "chromaId": 11104
+    },
+    {
+     "name": "德玛西亚警官 卢锡安 五彩斑斓黑",
+     "skinId": 236009,
+     "chromaId": 236016
+    },
+    {
+     "name": "源计划：雷 卢锡安 惩戒",
+     "skinId": 236006,
+     "chromaId": 236017
+    },
+    {
+     "name": "灵魂莲华 崔丝塔娜 绽夜",
+     "skinId": 18051,
+     "chromaId": 18060
+    },
+    {
+     "name": "西部魔影 执行人 卡特琳娜 虔信",
+     "skinId": 55037,
+     "chromaId": 55046
+    },
+    {
+     "name": "海珀利安小队 X09-星环灵风 迦娜 暗夜王牌",
+     "skinId": 40045,
+     "chromaId": 40055,
+     "chapter": "海珀利安小队 迦娜 暗夜王牌"
+    },
+    {
+     "name": "恐惧新星 普朗克 星间霸主",
+     "skinId": 41008,
+     "chromaId": 41032
+    }
+   ]
+  },
+  "25.16-第一周": {
+   "start": "2025-08-14",
+   "published": "2025-08-14",
+   "bvid": "BV13RbrzZEbH",
+   "special": false,
+   "items": [
+    {
+     "name": "灵魂莲华 千珏 霜见",
+     "skinId": 203003,
+     "chromaId": 203011
+    },
+    {
+     "name": "灵魂莲华 阿狸 霜见",
+     "skinId": 103027,
+     "chromaId": 103033
+    },
+    {
+     "name": "无极执事 易 碧空",
+     "skinId": 11042,
+     "chromaId": 11051
+    },
+    {
+     "name": "源计划：超体 莫德凯撒 惩戒",
+     "skinId": 82013,
+     "chromaId": 82022
+    },
+    {
+     "name": "福牛守护者 嘉文四世 如意",
+     "skinId": 59021,
+     "chromaId": 59026
+    },
+    {
+     "name": "花仙使者 卡特琳娜 迷人幻翼",
+     "skinId": 55047,
+     "chromaId": 55057
+    },
+    {
+     "name": "花仙子 萨勒芬妮 迷人幻翼",
+     "skinId": 147024,
+     "chromaId": 147033
+    },
+    {
+     "name": "奥德赛 崔斯特 宇宙探索者",
+     "skinId": 4013,
+     "chromaId": 4015
+    }
+   ]
+  },
+  "25.16-第二周": {
+   "start": "2025-08-21",
+   "published": "2025-08-21",
+   "bvid": "BV1RAYRzyEdj",
+   "special": false,
+   "items": [
+    {
+     "name": "灵魂莲华 瑟提 绽夜",
+     "skinId": 875038,
+     "chromaId": 875044
+    },
+    {
+     "name": "源计划：统帅 瑟庄妮 惩戒",
+     "skinId": 113016,
+     "chromaId": 113025
+    },
+    {
+     "name": "幻灵战斗蝠 薇恩 隐秘夜影",
+     "skinId": 67032,
+     "chromaId": 67043
+    },
+    {
+     "name": "北极星发明家 塞拉斯 花冠极光",
+     "skinId": 517036,
+     "chromaId": 517045
+    },
+    {
+     "name": "北极星守护者 卢锡安 花冠极光",
+     "skinId": 236052,
+     "chromaId": 236061
+    },
+    {
+     "name": "舰队司令 烈娜塔 暗夜王牌",
+     "skinId": 888001,
+     "chromaId": 888011,
+     "chapter": "队司令 烈娜塔 暗夜王牌"
+    },
+    {
+     "name": "星之吞噬者 费德提克 希望之末",
+     "skinId": 9027,
+     "chromaId": 9036
+    },
+    {
+     "name": "地下都市 梦魇 萨科 孽影",
+     "skinId": 35023,
+     "chromaId": 35032
+    }
+   ]
+  },
+  "25.17-第一周": {
+   "start": "2025-08-28",
+   "published": "2025-08-28",
+   "bvid": "BV1CEhmzeExD",
+   "special": false,
+   "items": [
+    {
+     "name": "青花瓷 千珏 天青",
+     "skinId": 203012,
+     "chromaId": 203021
+    },
+    {
+     "name": "花仙贵族 伊泽瑞尔 迷人幻翼",
+     "skinId": 81033,
+     "chromaId": 81042
+    },
+    {
+     "name": "暗星 奥莉安娜 万神殿之陷",
+     "skinId": 61007,
+     "chromaId": 61012
+    },
+    {
+     "name": "灵魂莲华 德莱厄斯 绽夜",
+     "skinId": 122043,
+     "chromaId": 122052
+    },
+    {
+     "name": "虚空执事 玛尔扎哈 碧空",
+     "skinId": 90028,
+     "chromaId": 90037
+    },
+    {
+     "name": "“舞林双子” 努努和威朗普 路过打个碟",
+     "skinId": 20016,
+     "chromaId": 20025,
+     "chapter": "舞林双子 努努和威朗普 路过打个碟"
+    },
+    {
+     "name": "光明哨兵 派克 坚定抗击者",
+     "skinId": 555034,
+     "chromaId": 555043
+    },
+    {
+     "name": "斗魂觉醒 伊芙琳 无限斗志",
+     "skinId": 28042,
+     "chromaId": 28051
+    }
+   ]
+  },
+  "25.17-第二周": {
+   "start": "2025-09-04",
+   "published": "2025-09-04",
+   "bvid": "BV1w3amzPEag",
+   "special": false,
+   "items": [
+    {
+     "name": "黑夜使者 弗拉基米尔 绝顶之巅",
+     "skinId": 8014,
+     "chromaId": 8015
+    },
+    {
+     "name": "“节奏幻师” 璐璐 把你变成小花",
+     "skinId": 117026,
+     "chromaId": 117036,
+     "chapter": "节奏幻师 璐璐 把你变成小花"
+    },
+    {
+     "name": "至高天 扎克 霓虹耀斑",
+     "skinId": 154014,
+     "chromaId": 154023
+    },
+    {
+     "name": "剪纸仙灵 盖伦 金玉满堂",
+     "skinId": 86033,
+     "chromaId": 86042
+    },
+    {
+     "name": "星之守护者 塔莉垭 希望之光",
+     "skinId": 163011,
+     "chromaId": 163020
+    },
+    {
+     "name": "幻灵战斗队长 厄运小姐 隐秘夜影",
+     "skinId": 21031,
+     "chromaId": 21039
+    },
+    {
+     "name": "光明哨兵 雷恩加尔 坚定抗击者",
+     "skinId": 107030,
+     "chromaId": 107039
+    },
+    {
+     "name": "西部天使 艾希 拉斐尔之佑",
+     "skinId": 22017,
+     "chromaId": 22021
+    }
+   ]
+  },
+  "25.18-第一周": {
+   "start": "2025-09-11",
+   "published": "2025-09-12",
+   "bvid": "BV1cap3z6Esz",
+   "special": false,
+   "items": [
+    {
+     "name": "地下都市 梦魇 崔斯特 孽影",
+     "skinId": 4025,
+     "chromaId": 4034
+    },
+    {
+     "name": "花仙骑士 卡莉丝塔 迷人幻翼",
+     "skinId": 429014,
+     "chromaId": 429023
+    },
+    {
+     "name": "灵魂莲华 卡西奥佩娅 霜见",
+     "skinId": 69009,
+     "chromaId": 69017
+    },
+    {
+     "name": "墨之影武者 卡莎 灵墨刻影",
+     "skinId": 145048,
+     "chromaId": 145057
+    },
+    {
+     "name": "魔女 伊芙琳 狂信",
+     "skinId": 28024,
+     "chromaId": 28030
+    },
+    {
+     "name": "战斗教授 格雷福斯 盛典礼服",
+     "skinId": 104025,
+     "chromaId": 104034
+    },
+    {
+     "name": "福牛守护者 阿利斯塔 如意",
+     "skinId": 12029,
+     "chromaId": 12034
+    },
+    {
+     "name": "西部魔影 送葬人 图奇 虔信",
+     "skinId": 29045,
+     "chromaId": 29054
+    }
+   ]
+  },
+  "25.18-第二周": {
+   "start": "2025-09-18",
+   "published": "2025-09-18",
+   "bvid": "BV1vcWKzJEJD",
+   "special": false,
+   "items": [
+    {
+     "name": "北极星神 黛安娜 花冠极光",
+     "skinId": 131047,
+     "chromaId": 131053
+    },
+    {
+     "name": "至高天 劫 霓虹耀斑",
+     "skinId": 238038,
+     "chromaId": 238048
+    },
+    {
+     "name": "战斗教授 格雷福斯 盛典礼服",
+     "skinId": 104025,
+     "chromaId": 104034
+    },
+    {
+     "name": "战斗学院 杰斯 盛典礼服",
+     "skinId": 126005,
+     "chromaId": 126014
+    },
+    {
+     "name": "北极星钢影 卡蜜尔 花冠极光",
+     "skinId": 164031,
+     "chromaId": 164041
+    },
+    {
+     "name": "K/DA ALL OUT 阿卡丽 BADDEST",
+     "skinId": 84032,
+     "chromaId": 84047,
+     "chapter": "KDA ALL OUT 阿卡丽 BADDEST"
+    },
+    {
+     "name": "K/DA ALL OUT 卡莎 (BADDEST)",
+     "skinId": 145026,
+     "chromaId": 145028,
+     "chapter": "KDA ALL OUT 卡莎 (BADDEST)"
+    },
+    {
+     "name": "黎明使者 永恩 生辉",
+     "skinId": 777019,
+     "chromaId": 777025
+    }
+   ]
+  },
+  "25.19-第一周": {
+   "start": "2025-09-25",
+   "published": "2025-09-25",
+   "bvid": "BV1D6nsz9Eqw",
+   "special": false,
+   "items": [
+    {
+     "name": "墨之影武者 亚索 破障",
+     "skinId": 157056,
+     "chromaId": 157067
+    },
+    {
+     "name": "幻灵战斗狼 塞拉斯 隐秘夜影",
+     "skinId": 517024,
+     "chromaId": 517033
+    },
+    {
+     "name": "北极星使者 彗 花冠极光",
+     "skinId": 910001,
+     "chromaId": 910010
+    },
+    {
+     "name": "灵能特工 慎 代号：猎人",
+     "skinId": 98022,
+     "chromaId": 98039
+    },
+    {
+     "name": "福牛守护者 菲奥娜 如意",
+     "skinId": 114050,
+     "chromaId": 114056
+    },
+    {
+     "name": "灵魂莲华 阿狸 霜见",
+     "skinId": 103027,
+     "chromaId": 103033
+    },
+    {
+     "name": "魔女 阿卡丽 百炼成金",
+     "skinId": 84070,
+     "chromaId": 84080
+    },
+    {
+     "name": "黑夜使者 厄斐琉斯 堕夜",
+     "skinId": 523001,
+     "chromaId": 523003
+    }
+   ]
+  },
+  "25.19-第二周": {
+   "start": "2025-10-02",
+   "published": "2025-10-02",
+   "bvid": "BV1DSHAzwEhZ",
+   "special": false,
+   "items": [
+    {
+     "name": "古神 墨菲特 狂信",
+     "skinId": 54027,
+     "chromaId": 54036
+    },
+    {
+     "name": "西部魔影 永恩 正午幻日",
+     "skinId": 777055,
+     "chromaId": 777064
+    },
+    {
+     "name": "北极星守望者 佐伊 花冠极光",
+     "skinId": 142022,
+     "chromaId": 142031
+    },
+    {
+     "name": "宇航员 纳尔 无尽永前",
+     "skinId": 150015,
+     "chromaId": 150021
+    },
+    {
+     "name": "至尊魔女 莫甘娜 狂信",
+     "skinId": 25026,
+     "chromaId": 25040
+    },
+    {
+     "name": "灵能特工 凯尔 代号：猎人",
+     "skinId": 10015,
+     "chromaId": 10023
+    },
+    {
+     "name": "西部魔影 大小姐 蕾欧娜 虔信",
+     "skinId": 89034,
+     "chromaId": 89048
+    },
+    {
+     "name": "源计划：超体 莫德凯撒 惩戒",
+     "skinId": 82013,
+     "chromaId": 82022
+    }
+   ]
+  },
+  "25.20-第一周": {
+   "start": "2025-10-09",
+   "published": "2025-10-10",
+   "bvid": "BV12h4HzRE6U",
+   "special": false,
+   "items": [
+    {
+     "name": "星之守护者 辛德拉 希望之光",
+     "skinId": 134006,
+     "chromaId": 134043
+    },
+    {
+     "name": "机神朱雀 蕾欧娜 光",
+     "skinId": 89012,
+     "chromaId": 89013,
+     "chapter": "王国机神朱雀 蕾欧娜 光"
+    },
+    {
+     "name": "女帝 芮尔 纹章·神圣加冕礼",
+     "skinId": 526001,
+     "chromaId": 526008
+    },
+    {
+     "name": "灵魂莲华 莉莉娅 霜见",
+     "skinId": 876001,
+     "chromaId": 876009
+    },
+    {
+     "name": "福牛守护者 菲奥娜 如意",
+     "skinId": 114050,
+     "chromaId": 114056
+    },
+    {
+     "name": "奥德赛 希维尔 宇宙探索者",
+     "skinId": 15025,
+     "chromaId": 15026
+    },
+    {
+     "name": "无极执事 易 碧空",
+     "skinId": 11042,
+     "chromaId": 11051
+    },
+    {
+     "name": "花仙贤者 米利欧 迷人幻翼",
+     "skinId": 902001,
+     "chromaId": 902010
+    }
+   ]
+  },
+  "25.20-第二周": {
+   "start": "2025-10-16",
+   "published": "2025-10-16",
+   "bvid": "BV14QWizoEfh",
+   "special": false,
+   "items": [
+    {
+     "name": "女帝 奇亚娜 纹章·神圣加冕礼",
+     "skinId": 246011,
+     "chromaId": 246014
+    },
+    {
+     "name": "神龙尊者 魔龙布兰德 烬爪",
+     "skinId": 63008,
+     "chromaId": 63023
+    },
+    {
+     "name": "破败军团 厄运小姐 咒缚征伐使",
+     "skinId": 21021,
+     "chromaId": 21030
+    },
+    {
+     "name": "魔女 丽桑卓 狂信",
+     "skinId": 127004,
+     "chromaId": 127022
+    },
+    {
+     "name": "北极星发明家 塞拉斯 花冠极光",
+     "skinId": 517036,
+     "chromaId": 517045
+    },
+    {
+     "name": "心之钢 瑟提 摇滚明星",
+     "skinId": 875056,
+     "chromaId": 875065
+    },
+    {
+     "name": "魔女 婕拉 狂信",
+     "skinId": 143005,
+     "chromaId": 143025
+    },
+    {
+     "name": "灵魂莲华 锐雯 霜见",
+     "skinId": 92023,
+     "chromaId": 92033
+    }
+   ]
+  },
+  "25.21-第一周": {
+   "start": "2025-10-23",
+   "published": "2025-10-23",
+   "bvid": "BV1oZs3zzEhB",
+   "special": false,
+   "items": [
+    {
+     "name": "“闪耀灯球” 拉克丝 我又发呆了",
+     "skinId": 99019,
+     "chromaId": 99028,
+     "chapter": "闪耀灯球” 拉克丝 我又发呆了"
+    },
+    {
+     "name": "灵能特工 维克托 代号：猎人",
+     "skinId": 112005,
+     "chromaId": 112013
+    },
+    {
+     "name": "黑夜使者 弗拉基米尔 绝顶之巅",
+     "skinId": 8014,
+     "chromaId": 8015
+    },
+    {
+     "name": "源计划：逆流 塞拉斯 惩戒",
+     "skinId": 517013,
+     "chromaId": 517023
+    },
+    {
+     "name": "未来战士 崔斯特 无尽永前",
+     "skinId": 4011,
+     "chromaId": 4012
+    },
+    {
+     "name": "奥德赛 凯隐 宇宙探索者",
+     "skinId": 141002,
+     "chromaId": 141006
+    },
+    {
+     "name": "黑夜使者 莉莉娅 陨夜",
+     "skinId": 876010,
+     "chromaId": 876018
+    },
+    {
+     "name": "虎头虎脑 崔丝塔娜 玉虎呈祥",
+     "skinId": 18041,
+     "chromaId": 18050
+    }
+   ]
+  },
+  "25.21-第二周": {
+   "start": "2025-10-30",
+   "published": "2025-10-31",
+   "bvid": "BV1zTyvB6EYy",
+   "special": false,
+   "items": [
+    {
+     "name": "剪纸仙灵 婕拉 金玉满堂",
+     "skinId": 143036,
+     "chromaId": 143045
+    },
+    {
+     "name": "女帝 奇亚娜 纹章·神圣加冕礼",
+     "skinId": 246011,
+     "chromaId": 246014
+    },
+    {
+     "name": "电玩女神 厄运小姐 K.O.",
+     "skinId": 21007,
+     "chromaId": 21019
+    },
+    {
+     "name": "暗星 嘉文四世 万神殿之陷",
+     "skinId": 59007,
+     "chromaId": 59012
+    },
+    {
+     "name": "女帝 卡特琳娜 纹章·神圣加冕礼",
+     "skinId": 55029,
+     "chromaId": 55036
+    },
+    {
+     "name": "“百万调音” 格温 我也来发呆",
+     "skinId": 887001,
+     "chromaId": 887009,
+     "chapter": "百万调音 格温 我也来发呆"
+    },
+    {
+     "name": "地下都市 梦魇 婕拉 孽影",
+     "skinId": 143016,
+     "chromaId": 143034
+    },
+    {
+     "name": "黑夜使者 厄斐琉斯 堕夜",
+     "skinId": 523001,
+     "chromaId": 523003
+    }
+   ]
+  },
+  "25.22-第一周": {
+   "start": "2025-11-06",
+   "published": "2025-11-06",
+   "bvid": "BV1p62wBoEje",
+   "special": false,
+   "items": [
+    {
+     "name": "未来战士 艾克 无尽永前",
+     "skinId": 245028,
+     "chromaId": 245033
+    },
+    {
+     "name": "天煞 劫 宇宙探索者",
+     "skinId": 238013,
+     "chromaId": 238029
+    },
+    {
+     "name": "春晖神女 奇亚娜 灿烂辉煌",
+     "skinId": 246030,
+     "chromaId": 246039
+    },
+    {
+     "name": "电玩女神 厄运小姐 K.O.",
+     "skinId": 21007,
+     "chromaId": 21019
+    },
+    {
+     "name": "花仙女王 卡尔玛 迷人幻翼",
+     "skinId": 43054,
+     "chromaId": 43060
+    },
+    {
+     "name": "花仙使者 卡特琳娜 迷人幻翼",
+     "skinId": 55047,
+     "chromaId": 55057
+    },
+    {
+     "name": "破败军团 卡尔玛 咒缚征伐使",
+     "skinId": 43027,
+     "chromaId": 43043
+    },
+    {
+     "name": "海珀利安小队 X09-星环灵风 迦娜 暗夜王牌",
+     "skinId": 40045,
+     "chromaId": 40055,
+     "chapter": "海珀利安小队 迦娜 暗夜王牌"
+    }
+   ]
+  },
+  "25.22-第二周": {
+   "start": "2025-11-13",
+   "published": "2025-11-13",
+   "bvid": "BV1bbCbBME12",
+   "special": false,
+   "items": [
+    {
+     "name": "星之吞噬者 莫甘娜 希望之末",
+     "skinId": 25050,
+     "chromaId": 25059
+    },
+    {
+     "name": "未来战士 慎 无尽永前",
+     "skinId": 98015,
+     "chromaId": 98031
+    },
+    {
+     "name": "春晖大帝 锤石 灿烂辉煌",
+     "skinId": 412039,
+     "chromaId": 412048
+    },
+    {
+     "name": "弹幕天使 卡莎 独行之翼",
+     "skinId": 145001,
+     "chromaId": 145047
+    },
+    {
+     "name": "至高天 拉克丝 霓虹耀斑",
+     "skinId": 99042,
+     "chromaId": 99051
+    },
+    {
+     "name": "真实伤害 亚索 即兴说唱",
+     "skinId": 157018,
+     "chromaId": 157033
+    },
+    {
+     "name": "未来战士 菲奥娜 无尽永前",
+     "skinId": 114041,
+     "chromaId": 114049
+    },
+    {
+     "name": "暗星 莫德凯撒 万神殿之陷",
+     "skinId": 82006,
+     "chromaId": 82008
+    }
+   ]
+  },
+  "25.23-第一周": {
+   "start": "2025-11-20",
+   "published": "2025-11-20",
+   "bvid": "BV1szyABbE8W",
+   "special": false,
+   "items": [
+    {
+     "name": "青花瓷 千珏 天青",
+     "skinId": 203012,
+     "chromaId": 203021
+    },
+    {
+     "name": "地下都市 梦魇 阿卡丽 孽影",
+     "skinId": 84050,
+     "chromaId": 84059
+    },
+    {
+     "name": "龙腾虎跃 瑟提 玉虎呈祥",
+     "skinId": 875019,
+     "chromaId": 875037
+    },
+    {
+     "name": "至高天 派克 霓虹耀斑",
+     "skinId": 555045,
+     "chromaId": 555052
+    },
+    {
+     "name": "魔女 尼菈 不畏",
+     "skinId": 895011,
+     "chromaId": 895020
+    },
+    {
+     "name": "花仙女王 卡尔玛 迷人幻翼",
+     "skinId": 43054,
+     "chromaId": 43060
+    },
+    {
+     "name": "斗魂觉醒 佛耶戈 无限斗志",
+     "skinId": 234030,
+     "chromaId": 234036
+    },
+    {
+     "name": "地下都市 梦魇 德莱厄斯 孽影",
+     "skinId": 122033,
+     "chromaId": 122042
+    }
+   ]
+  },
+  "25.23-第二周": {
+   "start": "2025-11-27",
+   "published": "2025-11-27",
+   "bvid": "BV1azSgBgECC",
+   "special": false,
+   "items": [
+    {
+     "name": "灵能特工 慎 代号：猎人",
+     "skinId": 98022,
+     "chromaId": 98039
+    },
+    {
+     "name": "西部魔影 赫卡里姆 布锐斯之鸣",
+     "skinId": 120008,
+     "chromaId": 120010
+    },
+    {
+     "name": "奥德赛 崔斯特 宇宙探索者",
+     "skinId": 4013,
+     "chromaId": 4015
+    },
+    {
+     "name": "北极星使者 彗 花冠极光",
+     "skinId": 910001,
+     "chromaId": 910010
+    },
+    {
+     "name": "德玛西亚警官 卢锡安 五彩斑斓黑",
+     "skinId": 236009,
+     "chromaId": 236016
+    },
+    {
+     "name": "黑夜使者 泰达米尔 陨夜",
+     "skinId": 23018,
+     "chromaId": 23026
+    },
+    {
+     "name": "女帝 迦娜 纹章·神圣加冕礼",
+     "skinId": 40027,
+     "chromaId": 40033
+    },
+    {
+     "name": "西部魔影 永恩 正午幻日",
+     "skinId": 777055,
+     "chromaId": 777064
+    }
+   ]
+  },
+  "25.24-第一周": {
+   "start": "2025-12-04",
+   "published": "2025-12-04",
+   "bvid": "BV1z22iBSEXV",
+   "special": false,
+   "items": [
+    {
+     "name": "神龙尊者 魔龙布兰德 翠屏",
+     "skinId": 63008,
+     "chromaId": 63017
+    },
+    {
+     "name": "墨之影武者 亚索 灵墨刻影",
+     "skinId": 157056,
+     "chromaId": 157066
+    },
+    {
+     "name": "烈焰仙子 黛安娜 玉虎呈祥",
+     "skinId": 131037,
+     "chromaId": 131046
+    },
+    {
+     "name": "战斗学院 杰斯 盛典礼服",
+     "skinId": 126005,
+     "chromaId": 126014
+    },
+    {
+     "name": "破败军团 卡尔玛 咒缚征伐使",
+     "skinId": 43027,
+     "chromaId": 43043
+    },
+    {
+     "name": "黎明使者 卡尔玛 圣辉",
+     "skinId": 43019,
+     "chromaId": 43024
+    },
+    {
+     "name": "光明哨兵 雷恩加尔 坚定抗击者",
+     "skinId": 107030,
+     "chromaId": 107039
+    },
+    {
+     "name": "天煞 劫 宇宙探索者",
+     "skinId": 238013,
+     "chromaId": 238029
+    }
+   ]
+  },
+  "25.24-第二周": {
+   "start": "2025-12-11",
+   "published": "2025-12-11",
+   "bvid": "BV1pNmGBsEkn",
+   "special": false,
+   "items": [
+    {
+     "name": "女帝 奇亚娜 纹章·神圣加冕礼",
+     "skinId": 246011,
+     "chromaId": 246014
+    },
+    {
+     "name": "魔女 阿卡丽 百炼成金",
+     "skinId": 84070,
+     "chromaId": 84080
+    },
+    {
+     "name": "地下都市 梦魇 德莱厄斯 孽影",
+     "skinId": 122033,
+     "chromaId": 122042
+    },
+    {
+     "name": "神龙尊者 魔龙布兰德 翠屏",
+     "skinId": 63008,
+     "chromaId": 63017
+    },
+    {
+     "name": "未来战士 崔斯特 无尽永前",
+     "skinId": 4011,
+     "chromaId": 4012
+    },
+    {
+     "name": "“狗头” 内瑟斯 内有恶犬“歌神”号",
+     "skinId": 75025,
+     "chromaId": 75034,
+     "chapter": "狗头 内瑟斯 内有恶犬“歌神”号"
+    },
+    {
+     "name": "永恒之森 霞 余烬重生",
+     "skinId": 498008,
+     "chromaId": 498015
+    },
+    {
+     "name": "暗星 韦鲁斯 万神殿之陷",
+     "skinId": 110006,
+     "chromaId": 110015
+    }
+   ]
+  },
+  "25.24-第三周": {
+   "start": "2025-12-18",
+   "published": "2025-12-18",
+   "bvid": "BV1kQqDBgEdq",
+   "special": false,
+   "items": [
+    {
+     "name": "灵魂莲华 辛德拉 绽夜",
+     "skinId": 134044,
+     "chromaId": 134053
+    },
+    {
+     "name": "神凰行者 烈羽焰凰 霞 玉虎呈祥",
+     "skinId": 498017,
+     "chromaId": 498027
+    },
+    {
+     "name": "魔女 尼菈 不畏",
+     "skinId": 895011,
+     "chromaId": 895020
+    },
+    {
+     "name": "真实伤害 赛娜 即兴说唱",
+     "skinId": 235001,
+     "chromaId": 235002
+    },
+    {
+     "name": "源计划：暗影 阿卡丽 惩戒",
+     "skinId": 84014,
+     "chromaId": 84024
+    },
+    {
+     "name": "星之守护者 阿卡丽 希望之光",
+     "skinId": 84061,
+     "chromaId": 84067
+    },
+    {
+     "name": "地下都市 梦魇 婕拉 孽影",
+     "skinId": 143016,
+     "chromaId": 143034
+    },
+    {
+     "name": "神龙尊者 魔龙布兰德 翠屏",
+     "skinId": 63008,
+     "chromaId": 63017
+    }
+   ]
+  },
+  "25.24-第四周": {
+   "start": "2025-12-25",
+   "published": "2025-12-26",
+   "bvid": "BV14ZB9BoE8s",
+   "special": false,
+   "items": [
+    {
+     "name": "不给糖就捣蛋 艾克 炫金",
+     "skinId": 245012,
+     "chromaId": 245018
+    },
+    {
+     "name": "女帝 芮尔 纹章·神圣加冕礼",
+     "skinId": 526001,
+     "chromaId": 526008
+    },
+    {
+     "name": "钢铁之翼 凯尔 暗夜王牌",
+     "skinId": 10006,
+     "chromaId": 10056
+    },
+    {
+     "name": "黑夜使者 弗拉基米尔 绝顶之巅",
+     "skinId": 8014,
+     "chromaId": 8015
+    },
+    {
+     "name": "墨影之灵 沃利贝尔 灵墨刻影",
+     "skinId": 106019,
+     "chromaId": 106028
+    },
+    {
+     "name": "暗星 嘉文四世 万神殿之陷",
+     "skinId": 59007,
+     "chromaId": 59012
+    },
+    {
+     "name": "女帝 迦娜 纹章·神圣加冕礼",
+     "skinId": 40027,
+     "chromaId": 40033
+    },
+    {
+     "name": "海珀利安小队 X09-星环灵风 迦娜 暗夜王牌",
+     "skinId": 40045,
+     "chromaId": 40055,
+     "chapter": "海珀利安小队 迦娜 暗夜王牌"
+    }
+   ]
+  },
+  "25.24-第五周": {
+   "start": "2026-01-01",
+   "published": "2026-01-01",
+   "bvid": "BV1xmvSBTEyi",
+   "special": false,
+   "items": [
+    {
+     "name": "墨之影武者 亚索 灵墨刻影",
+     "skinId": 157056,
+     "chromaId": 157066
+    },
+    {
+     "name": "女帝 迦娜 纹章·神圣加冕礼",
+     "skinId": 40027,
+     "chromaId": 40033
+    },
+    {
+     "name": "青花瓷 阿木木 天青",
+     "skinId": 32034,
+     "chromaId": 32043
+    },
+    {
+     "name": "机神朱雀 蕾欧娜 光",
+     "skinId": 89012,
+     "chromaId": 89013
+    },
+    {
+     "name": "黎明使者 锐雯 圣辉",
+     "skinId": 92016,
+     "chromaId": 92024
+    },
+    {
+     "name": "青花瓷 格雷福斯 锦鲤",
+     "skinId": 104045,
+     "chromaId": 104054
+    },
+    {
+     "name": "墨之影武者 亚索 破障",
+     "skinId": 157056,
+     "chromaId": 157067
+    },
+    {
+     "name": "舰队司令 烈娜塔 暗夜王牌",
+     "skinId": 888001,
+     "chromaId": 888011
+    }
+   ]
+  },
+  "26.01-第一周": {
+   "start": "2026-01-08",
+   "published": "2026-01-08",
+   "bvid": "BV184iSByEMK",
+   "special": false,
+   "items": [
+    {
+     "name": "北极星守望者 佐伊 花冠极光",
+     "skinId": 142022,
+     "chromaId": 142031
+    },
+    {
+     "name": "魔女 娜美 不畏",
+     "skinId": 267051,
+     "chromaId": 267057
+    },
+    {
+     "name": "北极星猎人 斯维因 花冠极光",
+     "skinId": 50021,
+     "chromaId": 50031
+    },
+    {
+     "name": "魔女 伊芙琳 狂信",
+     "skinId": 28024,
+     "chromaId": 28030
+    },
+    {
+     "name": "暗星 泽拉斯 万神殿之陷",
+     "skinId": 101005,
+     "chromaId": 101006
+    },
+    {
+     "name": "神龙尊者 均衡之龙 沃利贝尔 烬爪",
+     "skinId": 106007,
+     "chromaId": 106018
+    },
+    {
+     "name": "光明哨兵 锐雯 坚定抗击者",
+     "skinId": 92034,
+     "chromaId": 92043
+    },
+    {
+     "name": "猛虎下山 赵信 玉虎呈祥",
+     "skinId": 5036,
+     "chromaId": 5045
+    }
+   ]
+  },
+  "26.01-第二周": {
+   "start": "2026-01-15",
+   "published": "2026-01-15",
+   "bvid": "BV19PkABvEEc",
+   "special": false,
+   "items": [
+    {
+     "name": "源计划：魅灵 赛娜 惩戒",
+     "skinId": 235016,
+     "chromaId": 235025
+    },
+    {
+     "name": "女帝 卡特琳娜 纹章·神圣加冕礼",
+     "skinId": 55029,
+     "chromaId": 55036
+    },
+    {
+     "name": "西部魔影 地狱列车长 莫德凯撒 虔信",
+     "skinId": 82032,
+     "chromaId": 82041,
+     "chapter": "西部魔影 地狱列车长 莫德凯撒 虔"
+    },
+    {
+     "name": "斗魂觉醒 派克 无限斗志",
+     "skinId": 555053,
+     "chromaId": 555063
+    },
+    {
+     "name": "魔女 娜美 不畏",
+     "skinId": 267051,
+     "chromaId": 267057
+    },
+    {
+     "name": "弹幕天使 卡莎 独行之翼",
+     "skinId": 145001,
+     "chromaId": 145047
+    },
+    {
+     "name": "神龙尊者 宁静之龙 卡尔玛 烬爪",
+     "skinId": 43044,
+     "chromaId": 43053
+    },
+    {
+     "name": "幻执事 乐芙兰 碧空",
+     "skinId": 7035,
+     "chromaId": 7044
+    }
+   ]
+  },
+  "26.02-第一周": {
+   "start": "2026-01-22",
+   "published": "2026-01-22",
+   "bvid": "BV1hnzFB7EuC",
+   "special": false,
+   "items": [
+    {
+     "name": "至高天 劫 霓虹耀斑",
+     "skinId": 238038,
+     "chromaId": 238048
+    },
+    {
+     "name": "机神苍狼 瑟提 光",
+     "skinId": 875001,
+     "chromaId": 875007
+    },
+    {
+     "name": "黎明使者 卡尔玛 圣辉",
+     "skinId": 43019,
+     "chromaId": 43024
+    },
+    {
+     "name": "北极星圣贤 基兰 花冠极光",
+     "skinId": 26014,
+     "chromaId": 26023,
+     "chapter": "北极星贤者 基兰 花冠极光"
+    },
+    {
+     "name": "至高天 扎克 霓虹耀斑",
+     "skinId": 154014,
+     "chromaId": 154023
+    },
+    {
+     "name": "黑夜使者 泰达米尔 陨夜",
+     "skinId": 23018,
+     "chromaId": 23026
+    },
+    {
+     "name": "心之钢 伊泽瑞尔 摇滚明星",
+     "skinId": 81043,
+     "chromaId": 81053
+    },
+    {
+     "name": "青花瓷 拉克丝 天青",
+     "skinId": 99029,
+     "chromaId": 99041
+    }
+   ]
+  },
+  "26.02-第二周": {
+   "start": "2026-01-29",
+   "published": "2026-01-29",
+   "bvid": "BV1Jv6wBBEkd",
+   "special": false,
+   "items": [
+    {
+     "name": "神凰行者 幽羽玄凰 萨勒芬妮 玉虎呈祥",
+     "skinId": 147004,
+     "chromaId": 147013,
+     "chapter": "神凰行者 幽羽玄凰 萨勒芬妮 玉虎"
+    },
+    {
+     "name": "战斗校长 悠米 盛典礼服",
+     "skinId": 350001,
+     "chromaId": 350010
+    },
+    {
+     "name": "心之钢 伊泽瑞尔 摇滚明星",
+     "skinId": 81043,
+     "chromaId": 81053
+    },
+    {
+     "name": "北极星钢影 卡蜜尔 花冠极光",
+     "skinId": 164031,
+     "chromaId": 164041
+    },
+    {
+     "name": "北极星圣贤 基兰 花冠极光",
+     "skinId": 26014,
+     "chromaId": 26023
+    },
+    {
+     "name": "星之守护者 卡莎 希望之光",
+     "skinId": 145040,
+     "chromaId": 145046
+    },
+    {
+     "name": "刃执事 德莱文 碧空",
+     "skinId": 119029,
+     "chromaId": 119038
+    },
+    {
+     "name": "魔女 伊芙琳 狂信",
+     "skinId": 28024,
+     "chromaId": 28030
+    }
+   ]
+  },
+  "26.03-仅一天": {
+   "start": "2026-02-04",
+   "published": "2026-02-04",
+   "bvid": "BV1tsfdBSEQB",
+   "special": true,
+   "items": [
+    {
+     "name": "墨影行者 乌迪尔 灵墨刻影",
+     "skinId": 77006,
+     "chromaId": 77011
+    },
+    {
+     "name": "魔女 乐芙兰 狂信",
+     "skinId": 7020,
+     "chromaId": 7034
+    },
+    {
+     "name": "机神朱雀 蕾欧娜 光",
+     "skinId": 89012,
+     "chromaId": 89013
+    },
+    {
+     "name": "机神青龙 德莱文 光",
+     "skinId": 119013,
+     "chromaId": 119015
+    },
+    {
+     "name": "斗魂觉醒 瑟提 无限斗志",
+     "skinId": 875045,
+     "chromaId": 875054
+    },
+    {
+     "name": "恐惧新星 普朗克 星间霸主",
+     "skinId": 41008,
+     "chromaId": 41032
+    },
+    {
+     "name": "星之守护者 芮尔 希望之光",
+     "skinId": 526010,
+     "chromaId": 526019
+    },
+    {
+     "name": "弹幕天使 卡莎 独行之翼",
+     "skinId": 145001,
+     "chromaId": 145047
+    }
+   ]
+  },
+  "26.03-第一周": {
+   "start": "2026-02-05",
+   "published": "2026-02-05",
+   "bvid": "BV14eFazJEhF",
+   "special": false,
+   "items": [
+    {
+     "name": "至高天 扎克 霓虹耀斑",
+     "skinId": 154014,
+     "chromaId": 154023
+    },
+    {
+     "name": "黑夜使者 厄斐琉斯 堕夜",
+     "skinId": 523001,
+     "chromaId": 523003
+    },
+    {
+     "name": "西部天使 艾希 拉斐尔之佑",
+     "skinId": 22017,
+     "chromaId": 22021
+    },
+    {
+     "name": "青花瓷 阿木木 天青",
+     "skinId": 32034,
+     "chromaId": 32043
+    },
+    {
+     "name": "灵魂莲华 约里克 绽夜",
+     "skinId": 83030,
+     "chromaId": 83039
+    },
+    {
+     "name": "“闪耀灯球” 拉克丝 我又发呆了",
+     "skinId": 99019,
+     "chromaId": 99028,
+     "chapter": "闪耀灯球 拉克丝 我又发呆了"
+    },
+    {
+     "name": "剪纸仙灵 盖伦 金玉满堂",
+     "skinId": 86033,
+     "chromaId": 86042
+    },
+    {
+     "name": "暗星 莫德凯撒 万神殿之陷",
+     "skinId": 82006,
+     "chromaId": 82008
+    }
+   ]
+  },
+  "26.03-第二周": {
+   "start": "2026-02-12",
+   "published": "2026-02-12",
+   "bvid": "BV1CVcvzsE8Y",
+   "special": false,
+   "items": [
+    {
+     "name": "魔女 阿卡丽 不畏",
+     "skinId": 84070,
+     "chromaId": 84081
+    },
+    {
+     "name": "源计划：魅灵 赛娜 惩戒",
+     "skinId": 235016,
+     "chromaId": 235025
+    },
+    {
+     "name": "春晖海神 卡兹克 灿烂辉煌",
+     "skinId": 121069,
+     "chromaId": 121078
+    },
+    {
+     "name": "花仙使者 卡特琳娜 迷人幻翼",
+     "skinId": 55047,
+     "chromaId": 55057
+    },
+    {
+     "name": "西部魔影 芮尔 正午幻日",
+     "skinId": 526020,
+     "chromaId": 526029
+    },
+    {
+     "name": "未来战士 崔斯特 无尽永前",
+     "skinId": 4011,
+     "chromaId": 4012
+    },
+    {
+     "name": "神龙尊者 苍龙艾希 翠屏",
+     "skinId": 22023,
+     "chromaId": 22030
+    },
+    {
+     "name": "黑夜使者 弗拉基米尔 绝顶之巅",
+     "skinId": 8014,
+     "chromaId": 8015
+    }
+   ]
+  },
+  "26.04-第一周": {
+   "start": "2026-02-19",
+   "published": "2026-02-19",
+   "bvid": "BV1YyZaBRExu",
+   "special": false,
+   "items": [
+    {
+     "name": "黑夜使者 泰达米尔 陨夜",
+     "skinId": 23018,
+     "chromaId": 23026
+    },
+    {
+     "name": "西部魔影 恶魔大亨 塔姆 虔信",
+     "skinId": 223020,
+     "chromaId": 223029
+    },
+    {
+     "name": "圣龙 奥瑞利安 · 索尔 翠屏",
+     "skinId": 136011,
+     "chromaId": 136014
+    },
+    {
+     "name": "源计划：阴 劫 惩戒",
+     "skinId": 238003,
+     "chromaId": 238014
+    },
+    {
+     "name": "西部魔影 猎天使恶魔 泰隆 虔信",
+     "skinId": 91038,
+     "chromaId": 91048
+    },
+    {
+     "name": "斗魂觉醒 萨科 无限斗志",
+     "skinId": 35043,
+     "chromaId": 35053
+    },
+    {
+     "name": "永恒之森 洛 余烬重生",
+     "skinId": 497009,
+     "chromaId": 497016
+    },
+    {
+     "name": "花仙贵族 伊泽瑞尔 迷人幻翼",
+     "skinId": 81033,
+     "chromaId": 81042
+    }
+   ]
+  },
+  "26.04-第二周": {
+   "start": "2026-02-26",
+   "published": "2026-02-26",
+   "bvid": "BV15BA6z8EwH",
+   "special": false,
+   "items": [
+    {
+     "name": "破败军团 德莱文 咒缚征伐使",
+     "skinId": 119020,
+     "chromaId": 119028
+    },
+    {
+     "name": "烈焰仙子 黛安娜 玉虎呈祥",
+     "skinId": 131037,
+     "chromaId": 131046
+    },
+    {
+     "name": "至高天 贾克斯 霓虹耀斑",
+     "skinId": 24022,
+     "chromaId": 24031
+    },
+    {
+     "name": "破败军团 卡尔玛 咒缚征伐使",
+     "skinId": 43027,
+     "chromaId": 43043
+    },
+    {
+     "name": "源计划：末日 沃里克 惩戒",
+     "skinId": 19016,
+     "chromaId": 19034
+    },
+    {
+     "name": "春晖神女 艾希 灿烂辉煌",
+     "skinId": 22052,
+     "chromaId": 22061
+    },
+    {
+     "name": "暗星 嘉文四世 万神殿之陷",
+     "skinId": 59007,
+     "chromaId": 59012
+    },
+    {
+     "name": "心之钢 伊泽瑞尔 摇滚明星",
+     "skinId": 81043,
+     "chromaId": 81053
+    }
+   ]
+  },
+  "26.05-第一周": {
+   "start": "2026-03-05",
+   "published": "2026-03-05",
+   "bvid": "BV1kBP1zZEXq",
+   "special": false,
+   "items": [
+    {
+     "name": "烈焰美人 薇恩 玉虎呈祥",
+     "skinId": 67012,
+     "chromaId": 67034
+    },
+    {
+     "name": "魔女 辛德拉 不畏",
+     "skinId": 134054,
+     "chromaId": 134063
+    },
+    {
+     "name": "西部魔影 执行人 卡特琳娜 虔信",
+     "skinId": 55037,
+     "chromaId": 55046
+    },
+    {
+     "name": "灵能特工 娑娜 代号：猎人",
+     "skinId": 37017,
+     "chromaId": 37025
+    },
+    {
+     "name": "战斗校长 悠米 盛典礼服",
+     "skinId": 350001,
+     "chromaId": 350010
+    },
+    {
+     "name": "未来战士 菲奥娜 无尽永前",
+     "skinId": 114041,
+     "chromaId": 114049
+    },
+    {
+     "name": "恐惧新星 普朗克 星间霸主",
+     "skinId": 41008,
+     "chromaId": 41032
+    },
+    {
+     "name": "奥德赛 卡尔玛 宇宙探索者",
+     "skinId": 43026,
+     "chromaId": 43033
+    }
+   ]
+  },
+  "26.05-第二周": {
+   "start": "2026-03-12",
+   "published": "2026-03-12",
+   "bvid": "BV19pc6zXEPk",
+   "special": false,
+   "items": [
+    {
+     "name": "神龙尊者 苍龙艾希 翠屏",
+     "skinId": 22023,
+     "chromaId": 22030
+    },
+    {
+     "name": "源计划：暗影 阿卡丽 惩戒",
+     "skinId": 84014,
+     "chromaId": 84024
+    },
+    {
+     "name": "花仙贵族 伊泽瑞尔 迷人幻翼",
+     "skinId": 81033,
+     "chromaId": 81042
+    },
+    {
+     "name": "黑夜使者 莉莉娅 陨夜",
+     "skinId": 876010,
+     "chromaId": 876018
+    },
+    {
+     "name": "源计划：末日 沃里克 惩戒",
+     "skinId": 19016,
+     "chromaId": 19034
+    },
+    {
+     "name": "墨之影武者 卡莎 灵墨刻影",
+     "skinId": 145048,
+     "chromaId": 145057
+    },
+    {
+     "name": "电玩女神 厄运小姐 K.O.",
+     "skinId": 21007,
+     "chromaId": 21019
+    },
+    {
+     "name": "宇航员 巴德 无尽永前",
+     "skinId": 432008,
+     "chromaId": 432016
+    }
+   ]
+  },
+  "26.06-第一周": {
+   "start": "2026-03-19",
+   "published": "2026-03-19",
+   "bvid": "BV1e7wyziED1",
+   "special": false,
+   "items": [
+    {
+     "name": "灵能特工 易 代号：猎人",
+     "skinId": 11033,
+     "chromaId": 11041
+    },
+    {
+     "name": "黎明使者 莫甘娜 生辉",
+     "skinId": 25039,
+     "chromaId": 25049
+    },
+    {
+     "name": "西部魔影 恶魔大亨 塔姆 虔信",
+     "skinId": 223020,
+     "chromaId": 223029
+    },
+    {
+     "name": "糖果大战 吉格斯 嗜甜之齿",
+     "skinId": 115014,
+     "chromaId": 115021
+    },
+    {
+     "name": "魔女 艾希 狂信",
+     "skinId": 22032,
+     "chromaId": 22041
+    },
+    {
+     "name": "K/DA ALL OUT 卡莎 (BADDEST)",
+     "skinId": 145026,
+     "chromaId": 145028,
+     "chapter": "KDA ALL OUT 卡莎 BADDEST"
+    },
+    {
+     "name": "黑夜使者 弗拉基米尔 绝顶之巅",
+     "skinId": 8014,
+     "chromaId": 8015
+    },
+    {
+     "name": "烈焰仙子 黛安娜 玉虎呈祥",
+     "skinId": 131037,
+     "chromaId": 131046
+    }
+   ]
+  },
+  "26.06-第二周": {
+   "start": "2026-03-26",
+   "published": "2026-03-26",
+   "bvid": "BV1sNXsBrE34",
+   "special": false,
+   "items": [
+    {
+     "name": "“百万调音” 格温 我也来发呆",
+     "skinId": 887001,
+     "chromaId": 887009,
+     "chapter": "百万调音 格温 我也来发呆"
+    },
+    {
+     "name": "西部魔影 地狱列车长 莫德凯撒 虔信",
+     "skinId": 82032,
+     "chromaId": 82041,
+     "chapter": "西部魔影 地狱列车长 莫德凯撒 虔"
+    },
+    {
+     "name": "暗星 奥莉安娜 万神殿之陷",
+     "skinId": 61007,
+     "chromaId": 61012
+    },
+    {
+     "name": "破败军团 希瓦娜 咒缚征伐使",
+     "skinId": 102008,
+     "chromaId": 102016
+    },
+    {
+     "name": "灵魂莲华 厄斐琉斯 绽夜",
+     "skinId": 523020,
+     "chromaId": 523029
+    },
+    {
+     "name": "黑夜使者 凯隐 陨夜",
+     "skinId": 141008,
+     "chromaId": 141014
+    },
+    {
+     "name": "福牛守护者 安妮 如意",
+     "skinId": 1013,
+     "chromaId": 1015
+    },
+    {
+     "name": "黎明使者 莫甘娜 生辉",
+     "skinId": 25039,
+     "chromaId": 25049
+    }
+   ]
+  },
+  "26.07-第一周": {
+   "start": "2026-04-02",
+   "published": "2026-04-02",
+   "bvid": "BV1gf9FBHECK",
+   "special": false,
+   "items": [
+    {
+     "name": "北极星使者 萨科 花冠极光",
+     "skinId": 35033,
+     "chromaId": 35042
+    },
+    {
+     "name": "神龙尊者 魔龙布兰德 翠屏",
+     "skinId": 63008,
+     "chromaId": 63017
+    },
+    {
+     "name": "斗魂觉醒 瑟提 无限斗志",
+     "skinId": 875045,
+     "chromaId": 875054
+    },
+    {
+     "name": "“节奏幻师” 璐璐 把你变成小花",
+     "skinId": 117026,
+     "chromaId": 117036
+    },
+    {
+     "name": "灵能特工 莎弥拉 代号：猎人",
+     "skinId": 360001,
+     "chromaId": 360008
+    },
+    {
+     "name": "“百万调音” 格温 我也来发呆",
+     "skinId": 887001,
+     "chromaId": 887009
+    },
+    {
+     "name": "黑夜使者 泰达米尔 陨夜",
+     "skinId": 23018,
+     "chromaId": 23026
+    },
+    {
+     "name": "黎明使者 锐雯 圣辉",
+     "skinId": 92016,
+     "chromaId": 92024
+    }
+   ]
+  },
+  "26.07-第二周": {
+   "start": "2026-04-09",
+   "published": "2026-04-09",
+   "bvid": "BV128D4B5EKQ",
+   "special": false,
+   "items": [
+    {
+     "name": "春晖神女 艾希 灿烂辉煌",
+     "skinId": 22052,
+     "chromaId": 22061
+    },
+    {
+     "name": "战场BOSS 奇亚娜 K.O.",
+     "skinId": 246001,
+     "chromaId": 246008
+    },
+    {
+     "name": "黑夜使者 弗拉基米尔 绝顶之巅",
+     "skinId": 8014,
+     "chromaId": 8015
+    },
+    {
+     "name": "宇航员 纳尔 无尽永前",
+     "skinId": 150015,
+     "chromaId": 150021
+    },
+    {
+     "name": "北极星守望者 佐伊 花冠极光",
+     "skinId": 142022,
+     "chromaId": 142031
+    },
+    {
+     "name": "K/DA ALL OUT 阿狸 BADDEST",
+     "skinId": 103028,
+     "chromaId": 103041,
+     "chapter": "KDA ALL OUT 阿狸 BADDEST"
+    },
+    {
+     "name": "福牛守护者 德莱厄斯 如意",
+     "skinId": 122024,
+     "chromaId": 122029
+    },
+    {
+     "name": "神龙尊者 炎龙瑟提 烬爪",
+     "skinId": 875008,
+     "chromaId": 875020
+    }
+   ]
+  },
+  "26.08-第一周": {
+   "start": "2026-04-16",
+   "published": "2026-04-16",
+   "bvid": "BV1oFdYBoEJs",
+   "special": false,
+   "items": [
+    {
+     "name": "源计划：逆流 塞拉斯 惩戒",
+     "skinId": 517013,
+     "chromaId": 517023
+    },
+    {
+     "name": "斗魂觉醒 伊芙琳 无限斗志",
+     "skinId": 28042,
+     "chromaId": 28051
+    },
+    {
+     "name": "地下都市 梦魇 萨科 孽影",
+     "skinId": 35023,
+     "chromaId": 35032
+    },
+    {
+     "name": "海珀利安小队 S02-阿努比斯 内瑟斯 暗夜王牌",
+     "skinId": 75035,
+     "chromaId": 75044,
+     "chapter": "海珀利安小队 内瑟斯 暗夜王牌"
+    },
+    {
+     "name": "西部魔影 伊芙琳 午夜影月",
+     "skinId": 28052,
+     "chromaId": 28063
+    },
+    {
+     "name": "福牛守护者 厄斐琉斯 如意",
+     "skinId": 523009,
+     "chromaId": 523012
+    },
+    {
+     "name": "灵魂莲华 易 绽夜",
+     "skinId": 11052,
+     "chromaId": 11088
+    },
+    {
+     "name": "斗魂觉醒 佛耶戈 无限斗志",
+     "skinId": 234030,
+     "chromaId": 234036
+    }
+   ]
+  },
+  "26.08-第二周": {
+   "start": "2026-04-23",
+   "published": "2026-04-23",
+   "bvid": "BV11SoMBgENL",
+   "special": false,
+   "items": [
+    {
+     "name": "海珀利安小队 S02-阿努比斯 内瑟斯 暗夜王牌",
+     "skinId": 75035,
+     "chromaId": 75044,
+     "chapter": "海珀利安小队 内瑟斯 暗夜王牌"
+    },
+    {
+     "name": "“闪耀灯球” 拉克丝 我又发呆了",
+     "skinId": 99019,
+     "chromaId": 99028
+    },
+    {
+     "name": "西部魔影 伊芙琳 正午幻日",
+     "skinId": 28052,
+     "chromaId": 28062
+    },
+    {
+     "name": "源计划：天眼 韦鲁斯 惩戒",
+     "skinId": 110016,
+     "chromaId": 110033
+    },
+    {
+     "name": "破败军团 卡尔玛 咒缚征伐使",
+     "skinId": 43027,
+     "chromaId": 43043
+    },
+    {
+     "name": "花仙使者 卡特琳娜 迷人幻翼",
+     "skinId": 55047,
+     "chromaId": 55057
+    },
+    {
+     "name": "西部魔影 持枪女巫 莎弥拉 虔信",
+     "skinId": 360020,
+     "chromaId": 360029
+    },
+    {
+     "name": "星之守护者 卡莎 希望之光",
+     "skinId": 145040,
+     "chromaId": 145046
+    }
+   ]
+  },
+  "26.09-第一周": {
+   "start": "2026-04-30",
+   "published": "2026-04-30",
+   "bvid": "BV1UN9vB5Egh",
+   "special": false,
+   "items": [
+    {
+     "name": "心之钢 凯隐 摇滚明星",
+     "skinId": 141020,
+     "chromaId": 141025
+    },
+    {
+     "name": "糖果大战 布隆 嗜甜之齿",
+     "skinId": 201024,
+     "chromaId": 201032
+    },
+    {
+     "name": "灵魂莲华 德莱厄斯 绽夜",
+     "skinId": 122043,
+     "chromaId": 122052
+    },
+    {
+     "name": "心之钢 厄斐琉斯 摇滚明星",
+     "skinId": 523030,
+     "chromaId": 523039
+    },
+    {
+     "name": "糖果大战 吉格斯 嗜甜之齿",
+     "skinId": 115014,
+     "chromaId": 115021
+    },
+    {
+     "name": "灵魂莲华 伊芙琳 绽夜",
+     "skinId": 28032,
+     "chromaId": 28041
+    },
+    {
+     "name": "西部魔影 永恩 正午幻日",
+     "skinId": 777055,
+     "chromaId": 777064
+    },
+    {
+     "name": "西部天使 艾希 拉斐尔之佑",
+     "skinId": 22017,
+     "chromaId": 22021
+    }
+   ]
+  },
+  "26.09-第二周": {
+   "start": "2026-05-07",
+   "published": "2026-05-07",
+   "bvid": "BV12MdPBfEf2",
+   "special": false,
+   "items": [
+    {
+     "name": "黎明使者 薇古丝 生辉",
+     "skinId": 711001,
+     "chromaId": 711009
+    },
+    {
+     "name": "地下都市 梦魇 萨科 孽影",
+     "skinId": 35023,
+     "chromaId": 35032
+    },
+    {
+     "name": "魔女 婕拉 狂信",
+     "skinId": 143005,
+     "chromaId": 143025
+    },
+    {
+     "name": "魔女 乐芙兰 狂信",
+     "skinId": 7020,
+     "chromaId": 7034
+    },
+    {
+     "name": "西部魔影 天使 韦鲁斯 虔信",
+     "skinId": 110034,
+     "chromaId": 110043
+    },
+    {
+     "name": "墨之影武者 亚索 灵墨刻影",
+     "skinId": 157056,
+     "chromaId": 157066
+    },
+    {
+     "name": "灵魂莲华 伊芙琳 绽夜",
+     "skinId": 28032,
+     "chromaId": 28041
+    },
+    {
+     "name": "西部魔影 永恩 正午幻日",
+     "skinId": 777055,
+     "chromaId": 777064
+    }
+   ]
+  },
+  "26.10-第一周": {
+   "start": "2026-05-14",
+   "published": "2026-05-14",
+   "bvid": "BV1nh5d68EpJ",
+   "special": false,
+   "items": [
+    {
+     "name": "福牛守护者 嘉文四世 如意",
+     "skinId": 59021,
+     "chromaId": 59026
+    },
+    {
+     "name": "黑夜使者 凯隐 陨夜",
+     "skinId": 141008,
+     "chromaId": 141014
+    },
+    {
+     "name": "战斗校长 悠米 盛典礼服",
+     "skinId": 350001,
+     "chromaId": 350010
+    },
+    {
+     "name": "至高天 烬 霓虹耀斑",
+     "skinId": 202025,
+     "chromaId": 202035
+    },
+    {
+     "name": "至高天 劫 霓虹耀斑",
+     "skinId": 238038,
+     "chromaId": 238048
+    },
+    {
+     "name": "至高天 薇古丝 霓虹耀斑",
+     "skinId": 711010,
+     "chromaId": 711019
+    },
+    {
+     "name": "“狗头” 内瑟斯 内有恶犬“歌神”号",
+     "skinId": 75025,
+     "chromaId": 75034,
+     "chapter": "“狗头” 内瑟斯 内有恶犬“歌神”"
+    },
+    {
+     "name": "灵能特工 凯尔 代号：猎人",
+     "skinId": 10015,
+     "chromaId": 10023
+    }
+   ]
+  },
+  "26.10-第二周": {
+   "start": "2026-05-21",
+   "published": "2026-05-21",
+   "bvid": "BV1FuLb69Eyu",
+   "special": false,
+   "items": [
+    {
+     "name": "西部天使 艾希 拉斐尔之佑",
+     "skinId": 22017,
+     "chromaId": 22021
+    },
+    {
+     "name": "魔女 伊莉丝 不畏",
+     "skinId": 60024,
+     "chromaId": 60033
+    },
+    {
+     "name": "灵魂莲华 瑟提 绽夜",
+     "skinId": 875038,
+     "chromaId": 875044
+    },
+    {
+     "name": "K/DA ALL OUT 卡莎 (BADDEST)",
+     "skinId": 145026,
+     "chromaId": 145028,
+     "chapter": "KDA ALL OUT 卡莎 BADDEST"
+    },
+    {
+     "name": "真实伤害 阿卡丽 即兴说唱",
+     "skinId": 84015,
+     "chromaId": 84031
+    },
+    {
+     "name": "魔女 阿狸 狂信",
+     "skinId": 103042,
+     "chromaId": 103051
+    },
+    {
+     "name": "光明哨兵 派克 坚定抗击者",
+     "skinId": 555034,
+     "chromaId": 555043
+    },
+    {
+     "name": "灵魂莲华 索拉卡 绽夜",
+     "skinId": 16027,
+     "chromaId": 16036
+    }
+   ]
+  },
+  "26.11-第一周": {
+   "start": "2026-05-28",
+   "published": "2026-05-28",
+   "bvid": "BV1WEVs65EzC",
+   "special": false,
+   "items": [
+    {
+     "name": "福牛守护者 菲奥娜 如意",
+     "skinId": 114050,
+     "chromaId": 114056
+    },
+    {
+     "name": "至高天 派克 霓虹耀斑",
+     "skinId": 555045,
+     "chromaId": 555052
+    },
+    {
+     "name": "神凰行者 幽羽玄凰 萨勒芬妮 玉虎呈祥",
+     "skinId": 147004,
+     "chromaId": 147013,
+     "chapter": "幽羽玄凰 萨勒芬妮 玉虎呈祥"
+    },
+    {
+     "name": "花仙贤者 米利欧 迷人幻翼",
+     "skinId": 902001,
+     "chromaId": 902010
+    },
+    {
+     "name": "灵魂莲华 崔丝塔娜 绽夜",
+     "skinId": 18051,
+     "chromaId": 18060
+    },
+    {
+     "name": "K/DA ALL OUT 阿狸 BADDEST",
+     "skinId": 103028,
+     "chromaId": 103041,
+     "chapter": "KDA ALL OUT 阿狸 BADDEST"
+    },
+    {
+     "name": "古神 莫德凯撒 不畏",
+     "skinId": 82044,
+     "chromaId": 82053
+    },
+    {
+     "name": "青花瓷 伊泽瑞尔 芭蕉",
+     "skinId": 81025,
+     "chromaId": 81029
+    }
+   ]
+  },
+  "26.11-第二周": {
+   "start": "2026-06-04",
+   "published": "2026-06-04",
+   "bvid": "BV1qhEc61EVT",
+   "special": false,
+   "items": [
+    {
+     "name": "灵魂莲华 瑟提 绽夜",
+     "skinId": 875038,
+     "chromaId": 875044
+    },
+    {
+     "name": "西部魔影 赫卡里姆 布锐斯之鸣",
+     "skinId": 120008,
+     "chromaId": 120010
+    },
+    {
+     "name": "K/DA ALL OUT 卡莎 (BADDEST)",
+     "skinId": 145026,
+     "chromaId": 145028,
+     "chapter": "KDA ALL OUT 卡莎 (BADDEST)"
+    },
+    {
+     "name": "宇航员 纳尔 无尽永前",
+     "skinId": 150015,
+     "chromaId": 150021
+    },
+    {
+     "name": "战场BOSS 奇亚娜 K.O.",
+     "skinId": 246001,
+     "chromaId": 246008
+    },
+    {
+     "name": "金猪烈焰 瑟庄妮 玉虎呈祥",
+     "skinId": 113008,
+     "chromaId": 113027
+    },
+    {
+     "name": "北极星猎人 斯维因 花冠极光",
+     "skinId": 50021,
+     "chromaId": 50031
+    },
+    {
+     "name": "星之守护者 卡莎 希望之光",
+     "skinId": 145040,
+     "chromaId": 145046
+    }
+   ]
+  },
+  "26.12-第一周": {
+   "start": "2026-06-11",
+   "published": "2026-06-11",
+   "bvid": "BV1SGEq6eEgr",
+   "special": false,
+   "items": [
+    {
+     "name": "幻执事 乐芙兰 碧空",
+     "skinId": 7035,
+     "chromaId": 7044
+    },
+    {
+     "name": "魔女 乐芙兰 狂信",
+     "skinId": 7020,
+     "chromaId": 7034
+    },
+    {
+     "name": "魔女 阿狸 狂信",
+     "skinId": 103042,
+     "chromaId": 103051
+    },
+    {
+     "name": "灵能特工 凯尔 代号：猎人",
+     "skinId": 10015,
+     "chromaId": 10023
+    },
+    {
+     "name": "春晖神女 奇亚娜 灿烂辉煌",
+     "skinId": 246030,
+     "chromaId": 246039
+    },
+    {
+     "name": "“闪耀灯球” 拉克丝 我又发呆了",
+     "skinId": 99019,
+     "chromaId": 99028
+    },
+    {
+     "name": "虚空执事 玛尔扎哈 碧空",
+     "skinId": 90028,
+     "chromaId": 90037
+    },
+    {
+     "name": "神龙尊者 圣龙李青 烬爪",
+     "skinId": 64031,
+     "chromaId": 64038
+    },
+    {
+     "name": "破败军团 厄运小姐 咒缚征伐使",
+     "skinId": 21021,
+     "chromaId": 21030
+    },
+    {
+     "name": "未来战士 锐雯 无尽永前",
+     "skinId": 92018,
+     "chromaId": 92025
+    }
+   ]
+  },
+  "26.12-第二周": {
+   "start": "2026-06-18",
+   "published": "2026-06-18",
+   "bvid": "BV1GMjP6GEfM",
+   "special": false,
+   "items": [
+    {
+     "name": "幻灵战斗队长 厄运小姐 隐秘夜影",
+     "skinId": 21031,
+     "chromaId": 21039
+    },
+    {
+     "name": "圣龙 奥瑞利安 · 索尔 翠屏",
+     "skinId": 136011,
+     "chromaId": 136014
+    },
+    {
+     "name": "斗魂觉醒 派克 无限斗志",
+     "skinId": 555053,
+     "chromaId": 555063
+    },
+    {
+     "name": "心之钢 瑟提 摇滚明星",
+     "skinId": 875056,
+     "chromaId": 875065
+    },
+    {
+     "name": "玉剑传说 寒潭夭夭 鹤雪",
+     "skinId": 267015,
+     "chromaId": 267022
+    },
+    {
+     "name": "剪纸仙灵 盖伦 金玉满堂",
+     "skinId": 86033,
+     "chromaId": 86042
+    },
+    {
+     "name": "魔女 阿卡丽 不畏",
+     "skinId": 84070,
+     "chromaId": 84081
+    },
+    {
+     "name": "墨影行者 乌迪尔 灵墨刻影",
+     "skinId": 77006,
+     "chromaId": 77011
+    }
+   ]
+  },
+  "26.13-第一周": {
+   "start": "2026-06-25",
+   "published": "2026-06-25",
+   "bvid": "BV1LP7Y6hECS",
+   "special": false,
+   "items": [
+    {
+     "name": "灰烬骑士 莫德凯撒 余烬觉醒",
+     "skinId": 82042,
+     "chromaId": 82043
+    },
+    {
+     "name": "至臻 小气大亨 莫德凯撒 至强",
+     "skinId": 82055,
+     "chromaId": 82058
+    },
+    {
+     "name": "墨影之灵 沃利贝尔 灵墨刻影",
+     "skinId": 106019,
+     "chromaId": 106028
+    },
+    {
+     "name": "女帝 奇亚娜 纹章·神圣加冕礼",
+     "skinId": 246011,
+     "chromaId": 246014
+    },
+    {
+     "name": "至高天 扎克 霓虹耀斑",
+     "skinId": 154014,
+     "chromaId": 154023
+    },
+    {
+     "name": "招财进宝 提莫 玉虎呈祥",
+     "skinId": 17037,
+     "chromaId": 17046
+    },
+    {
+     "name": "北极星神 赛娜 花冠极光",
+     "skinId": 235056,
+     "chromaId": 235062
+    },
+    {
+     "name": "福牛守护者 嘉文四世 如意",
+     "skinId": 59021,
+     "chromaId": 59026
+    },
+    {
+     "name": "机神朱雀 蕾欧娜 光",
+     "skinId": 89012,
+     "chromaId": 89013
+    },
+    {
+     "name": "猛虎下山 赵信 玉虎呈祥",
+     "skinId": 5036,
+     "chromaId": 5045
+    }
+   ]
+  },
+  "26.13-第二周": {
+   "start": "2026-07-02",
+   "published": "2026-07-03",
+   "bvid": "BV18rT46yEe4",
+   "special": false,
+   "items": [
+    {
+     "name": "未来战士 凯特琳 无尽永前",
+     "skinId": 51011,
+     "chromaId": 51021
+    },
+    {
+     "name": "花仙贵族 伊泽瑞尔 迷人幻翼",
+     "skinId": 81033,
+     "chromaId": 81042
+    },
+    {
+     "name": "黑夜使者 凯隐 陨夜",
+     "skinId": 141008,
+     "chromaId": 141014
+    },
+    {
+     "name": "灵魂莲华 薇恩 霜见",
+     "skinId": 67014,
+     "chromaId": 67024
+    },
+    {
+     "name": "永恒之森 霞 余烬重生",
+     "skinId": 498008,
+     "chromaId": 498015
+    },
+    {
+     "name": "北极星使者 彗 花冠极光",
+     "skinId": 910001,
+     "chromaId": 910010
+    },
+    {
+     "name": "福牛守护者 德莱厄斯 如意",
+     "skinId": 122024,
+     "chromaId": 122029
+    },
+    {
+     "name": "机神青龙 德莱文 光",
+     "skinId": 119013,
+     "chromaId": 119015
+    }
+   ]
+  },
+  "26.13-第三周": {
+   "start": "2026-07-09",
+   "published": "2026-07-09",
+   "bvid": "BV1fnMH62Eyt",
+   "special": false,
+   "items": [
+    {
+     "name": "星之守护者 奎因 希望之光",
+     "skinId": 133014,
+     "chromaId": 133023
+    },
+    {
+     "name": "灵魂莲华 索拉卡 绽夜",
+     "skinId": 16027,
+     "chromaId": 16036
+    },
+    {
+     "name": "西部魔影 大小姐 蕾欧娜 虔信",
+     "skinId": 89034,
+     "chromaId": 89048
+    },
+    {
+     "name": "魔女 艾希 狂信",
+     "skinId": 22032,
+     "chromaId": 22041
+    },
+    {
+     "name": "源计划：疯狂 金克丝 惩戒",
+     "skinId": 222020,
+     "chromaId": 222028
+    },
+    {
+     "name": "灵能特工 莎弥拉 代号：猎人",
+     "skinId": 360001,
+     "chromaId": 360008
+    },
+    {
+     "name": "电玩女神 厄运小姐 K.O.",
+     "skinId": 21007,
+     "chromaId": 21019
+    },
+    {
+     "name": "地下都市 梦魇 萨科 孽影",
+     "skinId": 35023,
+     "chromaId": 35032
+    }
+   ]
+  },
+  "26.14-第一周": {
+   "start": "2026-07-16",
+   "published": "2026-07-16",
+   "bvid": "BV1hbK563EE6",
+   "special": false,
+   "items": [
+    {
+     "name": "斗魂觉醒 伊芙琳 无限斗志",
+     "skinId": 28042,
+     "chromaId": 28051
+    },
+    {
+     "name": "圣龙 奥瑞利安 · 索尔 烬爪",
+     "skinId": 136011,
+     "chromaId": 136020
+    },
+    {
+     "name": "宇航员 巴德 无尽永前",
+     "skinId": 432008,
+     "chromaId": 432016
+    },
+    {
+     "name": "糖果大战 吉格斯 嗜甜之齿",
+     "skinId": 115014,
+     "chromaId": 115021
+    },
+    {
+     "name": "西部魔影 持枪女巫 莎弥拉 虔信",
+     "skinId": 360020,
+     "chromaId": 360029
+    },
+    {
+     "name": "源计划：逆流 塞拉斯 惩戒",
+     "skinId": 517013,
+     "chromaId": 517023
+    },
+    {
+     "name": "“狗头” 内瑟斯 内有恶犬“歌神”号",
+     "skinId": 75025,
+     "chromaId": 75034,
+     "chapter": "“狗头” 内瑟斯 内有恶犬“歌神”"
+    },
+    {
+     "name": "影执事 劫 碧空",
+     "skinId": 238031,
+     "chromaId": 238037
+    }
+   ]
+  },
+  "26.14-第二周": {
+   "start": "2026-07-23",
+   "published": "2026-07-23",
+   "bvid": "BV18Ag46HE9t",
+   "special": false,
+   "items": [
+    {
+     "name": "灵魂莲华 德莱厄斯 绽夜",
+     "skinId": 122043,
+     "chromaId": 122052
+    },
+    {
+     "name": "糖果大战 吉格斯 嗜甜之齿",
+     "skinId": 115014,
+     "chromaId": 115021
+    },
+    {
+     "name": "青花瓷 伊泽瑞尔 芭蕉",
+     "skinId": 81025,
+     "chromaId": 81029
+    },
+    {
+     "name": "西部魔影 执行人 卡特琳娜 虔信",
+     "skinId": 55037,
+     "chromaId": 55046
+    },
+    {
+     "name": "黑夜使者 泰达米尔 陨夜",
+     "skinId": 23018,
+     "chromaId": 23026
+    },
+    {
+     "name": "福牛守护者 嘉文四世 如意",
+     "skinId": 59021,
+     "chromaId": 59026
+    },
+    {
+     "name": "北极星使者 沃里克 花冠极光",
+     "skinId": 19045,
+     "chromaId": 19055
+    },
+    {
+     "name": "青花瓷 丽桑卓 天青",
+     "skinId": 127023,
+     "chromaId": 127032
+    }
+   ]
+  },
+  "26.15-第一周": {
+   "start": "2026-07-30",
+   "published": "2026-07-30",
+   "bvid": "BV1rg3466EDB",
+   "special": false,
+   "items": [
+    {
+     "name": "神凰行者 幽羽玄凰 萨勒芬妮 玉虎呈祥",
+     "skinId": 147004,
+     "chromaId": 147013,
+     "chapter": "神凰行者 幽羽玄凰 萨勒芬妮 玉虎"
+    },
+    {
+     "name": "青花瓷 艾瑞莉娅 锦鲤",
+     "skinId": 39045,
+     "chromaId": 39054
+    },
+    {
+     "name": "星之守护者 阿卡丽 希望之光",
+     "skinId": 84061,
+     "chromaId": 84067
+    },
+    {
+     "name": "斗魂觉醒 萨科 无限斗志",
+     "skinId": 35043,
+     "chromaId": 35053
+    },
+    {
+     "name": "至高天 贾克斯 霓虹耀斑",
+     "skinId": 24022,
+     "chromaId": 24031
+    },
+    {
+     "name": "宇航员 诺提勒斯 无尽永前",
+     "skinId": 111003,
+     "chromaId": 111008
+    },
+    {
+     "name": "黑夜使者 亚索 堕夜",
+     "skinId": 157009,
+     "chromaId": 157034
+    },
+    {
+     "name": "心之钢 伊泽瑞尔 摇滚明星",
+     "skinId": 81043,
+     "chromaId": 81053
+    }
+   ]
+  },
+  "26.15-第二周": {
+   "start": "2026-08-06",
+   "published": "2026-08-06",
+   "bvid": "BV1GJuJ6eErT",
+   "special": false,
+   "items": [
+    {
+     "name": "海珀利安小队 Z01-猎户座 卢锡安",
+     "pending": true
+    },
+    {
+     "name": "恐惧新星 普朗克 星间霸主",
+     "skinId": 41008,
+     "chromaId": 41032
+    },
+    {
+     "name": "破败军团 潘森 咒缚征伐使",
+     "skinId": 80025,
+     "chromaId": 80035
+    },
+    {
+     "name": "光明哨兵 雷恩加尔 坚定抗击者",
+     "skinId": 107030,
+     "chromaId": 107039
+    },
+    {
+     "name": "灵魂莲华 易 绽夜",
+     "skinId": 11052,
+     "chromaId": 11088
+    },
+    {
+     "name": "烈焰仙子 黛安娜 玉虎呈祥",
+     "skinId": 131037,
+     "chromaId": 131046
+    },
+    {
+     "name": "北极星圣贤 基兰 花冠极光",
+     "skinId": 26014,
+     "chromaId": 26023
+    },
+    {
+     "name": "春晖神女 奇亚娜 灿烂辉煌",
+     "skinId": 246030,
+     "chromaId": 246039
+    }
+   ]
+  },
+  "26.16-第一周": {
+   "start": "2026-08-13",
+   "published": "2026-08-13",
+   "bvid": "BV1KNgp6vEC1",
+   "special": false,
+   "items": [
+    {
+     "name": "至臻 凯旋将军 德莱厄斯 常胜战神",
+     "skinId": 122065,
+     "chromaId": 122066
+    },
+    {
+     "name": "宇航员 纳尔 无尽永前",
+     "skinId": 150015,
+     "chromaId": 150021
+    },
+    {
+     "name": "北极星使者 安妮 花冠极光",
+     "skinId": 1040,
+     "chromaId": 1049
+    },
+    {
+     "name": "古神 艾翁 余烬重生",
+     "skinId": 427011,
+     "chromaId": 427018
+    },
+    {
+     "name": "永恒之森 阿兹尔 余烬重生",
+     "skinId": 268005,
+     "chromaId": 268012
+    },
+    {
+     "name": "剪纸仙灵 希维尔 金玉满堂",
+     "skinId": 15050,
+     "chromaId": 15060
+    },
+    {
+     "name": "暗星 锤石 万神殿之陷",
+     "skinId": 412005,
+     "chromaId": 412016
+    },
+    {
+     "name": "北极星神 赛娜 花冠极光",
+     "skinId": 235056,
+     "chromaId": 235062
+    },
+    {
+     "name": "西部魔影 合成天使 赛恩 虔信",
+     "skinId": 14030,
+     "chromaId": 14039
+    }
+   ]
+  },
+  "26.16-第二周": {
+   "start": "2026-08-20",
+   "published": "2026-08-20",
+   "bvid": "BV1fz8F66Ect",
+   "special": false,
+   "items": [
+    {
+     "name": "西部魔影 伊芙琳 午夜影月",
+     "skinId": 28052,
+     "chromaId": 28063
+    },
+    {
+     "name": "魔女 伊莉丝 不畏",
+     "skinId": 60024,
+     "chromaId": 60033
+    },
+    {
+     "name": "福牛守护者 菲奥娜 如意",
+     "skinId": 114050,
+     "chromaId": 114056
+    },
+    {
+     "name": "灵魂莲华 崔丝塔娜 绽夜",
+     "skinId": 18051,
+     "chromaId": 18060
+    },
+    {
+     "name": "西部魔影 猎天使恶魔 泰隆 虔信",
+     "skinId": 91038,
+     "chromaId": 91048
+    },
+    {
+     "name": "北极星圣贤 基兰 花冠极光",
+     "skinId": 26014,
+     "chromaId": 26023
+    },
+    {
+     "name": "心之钢 瑟提 摇滚明星",
+     "skinId": 875056,
+     "chromaId": 875065
+    },
+    {
+     "name": "钢铁之翼 凯尔 暗夜王牌",
+     "skinId": 10006,
+     "chromaId": 10056
+    }
+   ]
+  },
+  "26.17-十点前临时轮换": {
+   "start": "2026-08-27",
+   "published": "2026-08-27",
+   "bvid": "BV17Qhc6LEUD",
+   "special": true,
+   "items": [
+    {
+     "name": "女帝 迦娜 纹章·神圣加冕礼",
+     "skinId": 40027,
+     "chromaId": 40033
+    },
+    {
+     "name": "星之守护者 尼菈 希望之光",
+     "skinId": 895001,
+     "chromaId": 895010
+    },
+    {
+     "name": "花仙骑士 菲奥娜 迷人幻翼",
+     "skinId": 114069,
+     "chromaId": 114078
+    },
+    {
+     "name": "春晖山神 墨菲特 灿烂辉煌",
+     "skinId": 54037,
+     "chromaId": 54046
+    },
+    {
+     "name": "地下都市 梦魇 崔斯特 孽影",
+     "skinId": 4025,
+     "chromaId": 4034
+    },
+    {
+     "name": "春晖海神 卡兹克 灿烂辉煌",
+     "skinId": 121069,
+     "chromaId": 121078
+    },
+    {
+     "name": "源计划：逆流 塞拉斯 惩戒",
+     "skinId": 517013,
+     "chromaId": 517023
+    },
+    {
+     "name": "奥德赛 凯隐 宇宙探索者",
+     "skinId": 141002,
+     "chromaId": 141006
+    }
+   ]
+  },
+  "26.17-第一周": {
+   "start": "2026-08-27",
+   "published": "2026-08-27",
+   "bvid": "BV1FS496XEgx",
+   "special": false,
+   "items": [
+    {
+     "name": "K/DA ALL OUT 阿卡丽 BADDEST",
+     "skinId": 84032,
+     "chromaId": 84047
+    },
+    {
+     "name": "神龙尊者 均衡之龙 沃利贝尔 烬爪",
+     "skinId": 106007,
+     "chromaId": 106018
+    },
+    {
+     "name": "春晖海神 卡兹克 灿烂辉煌",
+     "skinId": 121069,
+     "chromaId": 121078
+    },
+    {
+     "name": "星之守护者 塔莉垭 希望之光",
+     "skinId": 163011,
+     "chromaId": 163020
+    },
+    {
+     "name": "墨之影武者 亚索 灵墨刻影",
+     "skinId": 157056,
+     "chromaId": 157066
+    },
+    {
+     "name": "天煞 劫 宇宙探索者",
+     "skinId": 238013,
+     "chromaId": 238029
+    },
+    {
+     "name": "星之守护者 艾克 希望之光",
+     "skinId": 245045,
+     "chromaId": 245055
+    },
+    {
+     "name": "源计划：毁灭 派克 惩戒",
+     "skinId": 555016,
+     "chromaId": 555024
+    }
+   ]
+  },
+  "26.17-第二周": {
+   "start": "2026-09-03",
+   "published": "2026-09-03",
+   "bvid": "BV1tQtf6SEK4",
+   "special": false,
+   "items": [
+    {
+     "name": "战斗教授 格雷福斯 盛典礼服",
+     "skinId": 104025,
+     "chromaId": 104034
+    },
+    {
+     "name": "北极星发明家 塞拉斯 花冠极光",
+     "skinId": 517036,
+     "chromaId": 517045
+    },
+    {
+     "name": "西部魔影 伊芙琳 午夜影月",
+     "skinId": 28052,
+     "chromaId": 28063
+    },
+    {
+     "name": "春晖神女 艾希 灿烂辉煌",
+     "skinId": 22052,
+     "chromaId": 22061
+    },
+    {
+     "name": "德玛西亚警官 盖伦 五彩斑斓黑",
+     "skinId": 86014,
+     "chromaId": 86021
+    },
+    {
+     "name": "破败军团 德莱文 咒缚征伐使",
+     "skinId": 119020,
+     "chromaId": 119028
+    },
+    {
+     "name": "至高天 扎克 霓虹耀斑",
+     "skinId": 154014,
+     "chromaId": 154023
+    },
+    {
+     "name": "幻执事 乐芙兰 碧空",
+     "skinId": 7035,
+     "chromaId": 7044
+    }
+   ]
+  },
+  "26.18-第一周": {
+   "start": "2026-09-10",
+   "published": "2026-09-10",
+   "bvid": "BV1y1YM6JEon",
+   "special": false,
+   "items": [
+    {
+     "name": "神龙尊者 钢铁之龙 锤石 烬爪",
+     "skinId": 412028,
+     "chromaId": 412037
+    },
+    {
+     "name": "灵魂莲华 薇恩 霜见",
+     "skinId": 67014,
+     "chromaId": 67024
+    },
+    {
+     "name": "真实伤害 亚索 即兴说唱",
+     "skinId": 157018,
+     "chromaId": 157033
+    },
+    {
+     "name": "灵魂莲华 崔丝塔娜 绽夜",
+     "skinId": 18051,
+     "chromaId": 18060
+    },
+    {
+     "name": "北极星发明家 塞拉斯 花冠极光",
+     "skinId": 517036,
+     "chromaId": 517045
+    },
+    {
+     "name": "地下都市 梦魇 崔斯特 孽影",
+     "skinId": 4025,
+     "chromaId": 4034
+    },
+    {
+     "name": "真实伤害 赛娜 即兴说唱",
+     "skinId": 235001,
+     "chromaId": 235002
+    },
+    {
+     "name": "魔女 阿卡丽 不畏",
+     "skinId": 84070,
+     "chromaId": 84081
+    }
+   ]
+  },
+  "26.18-第二周": {
+   "start": "2026-09-17",
+   "published": "2026-09-17",
+   "bvid": "BV1Kveg6fEHC",
+   "special": false,
+   "items": [
+    {
+     "name": "地下都市 梦魇 萨科 孽影",
+     "skinId": 35023,
+     "chromaId": 35032
+    },
+    {
+     "name": "舰队司令 烈娜塔 暗夜王牌",
+     "skinId": 888001,
+     "chromaId": 888011
+    },
+    {
+     "name": "灵能特工 凯尔 代号：猎人",
+     "skinId": 10015,
+     "chromaId": 10023
+    },
+    {
+     "name": "灵能特工 派克 代号：猎人",
+     "skinId": 555025,
+     "chromaId": 555032
+    },
+    {
+     "name": "真实伤害 亚索 即兴说唱",
+     "skinId": 157018,
+     "chromaId": 157033
+    },
+    {
+     "name": "西部魔影 持枪女巫 莎弥拉 虔信",
+     "skinId": 360020,
+     "chromaId": 360029
+    },
+    {
+     "name": "光明哨兵 奥拉夫 坚定抗击者",
+     "skinId": 2025,
+     "chromaId": 2034
+    },
+    {
+     "name": "灵魂莲华 索拉卡 绽夜",
+     "skinId": 16027,
+     "chromaId": 16036
+    }
+   ]
+  },
+  "26.19-第一周": {
+   "start": "2026-09-24",
+   "published": "2026-09-24",
+   "bvid": "BV1cGaw6REdh",
+   "special": false,
+   "items": [
+    {
+     "name": "心之钢 厄斐琉斯 摇滚明星",
+     "skinId": 523030,
+     "chromaId": 523039
+    },
+    {
+     "name": "招财进宝 提莫 玉虎呈祥",
+     "skinId": 17037,
+     "chromaId": 17046
+    },
+    {
+     "name": "斗魂觉醒 萨科 无限斗志",
+     "skinId": 35043,
+     "chromaId": 35053
+    },
+    {
+     "name": "灵魂莲华 厄斐琉斯 绽夜",
+     "skinId": 523020,
+     "chromaId": 523029
+    },
+    {
+     "name": "“串烧大师” 兰博 免费果汁机-葡萄汁",
+     "skinId": 68013,
+     "chromaId": 68022,
+     "chapter": "“串烧大师” 兰博 免费果汁机-葡"
+    },
+    {
+     "name": "烈阳执事 蕾欧娜 碧空",
+     "skinId": 89033,
+     "chromaId": 89043
+    },
+    {
+     "name": "星之守护者 奎因 希望之光",
+     "skinId": 133014,
+     "chromaId": 133023
+    },
+    {
+     "name": "剪纸仙灵 艾瑞莉娅 金玉满堂",
+     "skinId": 39037,
+     "chromaId": 39043
+    }
+   ]
+  },
+  "26.19-第二周": {
+   "start": "2026-10-01",
+   "published": "2026-10-01",
+   "bvid": "BV1fgYP6oEsg",
+   "special": false,
+   "items": [
+    {
+     "name": "“闪耀灯球” 拉克丝 我又发呆了",
+     "skinId": 99019,
+     "chromaId": 99028
+    },
+    {
+     "name": "战斗校长 悠米 盛典礼服",
+     "skinId": 350001,
+     "chromaId": 350010
+    },
+    {
+     "name": "北极星钢影 卡蜜尔 花冠极光",
+     "skinId": 164031,
+     "chromaId": 164041
+    },
+    {
+     "name": "源计划：暗影 阿卡丽 惩戒",
+     "skinId": 84014,
+     "chromaId": 84024
+    },
+    {
+     "name": "奥德赛 凯隐 宇宙探索者",
+     "skinId": 141002,
+     "chromaId": 141006
+    },
+    {
+     "name": "青花瓷 阿木木 天青",
+     "skinId": 32034,
+     "chromaId": 32043
+    },
+    {
+     "name": "源计划：逆流 塞拉斯 惩戒",
+     "skinId": 517013,
+     "chromaId": 517023,
+     "chapter": "源计划：逆流 塞  拉斯 惩戒"
+    },
+    {
+     "name": "K/DA ALL OUT 阿狸 BADDEST",
+     "skinId": 103028,
+     "chromaId": 103041
+    }
+   ]
+  },
+  "26.20-第一周": {
+   "start": "2026-10-08",
+   "published": "2026-10-08",
+   "bvid": "BV1k7HQ6MEGG",
+   "special": false,
+   "items": [
+    {
+     "name": "青花瓷 千珏 天青",
+     "skinId": 203012,
+     "chromaId": 203021
+    },
+    {
+     "name": "西部魔影 送葬人 图奇 虔信",
+     "skinId": 29045,
+     "chromaId": 29054
+    },
+    {
+     "name": "北极星使者 沃里克 花冠极光",
+     "skinId": 19045,
+     "chromaId": 19055
+    },
+    {
+     "name": "灵能特工 莎弥拉 代号：猎人",
+     "skinId": 360001,
+     "chromaId": 360008
+    },
+    {
+     "name": "灵魂莲华 薇恩 霜见",
+     "skinId": 67014,
+     "chromaId": 67024
+    },
+    {
+     "name": "春晖海神 卡兹克 灿烂辉煌",
+     "skinId": 121069,
+     "chromaId": 121078
+    },
+    {
+     "name": "海珀利安小队 Z01-猎户座 卢锡安 暗夜王牌",
+     "skinId": 236040,
+     "chromaId": 236049,
+     "chapter": "海珀利安小队 卢锡安 暗夜王牌"
+    },
+    {
+     "name": "北极星使者 安妮 花冠极光",
+     "skinId": 1040,
+     "chromaId": 1049
+    }
+   ]
+  },
+  "26.20-第二周": {
+   "start": "2026-10-15",
+   "published": "2026-10-15",
+   "bvid": "BV1s1J26oEUb",
+   "special": false,
+   "items": [
+    {
+     "name": "海珀利安小队 Z01-猎户座 卢锡安 暗夜王牌",
+     "skinId": 236040,
+     "chromaId": 236049,
+     "chapter": "海珀利安小队 卢锡安 暗夜王牌"
+    },
+    {
+     "name": "糖果大战 基兰 嗜甜之齿",
+     "skinId": 26006,
+     "chromaId": 26013
+    },
+    {
+     "name": "电玩勇者 锐雯 K.O.",
+     "skinId": 92006,
+     "chromaId": 92021
+    },
+    {
+     "name": "北极星钢影 卡蜜尔 天工夜霞",
+     "skinId": 164031,
+     "chromaId": 164042
+    },
+    {
+     "name": "暗星 泽拉斯 万神殿之陷",
+     "skinId": 101005,
+     "chromaId": 101006
+    },
+    {
+     "name": "女帝 芮尔 纹章·神圣加冕礼",
+     "skinId": 526001,
+     "chromaId": 526008
+    },
+    {
+     "name": "破败军团 希瓦娜 咒缚征伐使",
+     "skinId": 102008,
+     "chromaId": 102016
+    },
+    {
+     "name": "未来战士 慎 无尽永前",
+     "skinId": 98015,
+     "chromaId": 98031
+    }
+   ]
+  },
+  "26.21-第一周": {
+   "start": "2026-10-22",
+   "published": "2026-10-22",
+   "bvid": "BV1dRn26CEc8",
+   "special": false,
+   "items": [
+    {
+     "name": "西部魔影 伊芙琳 正午幻日",
+     "skinId": 28052,
+     "chromaId": 28062
+    },
+    {
+     "name": "青花瓷 格雷福斯 锦鲤",
+     "skinId": 104045,
+     "chromaId": 104054
+    },
+    {
+     "name": "幻灵战斗猫 金克丝 隐秘夜影",
+     "skinId": 222038,
+     "chromaId": 222049
+    },
+    {
+     "name": "福牛守护者 佛耶戈 如意",
+     "skinId": 234001,
+     "chromaId": 234008
+    },
+    {
+     "name": "魔女 丽桑卓 狂信",
+     "skinId": 127004,
+     "chromaId": 127022
+    },
+    {
+     "name": "宇航员 波比 无尽永前",
+     "skinId": 78016,
+     "chromaId": 78023
+    },
+    {
+     "name": "神龙尊者 钢铁之龙 锤石 烬爪",
+     "skinId": 412028,
+     "chromaId": 412037
+    },
+    {
+     "name": "斗魂觉醒 格温 无限斗志",
+     "skinId": 887020,
+     "chromaId": 887029
+    }
+   ]
+  },
+  "26.21-第二周": {
+   "start": "2026-10-29",
+   "published": "2026-10-29",
+   "bvid": "BV1Qqsf6JEf5",
+   "special": false,
+   "items": [
+    {
+     "name": "北极星守护者 卢锡安 花冠极光",
+     "skinId": 236052,
+     "chromaId": 236061
+    },
+    {
+     "name": "战斗校长 悠米 盛典礼服",
+     "skinId": 350001,
+     "chromaId": 350010
+    },
+    {
+     "name": "灵魂莲华 辛德拉 绽夜",
+     "skinId": 134044,
+     "chromaId": 134053
+    },
+    {
+     "name": "神龙尊者 宁静之龙 卡尔玛 烬爪",
+     "skinId": 43044,
+     "chromaId": 43053
+    },
+    {
+     "name": "墨影之灵 奥瑞利安 · 索尔 灵墨刻影",
+     "skinId": 136021,
+     "chromaId": 136030,
+     "chapter": "墨影之灵 奥瑞利安索尔 灵墨刻影"
+    },
+    {
+     "name": "神龙尊者 苍龙艾希 烬爪",
+     "skinId": 22023,
+     "chromaId": 22042
+    },
+    {
+     "name": "舰队司令 烈娜塔 暗夜王牌",
+     "skinId": 888001,
+     "chromaId": 888011
+    },
+    {
+     "name": "灵魂莲华 阿狸 霜见",
+     "skinId": 103027,
+     "chromaId": 103033
+    }
+   ]
+  },
+  "26.22-第一周": {
+   "start": "2026-11-05",
+   "published": "2026-11-05",
+   "bvid": "BV1Fm4h6dEWS",
+   "special": false,
+   "items": [
+    {
+     "name": "古神 莫德凯撒 不畏",
+     "skinId": 82044,
+     "chromaId": 82053
+    },
+    {
+     "name": "战斗学院 杰斯 盛典礼服",
+     "skinId": 126005,
+     "chromaId": 126014
+    },
+    {
+     "name": "幻灵战斗队长 厄运小姐 隐秘夜影",
+     "skinId": 21031,
+     "chromaId": 21039
+    },
+    {
+     "name": "星之守护者 奎因 希望之光",
+     "skinId": 133014,
+     "chromaId": 133023
+    },
+    {
+     "name": "北极星守护者 卢锡安 花冠极光",
+     "skinId": 236052,
+     "chromaId": 236061
+    },
+    {
+     "name": "光明哨兵 薇恩 坚定抗击者",
+     "skinId": 67025,
+     "chromaId": 67031
+    },
+    {
+     "name": "无极执事 易 碧空",
+     "skinId": 11042,
+     "chromaId": 11051
+    },
+    {
+     "name": "战场BOSS 亚索 K.O.",
+     "skinId": 157017,
+     "chromaId": 157026
+    }
+   ]
+  },
+  "26.22-第二周": {
+   "start": "2026-11-12",
+   "published": "2026-11-12",
+   "bvid": "BV1TMWR6fEhH",
+   "special": false,
+   "items": [
+    {
+     "name": "未来战士 慎 无尽永前",
+     "skinId": 98015,
+     "chromaId": 98031
+    },
+    {
+     "name": "焰执事 布兰德 碧空",
+     "skinId": 63021,
+     "chromaId": 63032
+    },
+    {
+     "name": "圣龙 奥瑞利安 · 索尔 翠屏",
+     "skinId": 136011,
+     "chromaId": 136014
+    },
+    {
+     "name": "源计划：末日 沃里克 惩戒",
+     "skinId": 19016,
+     "chromaId": 19034
+    },
+    {
+     "name": "福牛守护者 佛耶戈 如意",
+     "skinId": 234001,
+     "chromaId": 234008
+    },
+    {
+     "name": "墨之影武者 亚索 破障",
+     "skinId": 157056,
+     "chromaId": 157067
+    },
+    {
+     "name": "K/DA ALL OUT 阿狸 BADDEST",
+     "skinId": 103028,
+     "chromaId": 103041
+    },
+    {
+     "name": "灵魂莲华 索拉卡 绽夜",
+     "skinId": 16027,
+     "chromaId": 16036
+    }
+   ]
+  },
+  "26.23-第一周": {
+   "start": "2026-11-19",
+   "published": "2026-11-19",
+   "bvid": "BV1Jss46ME5H",
+   "special": false,
+   "items": [
+    {
+     "name": "灵能特工 慎 代号：猎人",
+     "skinId": 98022,
+     "chromaId": 98039
+    },
+    {
+     "name": "古神 沃里克 狂信",
+     "skinId": 19035,
+     "chromaId": 19044
+    },
+    {
+     "name": "灵魂莲华 瑟提 绽夜",
+     "skinId": 875038,
+     "chromaId": 875044
+    },
+    {
+     "name": "真实伤害 阿卡丽 即兴说唱",
+     "skinId": 84015,
+     "chromaId": 84031
+    },
+    {
+     "name": "至高天 薇古丝 霓虹耀斑",
+     "skinId": 711010,
+     "chromaId": 711019
+    },
+    {
+     "name": "光明哨兵 黛安娜 坚定抗击者",
+     "skinId": 131027,
+     "chromaId": 131036
+    },
+    {
+     "name": "弹幕天使 卡莎 独行之翼",
+     "skinId": 145001,
+     "chromaId": 145047
+    },
+    {
+     "name": "永恒之森 洛 余烬重生",
+     "skinId": 497009,
+     "chromaId": 497016
+    }
+   ]
+  },
+  "26.23-第二周": {
+   "start": "2026-11-26",
+   "published": "2026-11-26",
+   "bvid": "BV1kk1jzmELN",
+   "special": false,
+   "items": [
+    {
+     "name": "福牛守护者 嘉文四世 如意",
+     "skinId": 59021,
+     "chromaId": 59026
+    },
+    {
+     "name": "北极星使者 彗 花冠极光",
+     "skinId": 910001,
+     "chromaId": 910010
+    },
+    {
+     "name": "光明哨兵 薇恩 坚定抗击者",
+     "skinId": 67025,
+     "chromaId": 67031
+    },
+    {
+     "name": "破败军团 卡尔玛 咒缚征伐使",
+     "skinId": 43027,
+     "chromaId": 43043
+    },
+    {
+     "name": "剪纸仙灵 艾瑞莉娅 金玉满堂",
+     "skinId": 39037,
+     "chromaId": 39043
+    },
+    {
+     "name": "灵能特工 莎弥拉 代号：猎人",
+     "skinId": 360001,
+     "chromaId": 360008
+    },
+    {
+     "name": "花仙骑士 卡莉丝塔 迷人幻翼",
+     "skinId": 429014,
+     "chromaId": 429023
+    },
+    {
+     "name": "心之钢 瑟提 摇滚明星",
+     "skinId": 875056,
+     "chromaId": 875065
+    }
+   ]
+  },
+  "26.23-第三周": {
+   "start": "2026-12-03",
+   "published": "2026-12-03",
+   "bvid": "BV17UkzzwEA5",
+   "special": false,
+   "items": [
+    {
+     "name": "灵魂莲华 辛德拉 绽夜",
+     "skinId": 134044,
+     "chromaId": 134053
+    },
+    {
+     "name": "魔女 婕拉 狂信",
+     "skinId": 143005,
+     "chromaId": 143025
+    },
+    {
+     "name": "心之钢 瑟提 摇滚明星",
+     "skinId": 875056,
+     "chromaId": 875065
+    },
+    {
+     "name": "星之守护者 辛德拉 希望之光",
+     "skinId": 134006,
+     "chromaId": 134043
+    },
+    {
+     "name": "西部魔影 永恩 正午幻日",
+     "skinId": 777055,
+     "chromaId": 777064
+    },
+    {
+     "name": "星之守护者 阿卡丽 希望之光",
+     "skinId": 84061,
+     "chromaId": 84067
+    },
+    {
+     "name": "黎明使者 锐雯 圣辉",
+     "skinId": 92016,
+     "chromaId": 92024
+    },
+    {
+     "name": "古神 莫德凯撒 不畏",
+     "skinId": 82044,
+     "chromaId": 82053
+    }
+   ]
+  },
+  "26.24-第一周": {
+   "start": "2026-12-10",
+   "published": "2026-12-10",
+   "bvid": "BV1kbCEz7EYa",
+   "special": false,
+   "items": [
+    {
+     "name": "玉剑传说 苍鸾 鹤雪",
+     "skinId": 25017,
+     "chromaId": 25024
+    },
+    {
+     "name": "未来战士 凯特琳 无尽永前",
+     "skinId": 51011,
+     "chromaId": 51021
+    },
+    {
+     "name": "北极星钢影 卡蜜尔 天工夜霞",
+     "skinId": 164031,
+     "chromaId": 164042
+    },
+    {
+     "name": "神龙尊者 苍龙艾希 烬爪",
+     "skinId": 22023,
+     "chromaId": 22042
+    },
+    {
+     "name": "电玩勇者 锐雯 K.O.",
+     "skinId": 92006,
+     "chromaId": 92021
+    },
+    {
+     "name": "灵魂莲华 永恩 霜见",
+     "skinId": 777001,
+     "chromaId": 777008
+    },
+    {
+     "name": "暗星 莫德凯撒 万神殿之陷",
+     "skinId": 82006,
+     "chromaId": 82008
+    },
+    {
+     "name": "北极星守护者 卢锡安 花冠极光",
+     "skinId": 236052,
+     "chromaId": 236061
+    }
+   ]
+  },
+  "26.24-第二周": {
+   "start": "2026-12-17",
+   "special": false,
+   "items": [
+    {
+     "name": "剪纸仙灵 希维尔 金玉满堂",
+     "skinId": 15050,
+     "chromaId": 15060
+    },
+    {
+     "name": "北极星发明家 塞拉斯 花冠极光",
+     "skinId": 517036,
+     "chromaId": 517045
+    },
+    {
+     "name": "福牛守护者 安妮 如意",
+     "skinId": 1013,
+     "chromaId": 1015
+    },
+    {
+     "name": "弹幕天使 卡莎 独行之翼",
+     "skinId": 145001,
+     "chromaId": 145047
+    },
+    {
+     "name": "神龙尊者 圣龙李青 翠屏",
+     "skinId": 64031,
+     "chromaId": 64033
+    },
+    {
+     "name": "天龙之子 迦娜 赫赫龙威",
+     "skinId": 40056,
+     "chromaId": 40065
+    },
+    {
+     "name": "神凰行者 烈羽焰凰 霞 玉虎呈祥",
+     "skinId": 498017,
+     "chromaId": 498027
+    },
+    {
+     "name": "“狗头” 内瑟斯 内有恶犬“歌神”号",
+     "skinId": 75025,
+     "chromaId": 75034
+    }
+   ]
+  }
+ }
+}
