@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:43:10.774635",
+  "updatedAt": "2026-12-18T00:56:34.713311",
   "skins": [
     {
       "id": 1000,
@@ -462,6 +462,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-29",
+      "releaseVersion": "26.09",
       "artists": [
         12,
         16
@@ -480,6 +481,32 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/annie/skins/skin59/images/annie_splash_tile_59.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/annie/skins/skin59/images/annie_splash_uncentered_59.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/annie/skins/skin59/annieloadscreen_59.jpg"
+    },
+    {
+      "id": 1060,
+      "name": "哥特萝莉 安妮 现代",
+      "championId": 0,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 3,
+      "lootEligible": 0,
+      "release": "2026-07-29",
+      "releaseVersion": "26.15",
+      "artists": [
+        2
+      ],
+      "features": [
+        4
+      ],
+      "lineIds": [
+        110
+      ],
+      "universeIds": [
+        76
+      ],
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_annie/skins/skin60/images/jade_annie_splash_tile_60.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_annie/skins/skin60/images/jade_annie_splash_uncentered_60.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_annie/skins/skin60/jade_annieloadscreen_60.jpg"
     },
     {
       "id": 2000,
@@ -1044,6 +1071,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-01-22",
+      "releaseVersion": "26.02",
       "artists": [
         36
       ],
@@ -1072,6 +1100,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         12,
         16
@@ -1513,6 +1542,28 @@
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin45/twistedfateloadscreen_45.jpg"
     },
     {
+      "id": 4055,
+      "name": "永恒 胜利之运 崔斯特",
+      "championId": 3,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin45/images/twistedfate_splash_tile_45.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin45/images/twistedfate_splash_uncentered_45.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin45/twistedfateloadscreen_45.jpg"
+    },
+    {
       "id": 5000,
       "name": "德邦总管",
       "championId": 4,
@@ -1819,6 +1870,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         12,
         16
@@ -2052,6 +2104,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-09-23",
+      "releaseVersion": "26.19",
       "artists": [
         12,
         53
@@ -2437,6 +2490,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-06-10",
+      "releaseVersion": "26.12",
       "isPrestige": 1,
       "artists": [
         15,
@@ -2814,6 +2868,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-15",
+      "releaseVersion": "26.08",
       "artists": [
         12,
         53
@@ -3630,9 +3685,10 @@
       "championId": 9,
       "rarity": 0,
       "cost": 0,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2026-08-12",
+      "releaseVersion": "26.16",
       "artists": [
         62
       ],
@@ -4115,9 +4171,10 @@
       "championId": 10,
       "rarity": 1,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2026-04-15",
+      "releaseVersion": "26.08",
       "artists": [
         3
       ],
@@ -4136,6 +4193,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin116/images/masteryi_splash_tile_116.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin116/images/masteryi_splash_uncentered_116.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin116/masteryiloadscreen_116.jpg"
+    },
+    {
+      "id": 11117,
+      "name": "永恒 胜利剑圣 易",
+      "championId": 10,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin106/images/masteryi_splash_tile_106.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin106/images/masteryi_splash_uncentered_106.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin106/masteryiloadscreen_106.jpg"
     },
     {
       "id": 12000,
@@ -4520,6 +4599,32 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/alistar/skins/skin40/images/alistar_splash_tile_40.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/alistar/skins/skin40/images/alistar_splash_uncentered_40.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/alistar/skins/skin40/alistarloadscreen_40.jpg"
+    },
+    {
+      "id": 12049,
+      "name": "暗黑灵魂 阿利斯塔 现代",
+      "championId": 11,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 3,
+      "lootEligible": 0,
+      "release": "2026-07-29",
+      "releaseVersion": "26.15",
+      "artists": [
+        3
+      ],
+      "features": [
+        4
+      ],
+      "lineIds": [
+        83
+      ],
+      "universeIds": [
+        92
+      ],
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_alistar/skins/skin49/images/jade_alistar_splash_tile_49.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_alistar/skins/skin49/images/jade_alistar_splash_uncentered_49.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_alistar/skins/skin49/jade_alistarloadscreen_49.jpg"
     },
     {
       "id": 13000,
@@ -5170,6 +5275,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         25
       ],
@@ -5672,6 +5778,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-15",
+      "releaseVersion": "26.08",
       "artists": [
         32
       ],
@@ -5689,6 +5796,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin72/images/sivir_splash_tile_72.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin72/images/sivir_splash_uncentered_72.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin72/sivirloadscreen_72.jpg"
+    },
+    {
+      "id": 15081,
+      "name": "永恒 胜利女神 希维尔",
+      "championId": 14,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/images/sivir_splash_tile_8.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/images/sivir_splash_uncentered_8.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/sivirloadscreen_8.jpg"
     },
     {
       "id": 16000,
@@ -6169,6 +6298,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-08-26",
+      "releaseVersion": "26.17",
       "artists": [
         12,
         53
@@ -7029,6 +7159,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-09-10",
+      "releaseVersion": "26.18",
       "artists": [
         9
       ],
@@ -7463,6 +7594,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-03-19",
+      "releaseVersion": "26.06",
       "artists": [
         12,
         16
@@ -8258,8 +8390,8 @@
       "championId": 20,
       "rarity": 1,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2024-07-17",
       "artists": [
         42,
@@ -8429,6 +8561,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         12,
         53
@@ -8972,6 +9105,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-04",
+      "releaseVersion": "26.03",
       "artists": [
         15,
         45
@@ -9329,6 +9463,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin37/images/tryndamere_splash_tile_37.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin37/images/tryndamere_splash_uncentered_37.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin37/tryndamereloadscreen_37.jpg"
+    },
+    {
+      "id": 23047,
+      "name": "永恒 胜利之王 泰达米尔",
+      "championId": 22,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin27/images/tryndamere_splash_tile_27.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin27/images/tryndamere_splash_uncentered_27.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin27/tryndamereloadscreen_27.jpg"
     },
     {
       "id": 24000,
@@ -9764,6 +9920,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-07-29",
+      "releaseVersion": "26.15",
       "isPrestige": 1,
       "artists": [
         3
@@ -10237,6 +10394,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-01-08",
+      "releaseVersion": "26.01",
       "isPrestige": 1,
       "artists": [
         15,
@@ -10256,6 +10414,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin81/images/morgana_splash_tile_81.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin81/images/morgana_splash_uncentered_81.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin81/morganaloadscreen_81.jpg"
+    },
+    {
+      "id": 25085,
+      "name": "永恒 胜利女神 莫甘娜",
+      "championId": 24,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin06/images/morgana_splash_tile_6.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin06/images/morgana_splash_uncentered_6.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin06/morganaloadscreen_6.jpg"
     },
     {
       "id": 26000,
@@ -11251,6 +11431,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-11-04",
+      "releaseVersion": "26.22",
       "artists": [
         3
       ],
@@ -11279,6 +11460,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-11-04",
+      "releaseVersion": "26.22",
       "artists": [
         69
       ],
@@ -12229,6 +12411,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-01-08",
+      "releaseVersion": "26.01",
       "artists": [
         12,
         16
@@ -12247,6 +12430,33 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/images/chogath_splash_tile_41.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/images/chogath_splash_uncentered_41.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/chogathloadscreen_41.jpg"
+    },
+    {
+      "id": 31050,
+      "name": "卑鄙之喉 科加斯",
+      "championId": 30,
+      "rarity": 2,
+      "cost": 5,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "features": [
+        2,
+        3,
+        4
+      ],
+      "lineIds": [
+        234
+      ],
+      "universeIds": [
+        139
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/images/chogath_splash_tile_50.skins_chogath_skin50.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/images/chogath_splash_uncentered_50.skins_chogath_skin50.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/chogathloadscreen_50.skins_chogath_skin50.jpg"
     },
     {
       "id": 32000,
@@ -12920,9 +13130,10 @@
       "championId": 32,
       "rarity": 0,
       "cost": 0,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2026-07-29",
+      "releaseVersion": "26.15",
       "artists": [
         3
       ],
@@ -13262,6 +13473,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-09-23",
+      "releaseVersion": "26.19",
       "artists": [
         12,
         16
@@ -13280,6 +13492,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin56/images/anivia_splash_tile_56.skins_anivia_skin56.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin56/images/anivia_splash_uncentered_56.skins_anivia_skin56.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin56/anivialoadscreen_56.skins_anivia_skin56.jpg"
+    },
+    {
+      "id": 34065,
+      "name": "永恒 胜利凤凰 艾尼维亚",
+      "championId": 33,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin46/images/anivia_splash_tile_46.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin46/images/anivia_splash_uncentered_46.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin46/anivialoadscreen_46.jpg"
     },
     {
       "id": 35000,
@@ -13700,6 +13934,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-04-29",
+      "releaseVersion": "26.09",
       "isPrestige": 1,
       "artists": [
         15,
@@ -14460,6 +14695,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-03-04",
+      "releaseVersion": "26.05",
       "isPrestige": 1,
       "artists": [
         3
@@ -14488,6 +14724,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-11-18",
+      "releaseVersion": "26.23",
       "artists": [
         3
       ],
@@ -14506,6 +14743,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin77/images/sona_splash_tile_77.skins_sona_skin77.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin77/images/sona_splash_uncentered_77.skins_sona_skin77.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin77/sonaloadscreen_77.skins_sona_skin77.jpg"
+    },
+    {
+      "id": 37078,
+      "name": "永恒 胜利女神 娑娜",
+      "championId": 36,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin56/images/sona_splash_tile_56.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin56/images/sona_splash_uncentered_56.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin56/sonaloadscreen_56.jpg"
     },
     {
       "id": 38000,
@@ -15190,6 +15449,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         25
       ],
@@ -15659,6 +15919,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-09-23",
+      "releaseVersion": "26.19",
       "artists": [
         69
       ],
@@ -15677,6 +15938,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin67/images/janna_splash_tile_67.skins_janna_skin67.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin67/images/janna_splash_uncentered_67.skins_janna_skin67.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin67/jannaloadscreen_67.skins_janna_skin67.jpg"
+    },
+    {
+      "id": 40075,
+      "name": "永恒 胜利女神 迦娜",
+      "championId": 39,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin04/images/janna_splash_tile_4.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin04/images/janna_splash_uncentered_4.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin04/jannaloadscreen_4.jpg"
     },
     {
       "id": 41000,
@@ -17318,6 +17601,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-07-29",
+      "releaseVersion": "26.15",
       "isPrestige": 1,
       "artists": [
         15,
@@ -17828,6 +18112,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-01",
+      "releaseVersion": "26.07",
       "artists": [
         69
       ],
@@ -18380,6 +18665,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-04",
+      "releaseVersion": "26.03",
       "artists": [
         15,
         70
@@ -18816,6 +19102,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-01",
+      "releaseVersion": "26.07",
       "artists": [
         15,
         43
@@ -18844,6 +19131,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-07-29",
+      "releaseVersion": "26.15",
       "artists": [
         3
       ],
@@ -18869,6 +19157,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-07-29",
+      "releaseVersion": "26.15",
       "artists": [
         3
       ],
@@ -18884,6 +19173,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_tile_76.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_uncentered_76.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/blitzcrankloadscreen_76.jpg"
+    },
+    {
+      "id": 53077,
+      "name": "永恒 胜利机器人 布里茨",
+      "championId": 48,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin36/images/blitzcrank_splash_tile_36.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin36/images/blitzcrank_splash_uncentered_36.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin36/blitzcrankloadscreen_36.jpg"
     },
     {
       "id": 54000,
@@ -19761,6 +20072,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-02-19",
+      "releaseVersion": "26.04",
       "artists": [
         3
       ],
@@ -20341,6 +20653,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-03-04",
+      "releaseVersion": "26.05",
       "artists": [
         15,
         45
@@ -20359,6 +20672,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin35/images/maokai_splash_tile_35.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin35/images/maokai_splash_uncentered_35.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin35/maokailoadscreen_35.jpg"
+    },
+    {
+      "id": 57037,
+      "name": "永恒 胜利之树 茂凯",
+      "championId": 52,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin07/images/maokai_splash_tile_7.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin07/images/maokai_splash_uncentered_7.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin07/maokailoadscreen_7.jpg"
     },
     {
       "id": 58000,
@@ -21177,6 +21512,28 @@
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin54/jarvanivloadscreen_54.jpg"
     },
     {
+      "id": 59057,
+      "name": "永恒 凯旋英雄 嘉文四世",
+      "championId": 54,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin04/images/jarvaniv_splash_tile_4.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin04/images/jarvaniv_splash_uncentered_4.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin04/jarvanivloadscreen_4.jpg"
+    },
+    {
       "id": 60000,
       "name": "蜘蛛女皇",
       "championId": 55,
@@ -21432,6 +21789,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin34/images/elise_splash_tile_34.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin34/images/elise_splash_uncentered_34.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin34/eliseloadscreen_34.jpg"
+    },
+    {
+      "id": 60036,
+      "name": "永恒 胜利女神 伊莉丝",
+      "championId": 55,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin02/images/elise_splash_tile_2.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin02/images/elise_splash_uncentered_2.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin02/eliseloadscreen_2.jpg"
     },
     {
       "id": 61000,
@@ -21770,6 +22149,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-09-10",
+      "releaseVersion": "26.18",
       "artists": [
         3
       ],
@@ -21787,6 +22167,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin40/images/orianna_splash_tile_40.skins_orianna_skin40.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin40/images/orianna_splash_uncentered_40.skins_orianna_skin40.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin40/oriannaloadscreen_40.skins_orianna_skin40.jpg"
+    },
+    {
+      "id": 61043,
+      "name": "永恒 胜利女神 奥莉安娜",
+      "championId": 56,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin08/images/orianna_splash_tile_8.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin08/images/orianna_splash_uncentered_8.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin08/oriannaloadscreen_8.jpg"
     },
     {
       "id": 62000,
@@ -22385,6 +22787,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-10",
+      "releaseVersion": "26.12",
       "artists": [
         15,
         45
@@ -23435,6 +23838,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-29",
+      "releaseVersion": "26.09",
       "artists": [
         12,
         67
@@ -25592,6 +25996,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-04",
+      "releaseVersion": "26.03",
       "artists": [
         12,
         67
@@ -26912,6 +27317,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-07",
+      "releaseVersion": "26.20",
       "artists": [
         3
       ],
@@ -27272,6 +27678,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-04-01",
+      "releaseVersion": "26.07",
       "isPrestige": 1,
       "artists": [
         15,
@@ -27561,8 +27968,10 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-12-09",
+      "releaseVersion": "26.24",
       "artists": [
-        3
+        12,
+        67
       ],
       "features": [
         2,
@@ -28157,6 +28566,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-11-04",
+      "releaseVersion": "26.22",
       "artists": [
         25
       ],
@@ -28185,6 +28595,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-21",
+      "releaseVersion": "26.21",
       "artists": [
         12,
         125
@@ -29381,6 +29792,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         29
       ],
@@ -30547,6 +30959,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-12-09",
+      "releaseVersion": "26.24",
       "artists": [
         3
       ],
@@ -30564,6 +30977,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_tile_73.skins_riven_skin73.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_uncentered_73.skins_riven_skin73.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/rivenloadscreen_73.skins_riven_skin73.jpg"
+    },
+    {
+      "id": 92083,
+      "name": "永恒 胜利女神 锐雯",
+      "championId": 80,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_tile_73.skins_riven_skin73.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_uncentered_73.skins_riven_skin73.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/rivenloadscreen_73.skins_riven_skin73.jpg"
     },
     {
       "id": 96000,
@@ -30981,8 +31416,10 @@
       "championId": 81,
       "rarity": 1,
       "cost": 0,
-      "availability": 4,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2026-11-04",
+      "releaseVersion": "26.22",
       "isPrestige": 1,
       "artists": [
         3
@@ -31001,6 +31438,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin65/images/kogmaw_splash_tile_65.skins_kogmaw_skin65.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin65/images/kogmaw_splash_uncentered_65.skins_kogmaw_skin65.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin65/kogmawloadscreen_65.skins_kogmaw_skin65.jpg"
+    },
+    {
+      "id": 96067,
+      "name": "永恒 胜利巨口 克格莫",
+      "championId": 81,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin55/images/kogmaw_splash_tile_55.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin55/images/kogmaw_splash_uncentered_55.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin55/kogmawloadscreen_55.jpg"
     },
     {
       "id": 98000,
@@ -31329,6 +31788,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-24",
+      "releaseVersion": "26.13",
       "artists": [
         3
       ],
@@ -32185,6 +32645,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-03-04",
+      "releaseVersion": "26.05",
       "artists": [
         3
       ],
@@ -32968,8 +33429,8 @@
       "championId": 86,
       "rarity": 1,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2025-07-30",
       "artists": [
         25
@@ -32999,6 +33460,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-11-04",
+      "releaseVersion": "26.22",
       "artists": [
         3
       ],
@@ -33361,6 +33823,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin45/images/graves_splash_tile_45.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin45/images/graves_splash_uncentered_45.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin45/gravesloadscreen_45.jpg"
+    },
+    {
+      "id": 104056,
+      "name": "永恒 胜利枪神 格雷福斯",
+      "championId": 87,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin14/images/graves_splash_tile_14.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin14/images/graves_splash_uncentered_14.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin14/gravesloadscreen_14.jpg"
     },
     {
       "id": 105000,
@@ -34012,8 +34496,10 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-12-09",
+      "releaseVersion": "26.24",
       "artists": [
-        3
+        12,
+        56
       ],
       "features": [
         2,
@@ -34272,6 +34758,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         3
       ],
@@ -34289,6 +34776,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/images/rengar_splash_tile_49.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/images/rengar_splash_uncentered_49.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/rengarloadscreen_49.jpg"
+    },
+    {
+      "id": 107059,
+      "name": "永恒 胜利之傲 雷恩加尔",
+      "championId": 90,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/images/rengar_splash_tile_49.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/images/rengar_splash_uncentered_49.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/rengarloadscreen_49.jpg"
     },
     {
       "id": 110000,
@@ -34995,6 +35504,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-01-08",
+      "releaseVersion": "26.01",
       "artists": [
         42
       ],
@@ -35586,6 +36096,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-01",
+      "releaseVersion": "26.07",
       "artists": [
         15,
         54
@@ -35604,6 +36115,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin48/images/sejuani_splash_tile_48.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin48/images/sejuani_splash_uncentered_48.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin48/sejuaniloadscreen_48.jpg"
+    },
+    {
+      "id": 113057,
+      "name": "永恒 胜利女神 瑟庄妮",
+      "championId": 94,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin36/images/sejuani_splash_tile_36.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin36/images/sejuani_splash_uncentered_36.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin36/sejuaniloadscreen_36.jpg"
     },
     {
       "id": 114000,
@@ -36049,6 +36582,28 @@
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin98/fioraloadscreen_98.jpg"
     },
     {
+      "id": 114110,
+      "name": "永恒 胜利女神 菲奥娜",
+      "championId": 95,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin98/images/fiora_splash_tile_98.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin98/images/fiora_splash_uncentered_98.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin98/fioraloadscreen_98.jpg"
+    },
+    {
       "id": 115000,
       "name": "爆破鬼才",
       "championId": 96,
@@ -36364,6 +36919,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-04",
+      "releaseVersion": "26.03",
       "artists": [
         42
       ],
@@ -36756,6 +37312,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-08-12",
+      "releaseVersion": "26.16",
       "artists": [
         12,
         67
@@ -37150,6 +37707,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-01-08",
+      "releaseVersion": "26.01",
       "artists": [
         42
       ],
@@ -37167,6 +37725,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin68/images/draven_splash_tile_68.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin68/images/draven_splash_uncentered_68.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin68/dravenloadscreen_68.jpg"
+    },
+    {
+      "id": 119078,
+      "name": "永恒 胜利行刑官 德莱文",
+      "championId": 98,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin68/images/draven_splash_tile_68.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin68/images/draven_splash_uncentered_68.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin68/dravenloadscreen_68.jpg"
     },
     {
       "id": 120000,
@@ -38483,6 +39063,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-02-19",
+      "releaseVersion": "26.04",
       "artists": [
         15,
         45
@@ -39177,6 +39758,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         15,
         54
@@ -39203,9 +39785,10 @@
       "championId": 104,
       "rarity": 1,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         15,
         44
@@ -39412,6 +39995,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-13",
+      "releaseVersion": "26.10",
       "artists": [
         3
       ],
@@ -39956,9 +40540,10 @@
       "championId": 107,
       "rarity": 1,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2026-02-19",
+      "releaseVersion": "26.04",
       "artists": [
         25
       ],
@@ -40199,6 +40784,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-07",
+      "releaseVersion": "26.20",
       "artists": [
         3
       ],
@@ -40495,6 +41081,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-11-18",
+      "releaseVersion": "26.23",
       "artists": [
         3
       ],
@@ -41269,6 +41856,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-11-04",
+      "releaseVersion": "26.22",
       "artists": [
         3
       ],
@@ -41532,6 +42120,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-04",
+      "releaseVersion": "26.03",
       "artists": [
         15,
         44
@@ -41560,6 +42149,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         12,
         16
@@ -41588,6 +42178,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-08-26",
+      "releaseVersion": "26.17",
       "artists": [
         12,
         67
@@ -42085,6 +42676,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-15",
+      "releaseVersion": "26.08",
       "artists": [
         3
       ],
@@ -42601,6 +43193,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-02-19",
+      "releaseVersion": "26.04",
       "artists": [
         12,
         53
@@ -42629,6 +43222,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-21",
+      "releaseVersion": "26.21",
       "artists": [
         3
       ],
@@ -42835,6 +43429,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         12,
         56
@@ -43020,6 +43615,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-01-08",
+      "releaseVersion": "26.01",
       "artists": [
         15,
         44
@@ -43259,6 +43855,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-02-19",
+      "releaseVersion": "26.04",
       "artists": [
         15,
         70
@@ -43381,6 +43978,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-24",
+      "releaseVersion": "26.13",
       "artists": [
         3
       ],
@@ -43509,6 +44107,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-08-12",
+      "releaseVersion": "26.16",
       "artists": [
         12,
         24
@@ -43768,6 +44367,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-04-30",
+      "releaseVersion": "26.09",
       "artists": [
         15,
         45
@@ -43786,6 +44386,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_tile_51.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_uncentered_51.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/braumloadscreen_51.jpg"
+    },
+    {
+      "id": 201061,
+      "name": "永恒 胜利之心 布隆",
+      "championId": 121,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_tile_51.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_uncentered_51.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/braumloadscreen_51.jpg"
     },
     {
       "id": 202000,
@@ -44147,6 +44769,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-24",
+      "releaseVersion": "26.13",
       "artists": [
         3
       ],
@@ -44403,6 +45026,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-29",
+      "releaseVersion": "26.09",
       "artists": [
         12,
         16
@@ -45019,6 +45643,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-08-26",
+      "releaseVersion": "26.17",
       "artists": [
         12,
         53
@@ -45222,6 +45847,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-01",
+      "releaseVersion": "26.07",
       "artists": [
         60
       ],
@@ -45319,6 +45945,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-01-22",
+      "releaseVersion": "26.02",
       "artists": [
         9
       ],
@@ -45529,6 +46156,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-01-22",
+      "releaseVersion": "26.02",
       "artists": [
         3
       ],
@@ -45854,6 +46482,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-03-19",
+      "releaseVersion": "26.06",
       "artists": [
         29,
         39
@@ -45882,6 +46511,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-21",
+      "releaseVersion": "26.21",
       "artists": [
         3
       ],
@@ -46278,8 +46908,8 @@
       "championId": 130,
       "rarity": 1,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2025-12-03",
       "artists": [
         12,
@@ -46300,6 +46930,28 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin72/images/lucian_splash_tile_72.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin72/images/lucian_splash_uncentered_72.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin72/lucianloadscreen_72.jpg"
+    },
+    {
+      "id": 236073,
+      "name": "永恒 胜利枪神 卢锡安",
+      "championId": 130,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin25/images/lucian_splash_tile_25.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin25/images/lucian_splash_uncentered_25.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin25/lucianloadscreen_25.jpg"
     },
     {
       "id": 238000,
@@ -47117,8 +47769,8 @@
       "championId": 133,
       "rarity": 1,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2023-11-08",
       "artists": [
         15,
@@ -47176,6 +47828,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-10-21",
+      "releaseVersion": "26.21",
       "isPrestige": 1,
       "artists": [
         12,
@@ -47473,6 +48126,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-21",
+      "releaseVersion": "26.21",
       "artists": [
         3
       ],
@@ -48197,6 +48851,28 @@
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin33/aatroxloadscreen_33.jpg"
     },
     {
+      "id": 266041,
+      "name": "永恒 胜利之剑 亚托克斯",
+      "championId": 136,
+      "rarity": 4,
+      "cost": 0,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "artists": [
+        3
+      ],
+      "lineIds": [
+        7
+      ],
+      "universeIds": [
+        80
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin09/images/aatrox_splash_tile_9.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin09/images/aatrox_splash_uncentered_9.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin09/aatroxloadscreen_9.jpg"
+    },
+    {
       "id": 267000,
       "name": "唤潮鲛姬",
       "championId": 137,
@@ -48571,8 +49247,8 @@
       "championId": 137,
       "rarity": 1,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2025-12-03",
       "artists": [
         3
@@ -48602,8 +49278,10 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-12-09",
+      "releaseVersion": "26.24",
       "artists": [
-        3
+        12,
+        24
       ],
       "features": [
         2,
@@ -49102,6 +49780,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-04",
+      "releaseVersion": "26.03",
       "artists": [
         15,
         44
@@ -49282,6 +49961,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-01-22",
+      "releaseVersion": "26.02",
       "artists": [
         15,
         54
@@ -49922,6 +50602,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         25
       ],
@@ -50258,6 +50939,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-13",
+      "releaseVersion": "26.10",
       "artists": [
         15,
         54
@@ -51534,6 +52216,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-01-22",
+      "releaseVersion": "26.02",
       "artists": [
         12,
         24
@@ -52092,6 +52775,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-11-18",
+      "releaseVersion": "26.23",
       "artists": [
         3
       ],
@@ -52304,6 +52988,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-07",
+      "releaseVersion": "26.20",
       "artists": [
         3
       ],
@@ -52907,6 +53592,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-01",
+      "releaseVersion": "26.07",
       "artists": [
         9
       ],
@@ -53259,6 +53945,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-07",
+      "releaseVersion": "26.20",
       "artists": [
         3
       ],
@@ -53328,6 +54015,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         12,
         16
@@ -53429,6 +54117,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-09-23",
+      "releaseVersion": "26.19",
       "artists": [
         3
       ],
@@ -53500,6 +54189,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         12,
         16
@@ -53528,6 +54218,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-24",
+      "releaseVersion": "26.13",
       "isBase": 1,
       "artists": [
         9
@@ -53545,6 +54236,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-24",
+      "releaseVersion": "26.13",
       "artists": [
         69
       ],
@@ -53870,6 +54562,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-10-07",
+      "releaseVersion": "26.20",
       "isPrestige": 1,
       "artists": [
         3
@@ -54055,6 +54748,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-19",
+      "releaseVersion": "26.04",
       "artists": [
         15,
         43
@@ -54234,6 +54928,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-08-12",
+      "releaseVersion": "26.16",
       "artists": [
         12,
         67
@@ -54487,6 +55182,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-24",
+      "releaseVersion": "26.13",
       "artists": [
         3
       ],
@@ -54607,7 +55303,7 @@
     },
     {
       "id": 895030,
-      "name": "暗星侍长 尼菈",
+      "name": "暗星女王 尼菈",
       "championId": 166,
       "rarity": 2,
       "cost": 5,
@@ -54744,6 +55440,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-07",
+      "releaseVersion": "26.20",
       "artists": [
         15,
         45
@@ -54833,6 +55530,34 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin11/images/smolder_splash_tile_11.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin11/images/smolder_splash_uncentered_11.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin11/smolderloadscreen_11.jpg"
+    },
+    {
+      "id": 901020,
+      "name": "至臻 暗星 斯莫德",
+      "championId": 168,
+      "rarity": 1,
+      "cost": 6,
+      "availability": 4,
+      "lootEligible": 1,
+      "isUpcoming": 1,
+      "isPrestige": 1,
+      "artists": [
+        3
+      ],
+      "features": [
+        2,
+        3,
+        4
+      ],
+      "lineIds": [
+        44
+      ],
+      "universeIds": [
+        5
+      ],
+      "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/images/smolder_splash_tile_20.skins_smolder_skin20.jpg",
+      "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/images/smolder_splash_uncentered_20.skins_smolder_skin20.jpg",
+      "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/smolderloadscreen_20.skins_smolder_skin20.jpg"
     },
     {
       "id": 902000,
@@ -55053,6 +55778,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-10",
+      "releaseVersion": "26.12",
       "artists": [
         15,
         45
@@ -55180,6 +55906,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-03-19",
+      "releaseVersion": "26.06",
       "artists": [
         12,
         24

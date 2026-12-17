@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:43:10.894134",
+  "updatedAt": "2026-12-18T00:56:34.874674",
   "skins": [
     {
       "id": 1000,
@@ -462,6 +462,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-29",
+      "releaseVersion": "26.09",
       "artists": [
         12,
         16
@@ -480,6 +481,32 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/annie/skins/skin59/images/annie_splash_tile_59.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/annie/skins/skin59/images/annie_splash_uncentered_59.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/annie/skins/skin59/annieloadscreen_59.jpg"
+    },
+    {
+      "id": 1060,
+      "name": "Goth Annie Modern",
+      "championId": 0,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 3,
+      "lootEligible": 0,
+      "release": "2026-07-29",
+      "releaseVersion": "26.15",
+      "artists": [
+        2
+      ],
+      "features": [
+        4
+      ],
+      "lineIds": [
+        110
+      ],
+      "universeIds": [
+        76
+      ],
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_annie/skins/skin60/images/jade_annie_splash_tile_60.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_annie/skins/skin60/images/jade_annie_splash_uncentered_60.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_annie/skins/skin60/jade_annieloadscreen_60.jpg"
     },
     {
       "id": 2000,
@@ -1044,6 +1071,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-01-22",
+      "releaseVersion": "26.02",
       "artists": [
         36
       ],
@@ -1072,6 +1100,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         12,
         16
@@ -1841,6 +1870,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         12,
         16
@@ -2074,6 +2104,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-09-23",
+      "releaseVersion": "26.19",
       "artists": [
         12,
         53
@@ -2459,6 +2490,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-06-10",
+      "releaseVersion": "26.12",
       "isPrestige": 1,
       "artists": [
         15,
@@ -2836,6 +2868,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-15",
+      "releaseVersion": "26.08",
       "artists": [
         12,
         53
@@ -3652,9 +3685,10 @@
       "championId": 9,
       "rarity": 0,
       "cost": 0,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2026-08-12",
+      "releaseVersion": "26.16",
       "artists": [
         62
       ],
@@ -4137,9 +4171,10 @@
       "championId": 10,
       "rarity": 2,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2026-04-15",
+      "releaseVersion": "26.08",
       "artists": [
         3
       ],
@@ -4564,6 +4599,32 @@
       "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/alistar/skins/skin40/images/alistar_splash_tile_40.jpg",
       "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/alistar/skins/skin40/images/alistar_splash_uncentered_40.jpg",
       "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/alistar/skins/skin40/alistarloadscreen_40.jpg"
+    },
+    {
+      "id": 12049,
+      "name": "Black Alistar Modern",
+      "championId": 11,
+      "rarity": 0,
+      "cost": 0,
+      "availability": 3,
+      "lootEligible": 0,
+      "release": "2026-07-29",
+      "releaseVersion": "26.15",
+      "artists": [
+        3
+      ],
+      "features": [
+        4
+      ],
+      "lineIds": [
+        83
+      ],
+      "universeIds": [
+        92
+      ],
+      "tilePath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_alistar/skins/skin49/images/jade_alistar_splash_tile_49.jpg",
+      "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_alistar/skins/skin49/images/jade_alistar_splash_uncentered_49.jpg",
+      "loadingPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_alistar/skins/skin49/jade_alistarloadscreen_49.jpg"
     },
     {
       "id": 13000,
@@ -5214,6 +5275,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         25
       ],
@@ -5716,6 +5778,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-15",
+      "releaseVersion": "26.08",
       "artists": [
         32
       ],
@@ -6235,6 +6298,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-08-26",
+      "releaseVersion": "26.17",
       "artists": [
         12,
         53
@@ -7095,6 +7159,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-09-10",
+      "releaseVersion": "26.18",
       "artists": [
         9
       ],
@@ -7529,6 +7594,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-03-19",
+      "releaseVersion": "26.06",
       "artists": [
         12,
         16
@@ -8324,8 +8390,8 @@
       "championId": 20,
       "rarity": 2,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2024-07-17",
       "artists": [
         42,
@@ -8495,6 +8561,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         12,
         53
@@ -9038,6 +9105,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-04",
+      "releaseVersion": "26.03",
       "artists": [
         15,
         45
@@ -9852,6 +9920,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-07-29",
+      "releaseVersion": "26.15",
       "isPrestige": 1,
       "artists": [
         3
@@ -10325,6 +10394,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-01-08",
+      "releaseVersion": "26.01",
       "isPrestige": 1,
       "artists": [
         15,
@@ -11361,6 +11431,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-11-04",
+      "releaseVersion": "26.22",
       "artists": [
         3
       ],
@@ -11389,6 +11460,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-11-04",
+      "releaseVersion": "26.22",
       "artists": [
         69
       ],
@@ -12339,6 +12411,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-01-08",
+      "releaseVersion": "26.01",
       "artists": [
         12,
         16
@@ -13057,9 +13130,10 @@
       "championId": 32,
       "rarity": 0,
       "cost": 0,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2026-07-29",
+      "releaseVersion": "26.15",
       "artists": [
         3
       ],
@@ -13399,6 +13473,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-09-23",
+      "releaseVersion": "26.19",
       "artists": [
         12,
         16
@@ -13859,6 +13934,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-04-29",
+      "releaseVersion": "26.09",
       "isPrestige": 1,
       "artists": [
         15,
@@ -14619,6 +14695,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-03-04",
+      "releaseVersion": "26.05",
       "isPrestige": 1,
       "artists": [
         3
@@ -14647,6 +14724,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-11-18",
+      "releaseVersion": "26.23",
       "artists": [
         3
       ],
@@ -15371,6 +15449,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         25
       ],
@@ -15840,6 +15919,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-09-23",
+      "releaseVersion": "26.19",
       "artists": [
         69
       ],
@@ -17521,6 +17601,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-07-29",
+      "releaseVersion": "26.15",
       "isPrestige": 1,
       "artists": [
         15,
@@ -18031,6 +18112,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-01",
+      "releaseVersion": "26.07",
       "artists": [
         69
       ],
@@ -18583,6 +18665,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-04",
+      "releaseVersion": "26.03",
       "artists": [
         15,
         70
@@ -19019,6 +19102,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-01",
+      "releaseVersion": "26.07",
       "artists": [
         15,
         43
@@ -19047,6 +19131,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-07-29",
+      "releaseVersion": "26.15",
       "artists": [
         3
       ],
@@ -19072,6 +19157,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-07-29",
+      "releaseVersion": "26.15",
       "artists": [
         3
       ],
@@ -19986,6 +20072,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-02-19",
+      "releaseVersion": "26.04",
       "artists": [
         3
       ],
@@ -20566,6 +20653,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-03-04",
+      "releaseVersion": "26.05",
       "artists": [
         15,
         45
@@ -22061,6 +22149,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-09-10",
+      "releaseVersion": "26.18",
       "artists": [
         3
       ],
@@ -22698,6 +22787,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-10",
+      "releaseVersion": "26.12",
       "artists": [
         15,
         45
@@ -23748,6 +23838,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-29",
+      "releaseVersion": "26.09",
       "artists": [
         12,
         67
@@ -25905,6 +25996,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-04",
+      "releaseVersion": "26.03",
       "artists": [
         12,
         67
@@ -27225,6 +27317,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-07",
+      "releaseVersion": "26.20",
       "artists": [
         3
       ],
@@ -27585,6 +27678,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-04-01",
+      "releaseVersion": "26.07",
       "isPrestige": 1,
       "artists": [
         15,
@@ -27874,8 +27968,10 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-12-09",
+      "releaseVersion": "26.24",
       "artists": [
-        3
+        12,
+        67
       ],
       "features": [
         2,
@@ -28470,6 +28566,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-11-04",
+      "releaseVersion": "26.22",
       "artists": [
         25
       ],
@@ -28498,6 +28595,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-21",
+      "releaseVersion": "26.21",
       "artists": [
         12,
         125
@@ -29694,6 +29792,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         29
       ],
@@ -30860,6 +30959,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-12-09",
+      "releaseVersion": "26.24",
       "artists": [
         3
       ],
@@ -31316,8 +31416,10 @@
       "championId": 81,
       "rarity": 2,
       "cost": 0,
-      "availability": 4,
+      "availability": 1,
       "lootEligible": 1,
+      "release": "2026-11-04",
+      "releaseVersion": "26.22",
       "isPrestige": 1,
       "artists": [
         3
@@ -31686,6 +31788,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-24",
+      "releaseVersion": "26.13",
       "artists": [
         3
       ],
@@ -32542,6 +32645,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-03-04",
+      "releaseVersion": "26.05",
       "artists": [
         3
       ],
@@ -33325,8 +33429,8 @@
       "championId": 86,
       "rarity": 2,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2025-07-30",
       "artists": [
         25
@@ -33356,6 +33460,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-11-04",
+      "releaseVersion": "26.22",
       "artists": [
         3
       ],
@@ -34391,8 +34496,10 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-12-09",
+      "releaseVersion": "26.24",
       "artists": [
-        3
+        12,
+        56
       ],
       "features": [
         2,
@@ -34651,6 +34758,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         3
       ],
@@ -35396,6 +35504,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-01-08",
+      "releaseVersion": "26.01",
       "artists": [
         42
       ],
@@ -35987,6 +36096,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-01",
+      "releaseVersion": "26.07",
       "artists": [
         15,
         54
@@ -36809,6 +36919,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-04",
+      "releaseVersion": "26.03",
       "artists": [
         42
       ],
@@ -37201,6 +37312,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-08-12",
+      "releaseVersion": "26.16",
       "artists": [
         12,
         67
@@ -37595,6 +37707,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-01-08",
+      "releaseVersion": "26.01",
       "artists": [
         42
       ],
@@ -38950,6 +39063,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-02-19",
+      "releaseVersion": "26.04",
       "artists": [
         15,
         45
@@ -39644,6 +39758,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         15,
         54
@@ -39670,9 +39785,10 @@
       "championId": 104,
       "rarity": 2,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         15,
         44
@@ -39879,6 +39995,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-13",
+      "releaseVersion": "26.10",
       "artists": [
         3
       ],
@@ -40423,9 +40540,10 @@
       "championId": 107,
       "rarity": 2,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2026-02-19",
+      "releaseVersion": "26.04",
       "artists": [
         25
       ],
@@ -40666,6 +40784,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-07",
+      "releaseVersion": "26.20",
       "artists": [
         3
       ],
@@ -40962,6 +41081,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-11-18",
+      "releaseVersion": "26.23",
       "artists": [
         3
       ],
@@ -41736,6 +41856,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-11-04",
+      "releaseVersion": "26.22",
       "artists": [
         3
       ],
@@ -41999,6 +42120,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-04",
+      "releaseVersion": "26.03",
       "artists": [
         15,
         44
@@ -42027,6 +42149,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         12,
         16
@@ -42055,6 +42178,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-08-26",
+      "releaseVersion": "26.17",
       "artists": [
         12,
         67
@@ -42552,6 +42676,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-15",
+      "releaseVersion": "26.08",
       "artists": [
         3
       ],
@@ -43068,6 +43193,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-02-19",
+      "releaseVersion": "26.04",
       "artists": [
         12,
         53
@@ -43096,6 +43222,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-21",
+      "releaseVersion": "26.21",
       "artists": [
         3
       ],
@@ -43302,6 +43429,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         12,
         56
@@ -43487,6 +43615,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-01-08",
+      "releaseVersion": "26.01",
       "artists": [
         15,
         44
@@ -43726,6 +43855,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-02-19",
+      "releaseVersion": "26.04",
       "artists": [
         15,
         70
@@ -43848,6 +43978,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-24",
+      "releaseVersion": "26.13",
       "artists": [
         3
       ],
@@ -43976,6 +44107,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-08-12",
+      "releaseVersion": "26.16",
       "artists": [
         12,
         24
@@ -44235,6 +44367,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-04-30",
+      "releaseVersion": "26.09",
       "artists": [
         15,
         45
@@ -44636,6 +44769,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-24",
+      "releaseVersion": "26.13",
       "artists": [
         3
       ],
@@ -44892,6 +45026,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-29",
+      "releaseVersion": "26.09",
       "artists": [
         12,
         16
@@ -45508,6 +45643,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-08-26",
+      "releaseVersion": "26.17",
       "artists": [
         12,
         53
@@ -45711,6 +45847,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-01",
+      "releaseVersion": "26.07",
       "artists": [
         60
       ],
@@ -45808,6 +45945,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-01-22",
+      "releaseVersion": "26.02",
       "artists": [
         9
       ],
@@ -46018,6 +46156,7 @@
       "availability": 3,
       "lootEligible": 0,
       "release": "2026-01-22",
+      "releaseVersion": "26.02",
       "artists": [
         3
       ],
@@ -46343,6 +46482,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-03-19",
+      "releaseVersion": "26.06",
       "artists": [
         29,
         39
@@ -46371,6 +46511,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-21",
+      "releaseVersion": "26.21",
       "artists": [
         3
       ],
@@ -46767,8 +46908,8 @@
       "championId": 130,
       "rarity": 2,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2025-12-03",
       "artists": [
         12,
@@ -47628,8 +47769,8 @@
       "championId": 133,
       "rarity": 2,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2023-11-08",
       "artists": [
         15,
@@ -47687,6 +47828,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-10-21",
+      "releaseVersion": "26.21",
       "isPrestige": 1,
       "artists": [
         12,
@@ -47984,6 +48126,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-21",
+      "releaseVersion": "26.21",
       "artists": [
         3
       ],
@@ -49104,8 +49247,8 @@
       "championId": 137,
       "rarity": 2,
       "cost": 8,
-      "availability": 1,
-      "lootEligible": 1,
+      "availability": 3,
+      "lootEligible": 0,
       "release": "2025-12-03",
       "artists": [
         3
@@ -49135,8 +49278,10 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-12-09",
+      "releaseVersion": "26.24",
       "artists": [
-        3
+        12,
+        24
       ],
       "features": [
         2,
@@ -49635,6 +49780,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-04",
+      "releaseVersion": "26.03",
       "artists": [
         15,
         44
@@ -49815,6 +49961,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-01-22",
+      "releaseVersion": "26.02",
       "artists": [
         15,
         54
@@ -50455,6 +50602,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-28",
+      "releaseVersion": "26.11",
       "artists": [
         25
       ],
@@ -50791,6 +50939,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-05-13",
+      "releaseVersion": "26.10",
       "artists": [
         15,
         54
@@ -52067,6 +52216,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-01-22",
+      "releaseVersion": "26.02",
       "artists": [
         12,
         24
@@ -52625,6 +52775,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-11-18",
+      "releaseVersion": "26.23",
       "artists": [
         3
       ],
@@ -52837,6 +52988,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-07",
+      "releaseVersion": "26.20",
       "artists": [
         3
       ],
@@ -53440,6 +53592,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-04-01",
+      "releaseVersion": "26.07",
       "artists": [
         9
       ],
@@ -53792,6 +53945,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-07",
+      "releaseVersion": "26.20",
       "artists": [
         3
       ],
@@ -53861,6 +54015,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         12,
         16
@@ -53962,6 +54117,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-09-23",
+      "releaseVersion": "26.19",
       "artists": [
         3
       ],
@@ -54033,6 +54189,7 @@
       "availability": 2,
       "lootEligible": 1,
       "release": "2026-07-15",
+      "releaseVersion": "26.14",
       "artists": [
         12,
         16
@@ -54061,6 +54218,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-24",
+      "releaseVersion": "26.13",
       "isBase": 1,
       "artists": [
         9
@@ -54078,6 +54236,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-24",
+      "releaseVersion": "26.13",
       "artists": [
         69
       ],
@@ -54403,6 +54562,7 @@
       "availability": 1,
       "lootEligible": 1,
       "release": "2026-10-07",
+      "releaseVersion": "26.20",
       "isPrestige": 1,
       "artists": [
         3
@@ -54588,6 +54748,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-02-19",
+      "releaseVersion": "26.04",
       "artists": [
         15,
         43
@@ -54767,6 +54928,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-08-12",
+      "releaseVersion": "26.16",
       "artists": [
         12,
         67
@@ -55020,6 +55182,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-24",
+      "releaseVersion": "26.13",
       "artists": [
         3
       ],
@@ -55277,6 +55440,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-10-07",
+      "releaseVersion": "26.20",
       "artists": [
         15,
         45
@@ -55614,6 +55778,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-06-10",
+      "releaseVersion": "26.12",
       "artists": [
         15,
         45
@@ -55741,6 +55906,7 @@
       "availability": 0,
       "lootEligible": 1,
       "release": "2026-03-19",
+      "releaseVersion": "26.06",
       "artists": [
         12,
         24
