@@ -1,4 +1,5 @@
 {
+  "platform": "lol",
   "id": 267058,
   "name": "剪纸仙灵 娜美",
   "roitName": "Mythmaker Nami",
@@ -34,7 +35,7 @@
     "priceType": "直售",
     "priceTypeChinese": "蛇年限定",
     "priceStartDay": "2025年1月21日",
-    "priceEndDay": "3月1日9:59",
+    "priceEndDay": "2025年3月1日9:59",
     "description": "",
     "hasFullGiftPack": false
   },
@@ -125,7 +126,8 @@
         "priceEndDay": "",
         "description": "",
         "hasFullGiftPack": false,
-        "wildRiftSell": null
+        "wildRiftSell": null,
+        "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-b9b7fec0-6c77-4560-8d56-63f05ffb59ca.jpg"
       },
       "roit": {
         "price": 290,
@@ -347,7 +349,6 @@
     "update": "",
     "updateChinese": "",
     "updateName": "",
-    "video": "26.13"
-  },
-  "platform": "lol"
+    "video": "26.24"
+  }
 }
