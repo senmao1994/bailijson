@@ -1,4 +1,5 @@
 {
+  "platform": "lol",
   "id": 59057,
   "name": "永恒 凯旋英雄 嘉文四世",
   "roitName": "Timeless Victorious Jarvan IV",
@@ -31,7 +32,7 @@
     "price": 0,
     "priceType": "特殊获取",
     "priceTypeChinese": "永恒商城",
-    "priceStartDay": "2027年1月7日",
+    "priceStartDay": "2027年1月7日上线",
     "priceEndDay": "",
     "description": "",
     "hasFullGiftPack": false
@@ -46,6 +47,5 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  },
-  "platform": "lol"
+  }
 }
