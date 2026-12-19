@@ -1,0 +1,51 @@
+{
+  "id": 59004,
+  "name": "凯旋英雄 嘉文四世",
+  "roitName": "Victorious Jarvan IV",
+  "sortName": null,
+  "rarity": "普通",
+  "raritySubType": null,
+  "price": null,
+  "priceUnit": null,
+  "skinline": "赛季",
+  "universe": "胜利诸神",
+  "pushDate": "2011年09月14日",
+  "series": null,
+  "backstory": "凯旋英雄嘉文四世是给2011赛季达到黄金段位或更高的玩家的奖励。作为第一个黄金段位奖励皮肤，嘉文身披银色铠甲，饰以华丽的黄金封边。因中国服务器公测时间晚于第一赛季开启，因此该皮肤向全部玩家开放购买。",
+  "accessories": [],
+  "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin04/images/jarvaniv_splash_uncentered_4.jpg",
+  "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin04/images/jarvaniv_splash_tile_4.jpg",
+  "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin04/images/jarvaniv_splash_centered_4.jpg",
+  "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin04/jarvanivloadscreen_4.jpg",
+  "roit": {
+    "price": 0,
+    "priceType": "赛季奖励",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": ""
+  },
+  "tencentPrice": 6900,
+  "icon": "",
+  "emote": null,
+  "tencent": {
+    "price": 6900,
+    "priceType": "赛季奖励",
+    "priceTypeChinese": "S1赛季皮肤",
+    "priceStartDay": "2011年9月14日",
+    "priceEndDay": "",
+    "description": "2011年直营服第一赛季奖励 2012年9月27日开放直售",
+    "hasFullGiftPack": false
+  },
+  "chromas": [],
+  "formsCount": 0,
+  "forms": [],
+  "tiers": [],
+  "version": {
+    "push": "1.0.0.124",
+    "update": "",
+    "updateChinese": "",
+    "updateName": "",
+    "video": ""
+  },
+  "platform": "lol"
+}
