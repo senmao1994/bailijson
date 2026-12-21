@@ -1,4 +1,5 @@
 {
+  "platform": "lol",
   "id": 60002,
   "name": "胜利女神 伊莉丝",
   "roitName": "Victorious Elise",
@@ -30,7 +31,7 @@
   "tencent": {
     "price": 0,
     "priceType": "",
-    "priceTypeChinese": "限定",
+    "priceTypeChinese": "S3赛季皮肤",
     "priceStartDay": "",
     "priceEndDay": "",
     "description": "",
@@ -46,6 +47,5 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  },
-  "platform": "lol"
+  }
 }
