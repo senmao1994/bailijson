@@ -1,0 +1,51 @@
+{
+  "id": 15008,
+  "name": "胜利女神 希维尔",
+  "roitName": "Victorious Sivir",
+  "sortName": null,
+  "rarity": "史诗",
+  "raritySubType": null,
+  "price": null,
+  "priceUnit": null,
+  "skinline": "胜利",
+  "universe": "胜利诸神",
+  "pushDate": "2015年11月12日",
+  "series": null,
+  "backstory": "胜利女神希维尔是给2015赛季达到黄金段位或以上的玩家的奖励。作为终极战争女神，希维尔穿戴着象征胜利的飞翼头冠，手拿金色战轮。",
+  "accessories": [],
+  "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/images/sivir_splash_uncentered_8.jpg",
+  "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/images/sivir_splash_tile_8.jpg",
+  "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/images/sivir_splash_centered_8.jpg",
+  "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/sivirloadscreen_8.jpg",
+  "roit": {
+    "price": 0,
+    "priceType": "赛季奖励",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": ""
+  },
+  "tencentPrice": 0,
+  "icon": "",
+  "emote": null,
+  "tencent": {
+    "price": 0,
+    "priceType": "赛季奖励",
+    "priceTypeChinese": "S5赛季皮肤",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": "",
+    "hasFullGiftPack": false
+  },
+  "chromas": [],
+  "formsCount": 0,
+  "forms": [],
+  "tiers": [],
+  "version": {
+    "push": "",
+    "update": "5.22",
+    "updateChinese": "",
+    "updateName": "",
+    "video": "27.01"
+  },
+  "platform": "lol"
+}
