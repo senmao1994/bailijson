@@ -1,0 +1,51 @@
+{
+  "id": 15081,
+  "name": "永恒 胜利女神 希维尔",
+  "roitName": "Timeless Victorious Sivir",
+  "sortName": null,
+  "rarity": "神话",
+  "raritySubType": null,
+  "price": "1",
+  "priceUnit": "永恒代币",
+  "skinline": "永恒",
+  "universe": "胜利诸神",
+  "pushDate": null,
+  "series": null,
+  "backstory": null,
+  "accessories": [],
+  "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/images/sivir_splash_uncentered_8.jpg",
+  "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/images/sivir_splash_tile_8.jpg",
+  "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/images/sivir_splash_centered_8.jpg",
+  "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/sivirloadscreen_8.jpg",
+  "roit": {
+    "price": 0,
+    "priceType": "特殊获取",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": ""
+  },
+  "tencentPrice": 0,
+  "icon": "",
+  "emote": null,
+  "tencent": {
+    "price": 0,
+    "priceType": "特殊获取",
+    "priceTypeChinese": "限定",
+    "priceStartDay": "2027.1.7",
+    "priceEndDay": "",
+    "description": "",
+    "hasFullGiftPack": false
+  },
+  "chromas": [],
+  "formsCount": 0,
+  "forms": [],
+  "tiers": [],
+  "version": {
+    "push": "27.01",
+    "update": "",
+    "updateChinese": "",
+    "updateName": "",
+    "video": "27.01"
+  },
+  "platform": "lol"
+}
