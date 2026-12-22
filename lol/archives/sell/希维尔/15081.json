@@ -1,4 +1,5 @@
 {
+  "platform": "lol",
   "id": 15081,
   "name": "永恒 胜利女神 希维尔",
   "roitName": "Timeless Victorious Sivir",
@@ -31,7 +32,7 @@
     "price": 0,
     "priceType": "特殊获取",
     "priceTypeChinese": "限定",
-    "priceStartDay": "2027.1.7",
+    "priceStartDay": "2027年1月7日上线",
     "priceEndDay": "",
     "description": "",
     "hasFullGiftPack": false
@@ -46,6 +47,5 @@
     "updateChinese": "",
     "updateName": "",
     "video": "27.01"
-  },
-  "platform": "lol"
+  }
 }
