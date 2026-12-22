@@ -1,9 +1,10 @@
 {
+  "platform": "lol",
   "id": 15008,
   "name": "胜利女神 希维尔",
   "roitName": "Victorious Sivir",
   "sortName": null,
-  "rarity": "史诗",
+  "rarity": "稀有",
   "raritySubType": null,
   "price": null,
   "priceUnit": null,
@@ -46,6 +47,5 @@
     "updateChinese": "",
     "updateName": "",
     "video": "27.01"
-  },
-  "platform": "lol"
+  }
 }
