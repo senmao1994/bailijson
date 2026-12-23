@@ -1,0 +1,51 @@
+{
+  "id": 57037,
+  "name": "永恒 胜利之树 茂凯",
+  "roitName": "Timeless Victorious Maokai",
+  "sortName": null,
+  "rarity": "神话",
+  "raritySubType": null,
+  "price": "1",
+  "priceUnit": "永恒代币",
+  "skinline": "永恒",
+  "universe": "胜利诸神",
+  "pushDate": null,
+  "series": null,
+  "backstory": "胜利之树茂凯是给2016赛季达到黄金段位或更高的玩家的奖励。胜利之树茂凯将会牢牢扎根，长出金色的枝叶，披挂深蓝与金黄的长袍。",
+  "accessories": [],
+  "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin07/images/maokai_splash_uncentered_7.jpg",
+  "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin07/images/maokai_splash_tile_7.jpg",
+  "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin07/images/maokai_splash_centered_7.jpg",
+  "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin07/maokailoadscreen_7.jpg",
+  "roit": {
+    "price": 0,
+    "priceType": "特殊获取",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": ""
+  },
+  "tencentPrice": 0,
+  "icon": "",
+  "emote": null,
+  "tencent": {
+    "price": 0,
+    "priceType": "特殊获取",
+    "priceTypeChinese": "限定",
+    "priceStartDay": "2027年1月7日",
+    "priceEndDay": "",
+    "description": "",
+    "hasFullGiftPack": false
+  },
+  "chromas": [],
+  "formsCount": 0,
+  "forms": [],
+  "tiers": [],
+  "version": {
+    "push": "27.01",
+    "update": "",
+    "updateChinese": "",
+    "updateName": "",
+    "video": ""
+  },
+  "platform": "lol"
+}
