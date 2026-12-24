@@ -1,0 +1,51 @@
+{
+  "id": 104056,
+  "name": "永恒 胜利枪神 格雷福斯",
+  "roitName": "Timeless Victorious Graves",
+  "sortName": null,
+  "rarity": "神话",
+  "raritySubType": null,
+  "price": "1",
+  "priceUnit": "永恒代币",
+  "skinline": "永恒",
+  "universe": "胜利诸神",
+  "pushDate": null,
+  "series": null,
+  "backstory": "胜利枪神格雷福斯是给2017赛季达到黄金段位或以上的玩家的奖励。这位比尔吉沃特的最高通缉犯要炫耀自己多年的高超抢劫履历，所以要佩戴上标价最高的权贵标志。",
+  "accessories": [],
+  "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin14/images/graves_splash_uncentered_14.jpg",
+  "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin14/images/graves_splash_tile_14.jpg",
+  "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin14/images/graves_splash_centered_14.jpg",
+  "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin14/gravesloadscreen_14.jpg",
+  "roit": {
+    "price": 0,
+    "priceType": "特殊获取",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": ""
+  },
+  "tencentPrice": 0,
+  "icon": "",
+  "emote": null,
+  "tencent": {
+    "price": 0,
+    "priceType": "特殊获取",
+    "priceTypeChinese": "限定",
+    "priceStartDay": "2027年1月7日",
+    "priceEndDay": "",
+    "description": "",
+    "hasFullGiftPack": false
+  },
+  "chromas": [],
+  "formsCount": 0,
+  "forms": [],
+  "tiers": [],
+  "version": {
+    "push": "27.01",
+    "update": "",
+    "updateChinese": "",
+    "updateName": "",
+    "video": ""
+  },
+  "platform": "lol"
+}
