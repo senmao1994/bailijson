@@ -1,0 +1,51 @@
+{
+  "id": 25006,
+  "name": "胜利女神 莫甘娜",
+  "roitName": "Victorious Morgana",
+  "sortName": null,
+  "rarity": "稀有",
+  "raritySubType": null,
+  "price": null,
+  "priceUnit": null,
+  "skinline": "胜利诸神",
+  "universe": "胜利诸神",
+  "pushDate": "2014年11月11日",
+  "series": null,
+  "backstory": "胜利女神莫甘娜是给2014赛季达到黄金段位或以上的玩家的奖励。作为暗影的女王，胜利女神莫甘娜身穿深蓝色铠甲飘过召唤师峡谷，还有华丽的回城动作。",
+  "accessories": [],
+  "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin06/images/morgana_splash_uncentered_6.jpg",
+  "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin06/images/morgana_splash_tile_6.jpg",
+  "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin06/images/morgana_splash_centered_6.jpg",
+  "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin06/morganaloadscreen_6.jpg",
+  "roit": {
+    "price": 0,
+    "priceType": "赛季奖励",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": ""
+  },
+  "tencentPrice": 0,
+  "icon": "",
+  "emote": null,
+  "tencent": {
+    "price": 0,
+    "priceType": "赛季奖励",
+    "priceTypeChinese": "S4赛季皮肤",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": "",
+    "hasFullGiftPack": false
+  },
+  "chromas": [],
+  "formsCount": 0,
+  "forms": [],
+  "tiers": [],
+  "version": {
+    "push": "4.19",
+    "update": "",
+    "updateChinese": "",
+    "updateName": "",
+    "video": ""
+  },
+  "platform": "lol"
+}
