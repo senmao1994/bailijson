@@ -1,0 +1,51 @@
+{
+  "id": 61043,
+  "name": "永恒 胜利女神 奥莉安娜",
+  "roitName": "Timeless Victorious Orianna",
+  "sortName": null,
+  "rarity": "神话",
+  "raritySubType": null,
+  "price": "1",
+  "priceUnit": "永恒代币",
+  "skinline": "永恒",
+  "universe": "胜利诸神",
+  "pushDate": null,
+  "series": null,
+  "backstory": null,
+  "accessories": [],
+  "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin08/images/orianna_splash_uncentered_8.jpg",
+  "squarePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin08/images/orianna_splash_tile_8.jpg",
+  "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin08/images/orianna_splash_centered_8.jpg",
+  "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin08/oriannaloadscreen_8.jpg",
+  "roit": {
+    "price": 0,
+    "priceType": "特殊获取",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": ""
+  },
+  "tencentPrice": 0,
+  "icon": "",
+  "emote": null,
+  "tencent": {
+    "price": 0,
+    "priceType": "特殊获取",
+    "priceTypeChinese": "限定",
+    "priceStartDay": "2027年1月7日",
+    "priceEndDay": "",
+    "description": "",
+    "hasFullGiftPack": false
+  },
+  "chromas": [],
+  "formsCount": 0,
+  "forms": [],
+  "tiers": [],
+  "version": {
+    "push": "27.01",
+    "update": "",
+    "updateChinese": "",
+    "updateName": "",
+    "video": ""
+  },
+  "platform": "lol"
+}
