@@ -51,5 +51,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1a7bX6kEyw",
+      "bvid": "BV1a7bX6kEyw",
+      "title": "【英雄联盟手游】水晶玫瑰 萨勒芬妮 限定·传说皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/d7f2fec3430df48b30248f1251af12622e891dce.jpg",
+      "date": "2026-08-16",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "水晶玫瑰 萨勒芬妮",
+      "wrSkinId": "1003406",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/d7f2fec3430df48b30248f1251af12622e891dce.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

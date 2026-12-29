@@ -16,7 +16,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "91003",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/5c9b856aa325da78e784ba7be377537d9428dbd9.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV15p4y1G7B7",
@@ -29,7 +32,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "91012",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/bc6902fd0dfa949853510191a86fede1925751f2.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1w5411J7Mx",
@@ -42,7 +48,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "91029",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/4ce598e6e795a76f152e1b0e25a53b9f492cf13a.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1Xp4y1W751",
@@ -55,7 +64,11 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "91029",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/49c256a5e3eaa9b71864cacb47d7a9514c7d8dc9.jpg|0",
+      "coverEvidence": "classicLegacy",
+      "archiveRole": "chroma"
     },
     {
       "id": "BV1w34y1h7Kv",
@@ -68,7 +81,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "91038",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/b57eb8a9c1ec66396a03349572a906e498ea2baa.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1TL4y1F7Tr",
@@ -81,7 +97,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "91039",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/06607d1bcf53f3972b342cdeae30335bc952729e.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1bb4y1A7ce",
@@ -94,7 +113,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "91049",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/1d7f4eb410f418a984ac85dfe937a47dda010f19.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1XS9HY4Efq",
@@ -107,7 +129,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "91059",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/741399e6465d75e8bfd95cb17c68e33f17e28506.jpg|0",
+      "coverEvidence": "offsetBadge"
     },
     {
       "id": "BV1cvrCYPEsH",
@@ -116,11 +141,29 @@
       "pic": "http://i0.hdslb.com/bfs/archive/a96d6f0a0cc4f02d07913e77da11e9c213e5299a.jpg",
       "date": "2025-01-09",
       "lastSync": 1784860028,
-      "skinName": "凝辉黯刃",
+      "skinName": "凝辉黯刃 泰隆",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1012808",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/a96d6f0a0cc4f02d07913e77da11e9c213e5299a.jpg|0",
+      "coverEvidence": "classicBadge"
+    },
+    {
+      "id": "BV13f4y1r71a",
+      "bvid": "BV13f4y1r71a",
+      "title": "【英雄联盟】银龙裁决 泰隆 皮肤&炫彩展示 龙年限定 龙刀",
+      "pic": "http://i2.hdslb.com/bfs/archive/b90fbc1f415b8c231d6f7623b269b85522d24825.jpg",
+      "date": "2021-02-04",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "银龙裁决 泰隆",
+      "lolSkinId": "91003",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/b90fbc1f415b8c231d6f7623b269b85522d24825.jpg|0",
+      "coverEvidence": "classicLegacy"
     }
   ]
 }

@@ -286,5 +286,23 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1uU4y1P7UA",
+      "bvid": "BV1uU4y1P7UA",
+      "title": "【英雄联盟】五杀摇滚Ⅲ：遗失的章节 凯尔 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/6048d6ac60fbd1629611d76fc7ffca9cddbd7a27.jpg",
+      "date": "2021-09-03",
+      "lastSync": 1784871917,
+      "category": "skin",
+      "platform": "lol",
+      "videoVersion": "2.0",
+      "skinName": "五杀摇滚 III：遗失的章节 凯尔",
+      "lolSkinId": "10033",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/6048d6ac60fbd1629611d76fc7ffca9cddbd7a27.jpg|0",
+      "coverEvidence": "watermarked"
+    }
+  ]
 }

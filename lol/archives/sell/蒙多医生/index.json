@@ -7,14 +7,14 @@
       "pic": "http://i2.hdslb.com/bfs/archive/6235437efb8242c7bd05b9db6c8e11a087319ee3.jpg",
       "date": "2023-09-12",
       "lastSync": 1784998777,
-      "skinName": "祖安狂人",
+      "skinName": "妖怪艺术家 蒙多医生",
       "category": "skin",
       "platform": "lol",
-      "reviewReason": "英雄、平台或皮肤编号待核对",
-      "sourceIds": [
-        "36000"
-      ],
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "lolSkinId": "36021",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/6235437efb8242c7bd05b9db6c8e11a087319ee3.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1qq4y1E7Vg",
@@ -27,7 +27,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "36003",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/e92f83034658618e0654feba6cbf1424a97c8000.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1MK411k7ZP",
@@ -40,7 +43,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "36010",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/41301888d1ae88c7f1e2c9e17806c32e10f2472b.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1HvcWecE5h",
@@ -49,11 +55,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/c715faf3e8bf05d446745f407ca220a20d7fa226.jpg",
       "date": "2025-01-11",
       "lastSync": 1784998777,
-      "skinName": "赤影磷火",
+      "skinName": "赤影磷火 蒙多医生",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1006206",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/c715faf3e8bf05d446745f407ca220a20d7fa226.jpg|0",
+      "coverEvidence": "classicBadge"
     }
   ]
 }

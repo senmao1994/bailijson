@@ -241,7 +241,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "67025",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/ba696168449545e4bd8add27893aaca689dfd3e0.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1Ha411K7et",
+      "bvid": "BV1Ha411K7et",
+      "title": "【英雄联盟】光明哨兵 薇恩 T2皮肤 特效&3D展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/6413463f15ce2c2f38f2b776b6107d2031d83548.jpg",
+      "date": "2022-08-03",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "光明哨兵 薇恩",
+      "lolSkinId": "67025",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/6413463f15ce2c2f38f2b776b6107d2031d83548.jpg|0",
+      "coverEvidence": "classicLegacy"
     }
   ]
 }

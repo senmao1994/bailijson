@@ -18,23 +18,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "127004",
-      "videoVersion": "待核对"
-    },
-    {
-      "id": "BV1QL411V7TK",
-      "bvid": "BV1QL411V7TK",
-      "title": "【英雄联盟】青花瓷：蛇 丽桑卓 T3皮肤 特效&3D展示",
-      "pic": "http://i1.hdslb.com/bfs/archive/1224015d9822cc164c762f3e8fbaff6896d86572.jpg",
-      "date": "2022-01-06",
-      "lastSync": 1784859580,
-      "skinName": "冰霜女巫",
-      "category": "skin",
-      "platform": "lol",
-      "reviewReason": "英雄、平台或皮肤编号待核对",
-      "sourceIds": [
-        "127000"
-      ],
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/73ba8706e0662fafdc354f730b90b3430fec13ee.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1WP411g7E8",
@@ -47,7 +34,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "127034",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/6084280138e4cdb258b507cef2aaff37a88744e2.jpg|0",
+      "coverEvidence": "classicLegacy"
     }
   ]
 }

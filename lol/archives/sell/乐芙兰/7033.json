@@ -58,7 +58,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "7033",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/f25bfcb8c138a383de91455fe7adc95f093235fd.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1vg411M7Sa",
+      "bvid": "BV1vg411M7Sa",
+      "title": "【英雄联盟】至臻 魔女 乐芙兰 神话皮肤正式版展示 妖姬",
+      "pic": "http://i1.hdslb.com/bfs/archive/68a0f750be81a9b27066b37ddbf766a0ed4947c4.jpg",
+      "date": "2021-07-24",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "至臻 魔女 乐芙兰",
+      "lolSkinId": "7033",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/68a0f750be81a9b27066b37ddbf766a0ed4947c4.jpg|0",
+      "coverEvidence": "classicBadge"
     }
   ]
 }

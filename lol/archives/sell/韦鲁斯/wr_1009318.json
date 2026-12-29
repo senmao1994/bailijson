@@ -55,5 +55,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV12YQcBgEFv",
+      "bvid": "BV12YQcBgEFv",
+      "title": "【英雄联盟手游】斗魂无双 韦鲁斯 史诗·宝典皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/821b8d44e956501054cf461e2fbc505df184506b.jpg",
+      "date": "2026-04-10",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "斗魂无双 韦鲁斯",
+      "wrSkinId": "1009318",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/821b8d44e956501054cf461e2fbc505df184506b.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

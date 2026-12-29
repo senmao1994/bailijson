@@ -425,7 +425,7 @@
     {
       "id": "BV1HH4y1V7ey",
       "bvid": "BV1HH4y1V7ey",
-      "title": "【英雄联盟】至高天 阿卡丽 T3皮肤/全炫彩 正式版展示",
+      "title": "【英雄联盟】至高天 阿卡丽 史诗皮肤 全炫彩正式版",
       "pic": "http://i1.hdslb.com/bfs/archive/4a51bdbf67ba67e59c06857aad06c7dd330b8856.jpg",
       "date": "2024-05-02",
       "lastSync": 1785117609,
@@ -433,7 +433,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "84082",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/4a51bdbf67ba67e59c06857aad06c7dd330b8856.jpg|0",
+      "coverEvidence": "classicBadge"
     }
   ]
 }

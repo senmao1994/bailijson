@@ -59,11 +59,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/7969d00edeef9743cb816c9b14b38ddd92d58137.jpg",
       "date": "2025-12-12",
       "lastSync": 1784860438,
-      "skinName": "山海绘卷",
+      "skinName": "山海绘卷 纳尔",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1007804",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/7969d00edeef9743cb816c9b14b38ddd92d58137.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

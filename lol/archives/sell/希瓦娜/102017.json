@@ -414,7 +414,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "102017",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/a28a6ba1126cdc80ff35109265e954a37eb6e8af.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1zj411B7KF",
+      "bvid": "BV1zj411B7KF",
+      "title": "【英雄联盟】玉剑传说 舞龙卫 希瓦娜 T3皮肤/全炫彩 正式版展示 龙女",
+      "pic": "http://i2.hdslb.com/bfs/archive/75ccb63b791c969bf98e966ec040838719b82d70.jpg",
+      "date": "2023-08-15",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "玉剑传说 舞龙卫",
+      "lolSkinId": "102017",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/75ccb63b791c969bf98e966ec040838719b82d70.jpg|0",
+      "coverEvidence": "classicBadge"
     }
   ]
 }

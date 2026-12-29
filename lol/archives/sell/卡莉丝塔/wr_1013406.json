@@ -50,5 +50,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1JBnh6gEgW",
+      "bvid": "BV1JBnh6gEgW",
+      "title": "【英雄联盟手游】女帝 卡莉丝塔 史诗皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/60817a453cfeca180efdf95266695e2710e5bf1f.jpg",
+      "date": "2026-10-23",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "女帝 卡莉丝塔",
+      "wrSkinId": "1013406",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/60817a453cfeca180efdf95266695e2710e5bf1f.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

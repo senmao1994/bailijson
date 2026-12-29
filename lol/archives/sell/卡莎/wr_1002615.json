@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1qkxX6yE2S",
+      "bvid": "BV1qkxX6yE2S",
+      "title": "【英雄联盟手游】K/DA Heatbringer 卡莎 史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/7a5824e261ad2793d44fa36452c2f0f02a1831e1.jpg",
+      "date": "2026-11-04",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "K/DA HEATBRINGER 卡莎",
+      "wrSkinId": "1002615",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/7a5824e261ad2793d44fa36452c2f0f02a1831e1.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

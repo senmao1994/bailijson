@@ -63,11 +63,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/2887d015acf7c3362b7c86713857616bf49aef4e.jpg",
       "date": "2026-04-10",
       "lastSync": 1784858171,
-      "skinName": "斗魂无双",
+      "skinName": "斗魂无双 维克托",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1014404",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/2887d015acf7c3362b7c86713857616bf49aef4e.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

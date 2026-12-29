@@ -456,7 +456,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "7020",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/bba18ed4e08b1539877a88b3b72f3c57e49fd32a.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1Zw411w7m6",
+      "bvid": "BV1Zw411w7m6",
+      "title": "【英雄联盟】魔女 乐芙兰 T3皮肤/全炫彩 正式版展示 妖姬",
+      "pic": "http://i2.hdslb.com/bfs/archive/2cd347dab455ee68415d84530837a500c8be183f.jpg",
+      "date": "2023-10-08",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "魔女 乐芙兰",
+      "lolSkinId": "7020",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/2cd347dab455ee68415d84530837a500c8be183f.jpg|0",
+      "coverEvidence": "classicBadge"
     }
   ]
 }

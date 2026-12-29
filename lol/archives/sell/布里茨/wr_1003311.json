@@ -62,11 +62,14 @@
       "pic": "http://i2.hdslb.com/bfs/archive/8d81e113f53a8bffb08871f06b6dfab90c25b559.jpg",
       "date": "2026-06-18",
       "lastSync": 1784856664,
-      "skinName": "青花茨",
+      "skinName": "青花茨 布里茨",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1003311",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/8d81e113f53a8bffb08871f06b6dfab90c25b559.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

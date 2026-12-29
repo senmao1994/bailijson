@@ -84,5 +84,24 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1SH1BYGEF2",
+      "bvid": "BV1SH1BYGEF2",
+      "title": "【英雄联盟】 提莫 约德尔人的一大步 史诗皮肤 视觉更新2024 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/8c8e4c674810d8c978600bfbc0daa3e48ac3a2d5.jpg",
+      "author": "白礼白里白",
+      "date": "2024-10-06",
+      "lastSync": 1785575539,
+      "skinName": "提莫:'约德尔人的一大步'",
+      "category": "skin",
+      "platform": "lol",
+      "videoVersion": "2.0",
+      "lolSkinId": "17004",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/8c8e4c674810d8c978600bfbc0daa3e48ac3a2d5.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

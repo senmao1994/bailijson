@@ -17,7 +17,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "23006",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/71456cf1d4cc1c400aa0cb5b2d438392667348f6.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1GU4y1h7V4",
@@ -30,7 +33,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "23010",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/c362c307c1344f921c3a94829229496bdd81322b.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1PJ4m1e7dG",
@@ -39,14 +45,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/6af088ceb3a93d5aa6064a3eb2cd090a8d5dd477.jpg",
       "date": "2024-02-18",
       "lastSync": 1784856690,
-      "skinName": "蛮族之王",
+      "skinName": "胜利之王 泰达米尔",
       "category": "skin",
       "platform": "lol",
-      "reviewReason": "英雄、平台或皮肤编号待核对",
-      "sourceIds": [
-        "23000"
-      ],
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "lolSkinId": "23027",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/6af088ceb3a93d5aa6064a3eb2cd090a8d5dd477.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1pXeDzUEJK",
@@ -59,7 +65,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "23037",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/2ed116bf87de5f6730f61e515fca082e489af9e8.jpg|0",
+      "coverEvidence": "offsetBadge"
     },
     {
       "id": "BV1pH4y1m7a4",
@@ -68,11 +77,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/35ab84f0982915ca9e7a9fcf855a5f42e70ca9f6.jpg",
       "date": "2023-09-22",
       "lastSync": 1784856690,
-      "skinName": "沧浪破云",
+      "skinName": "沧浪破云 泰达米尔",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1001508",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/35ab84f0982915ca9e7a9fcf855a5f42e70ca9f6.jpg|0",
+      "coverEvidence": "partial"
     }
   ]
 }

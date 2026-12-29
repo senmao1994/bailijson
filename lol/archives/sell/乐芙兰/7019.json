@@ -151,7 +151,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "7019",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/6bd4d56da937602f1976ac16fb763b21f09a4f90.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1jr4y1b7eN",
+      "bvid": "BV1jr4y1b7eN",
+      "title": "【英雄联盟】IG Rookie 乐芙兰 S8全球总决赛冠军纪念皮肤 特效&3D 展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/b2888f8b416e907454f3a5b0ba440331d12c146f.jpg",
+      "date": "2022-05-15",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "iG 乐芙兰",
+      "lolSkinId": "7019",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/b2888f8b416e907454f3a5b0ba440331d12c146f.jpg|0",
+      "coverEvidence": "classicLegacy"
     }
   ]
 }

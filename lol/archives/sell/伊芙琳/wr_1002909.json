@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1hfxR6rEZH",
+      "bvid": "BV1hfxR6rEZH",
+      "title": "【英雄联盟手游】K/DA Heatbringer 伊芙琳 史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/c1739c89c58428bc2f924b111c08a87a9578ff72.jpg",
+      "date": "2026-11-05",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "K/DA HEATBRINGER 伊芙琳",
+      "wrSkinId": "1002909",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/c1739c89c58428bc2f924b111c08a87a9578ff72.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

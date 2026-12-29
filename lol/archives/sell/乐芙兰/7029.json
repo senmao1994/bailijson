@@ -192,7 +192,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "7029",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/59c2b7b1af8996ec016acb1daf566eccdc1cb253.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1bd4y1u7zz",
+      "bvid": "BV1bd4y1u7zz",
+      "title": "【英雄联盟】冠军蔷薇 乐芙兰（妖姬） T3皮肤/全炫彩 特效&3D展示 2020全球总决赛",
+      "pic": "http://i0.hdslb.com/bfs/archive/6609f100d2103c8547c5d107bc0fb532d25cec89.jpg",
+      "date": "2022-09-15",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "冠军蔷薇 乐芙兰",
+      "lolSkinId": "7029",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/6609f100d2103c8547c5d107bc0fb532d25cec89.jpg|0",
+      "coverEvidence": "classicLegacy"
     }
   ]
 }

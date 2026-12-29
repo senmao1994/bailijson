@@ -18,7 +18,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "518001",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/9bba1d1581f4cff5f733a4c988432f3467c3985f.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV13Y411S7QP",
@@ -31,7 +34,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "518010",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/c9bd6c9d28577495c285a0cdc37966b81b0c49a8.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1jT41117mg",
@@ -44,7 +50,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "518011",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/400a1cb81e22f58c0ceaa561c279af9badf92861.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1AT411Z74p",
@@ -57,7 +66,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "518012",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/c3480c14c9f5aa88b453aa3c843b95bdc686de38.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1c34y147bR",
@@ -66,11 +78,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/ee415b2b9cec5f081c5af5bf397bb2198d9e5311.jpg",
       "date": "2022-03-23",
       "lastSync": 1785033360,
-      "skinName": "至臻 星之守护者 妮蔻",
+      "skinName": "至臻 星之守护者 妮蔻 (2022)",
       "category": "skin",
       "platform": "lol",
-      "lolSkinId": "518011",
-      "videoVersion": "待核对"
+      "lolSkinId": "518021",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/ee415b2b9cec5f081c5af5bf397bb2198d9e5311.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1S84y1B7u2",
@@ -83,7 +98,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "518022",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/f6f7998233c8fb197f4bf5a6843a59ff45973f52.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1534y1K7GT",
@@ -96,7 +114,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "518031",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/1bf135ec69ec363b5ab0824da41f351b60635c73.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1M32KYXEUZ",
@@ -109,7 +130,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "518040",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/98a7a6b1ab97e582619da9094a3ac9e8664de121.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV16FWdzPEk6",
@@ -122,7 +146,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "518049",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/50c1a594ed47d118fec0e3dc5d25850a0c666974.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

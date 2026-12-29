@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Mzn86DEcG",
+      "bvid": "BV1Mzn86DEcG",
+      "title": "【英雄联盟手游】女帝 希维尔 传说皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/35bc252b22dcccfc861c80f9d305d264263b6e4c.jpg",
+      "date": "2026-10-23",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "女帝 希维尔",
+      "wrSkinId": "1010706",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/35bc252b22dcccfc861c80f9d305d264263b6e4c.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

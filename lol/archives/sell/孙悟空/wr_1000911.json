@@ -60,11 +60,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/d06788e6d5bc3932d25f12f5e023d95e41573a1b.jpg",
       "date": "2026-01-02",
       "lastSync": 1784860343,
-      "skinName": "斗魂无双",
+      "skinName": "斗魂无双 孙悟空",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1000911",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/d06788e6d5bc3932d25f12f5e023d95e41573a1b.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

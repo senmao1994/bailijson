@@ -64,11 +64,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/9d02be0b00fcb7743fc31cd5bf9c6ee1a6431fc1.jpg",
       "date": "2026-06-20",
       "lastSync": 1783695235,
-      "skinName": "灭迹行者",
+      "skinName": "灭迹行者 烬",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1002206",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/9d02be0b00fcb7743fc31cd5bf9c6ee1a6431fc1.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

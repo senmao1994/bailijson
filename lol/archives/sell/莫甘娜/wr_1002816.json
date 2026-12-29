@@ -51,5 +51,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1PZ3g6eELa",
+      "bvid": "BV1PZ3g6eELa",
+      "title": "【英雄联盟手游】碧空悠游 莫甘娜 夏日限定·史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/ea0b3c6d72c3997346572395fa7951bf2a149611.jpg",
+      "date": "2026-07-25",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "碧空悠游 莫甘娜",
+      "wrSkinId": "1002816",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/ea0b3c6d72c3997346572395fa7951bf2a149611.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

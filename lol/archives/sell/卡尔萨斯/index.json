@@ -11,7 +11,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "30005",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/d7e2b3875627b4677d484ae5177a4b495252c898.jpg|0",
+      "coverEvidence": "offsetBadge"
     },
     {
       "id": "BV11s4y1C7Hj",
@@ -24,7 +27,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "30026",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/9df6e6fd18689bee96203756ae365c3cced759be.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1Ug411V7ER",
@@ -33,14 +39,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/e662dff04351e237847b277ee1ce9e9e6858d12b.jpg",
       "date": "2021-09-06",
       "lastSync": 1784877475,
-      "skinName": "死亡颂唱者",
+      "skinName": "五杀摇滚 III：遗失的章节 卡尔萨斯",
       "category": "skin",
       "platform": "lol",
-      "reviewReason": "英雄、平台或皮肤编号待核对",
-      "sourceIds": [
-        "30000"
-      ],
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "lolSkinId": "30017",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/e662dff04351e237847b277ee1ce9e9e6858d12b.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1ZbnPzrE7a",
@@ -53,7 +59,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "30035",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/7719c8083cf93e58b0f20d586ffbf4c65ce181b3.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

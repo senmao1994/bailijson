@@ -54,5 +54,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV19y411i7r1",
+      "bvid": "BV19y411i7r1",
+      "title": "【英雄联盟手游】水晶玫瑰 弗拉基米尔 史诗·限定皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/c671bdbec4f65837bf1168a8924c0863e6186245.jpg",
+      "date": "2024-08-11",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "水晶玫瑰 弗拉基米尔",
+      "wrSkinId": "1009004",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/c671bdbec4f65837bf1168a8924c0863e6186245.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

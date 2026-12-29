@@ -163,7 +163,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "147001",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/252d28b1301ccb04d5126b54f3e92b02a99687e0.jpg|0",
+      "coverEvidence": "classicLegacy"
+    },
+    {
+      "id": "BV1qPeS6pEpm",
+      "bvid": "BV1qPeS6pEpm",
+      "title": "【英雄联盟】K/DA ALL OUT 萨勒芬妮 终极皮肤 全形态正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/5cbbacc526e41754cf9e93afe5df4ae97b2c2ef0.jpg",
+      "date": "2026-09-18",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "K/DA ALL OUT 萨勒芬妮 独立音乐人",
+      "lolSkinId": "147001",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/5cbbacc526e41754cf9e93afe5df4ae97b2c2ef0.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

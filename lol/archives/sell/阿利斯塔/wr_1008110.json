@@ -64,11 +64,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/36c306eb22d4228c6f147110aaa9264a372ee0d8.jpg",
       "date": "2026-03-27",
       "lastSync": 1785925007,
-      "skinName": "朝九晚五",
+      "skinName": "朝九晚五 阿利斯塔",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1008110",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/36c306eb22d4228c6f147110aaa9264a372ee0d8.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

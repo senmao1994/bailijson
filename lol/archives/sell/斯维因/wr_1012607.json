@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1AjaS6tEhv",
+      "bvid": "BV1AjaS6tEhv",
+      "title": "【英雄联盟手游】赤壁风华 霸业 斯维因 限定·传说皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/798dc9069d9dbf26ccee9ad4dc7fdadb6790a8de.jpg",
+      "date": "2026-10-02",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "赤壁风华 霸业 斯维因",
+      "wrSkinId": "1012607",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/798dc9069d9dbf26ccee9ad4dc7fdadb6790a8de.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

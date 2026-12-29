@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV19zJ86dEn6",
+      "bvid": "BV19zJ86dEn6",
+      "title": "【英雄联盟手游】巅峰对决 沃利贝尔 神话皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/fbdc4a3548dea1e09189e245d8f59441671f15f7.jpg",
+      "date": "2026-10-17",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "巅峰对决 沃利贝尔",
+      "wrSkinId": "1005808",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/fbdc4a3548dea1e09189e245d8f59441671f15f7.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

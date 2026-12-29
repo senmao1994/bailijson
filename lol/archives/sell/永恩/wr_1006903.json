@@ -51,5 +51,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1mKbQ6wErA",
+      "bvid": "BV1mKbQ6wErA",
+      "title": "【英雄联盟手游】水晶玫瑰 永恩 限定·史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/080ea53a3cc24a2da5809e165184110c7e41a65e.jpg",
+      "date": "2026-08-16",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "水晶玫瑰 永恩",
+      "wrSkinId": "1006903",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/080ea53a3cc24a2da5809e165184110c7e41a65e.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

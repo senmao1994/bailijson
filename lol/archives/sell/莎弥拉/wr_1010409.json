@@ -60,11 +60,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/04765d4b0ded729e08b9f639abff93a27e2fad6d.jpg",
       "date": "2026-05-31",
       "lastSync": 1784857003,
-      "skinName": "灰烬骑士",
+      "skinName": "灰烬骑士 莎弥拉",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1010409",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/04765d4b0ded729e08b9f639abff93a27e2fad6d.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

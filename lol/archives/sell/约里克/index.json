@@ -18,7 +18,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "83004",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/6eac416099a98477da15b7ab4fdc140647081ee4.jpg|0",
+      "coverEvidence": "partial"
     },
     {
       "id": "BV1wf4y1n76w",
@@ -27,14 +30,14 @@
       "pic": "http://i2.hdslb.com/bfs/archive/72455ae020e7d140366436ec3bfa983ee2231ba1.jpg",
       "date": "2021-09-08",
       "lastSync": 1784999503,
-      "skinName": "牧魂人",
+      "skinName": "五杀摇滚 III：遗失的章节 约里克",
       "category": "skin",
       "platform": "lol",
-      "reviewReason": "英雄、平台或皮肤编号待核对",
-      "sourceIds": [
-        "83000"
-      ],
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "lolSkinId": "83021",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/72455ae020e7d140366436ec3bfa983ee2231ba1.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1AT411K7xp",
@@ -47,7 +50,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "83030",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/e66600d6c23074d42930db4d7de1b43f9d3d6a1f.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1bCyYYfEiB",
@@ -60,7 +66,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "83040",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/f82d875cf1cb1c161f2273fc0e521378ba02320f.jpg|0",
+      "coverEvidence": "offsetBadge"
     },
     {
       "id": "BV1c479zjED6",
@@ -73,7 +82,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "83050",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/c8a0eda0636c5f20a53f5917e869d2c2129b1486.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

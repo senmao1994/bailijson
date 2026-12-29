@@ -64,11 +64,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/003ce2164b65e6cb449dc877ee93bfcb27378e7b.jpg",
       "date": "2026-05-03",
       "lastSync": 1784857072,
-      "skinName": "极速虹影",
+      "skinName": "极速虹影 艾瑞莉娅",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1009413",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/003ce2164b65e6cb449dc877ee93bfcb27378e7b.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

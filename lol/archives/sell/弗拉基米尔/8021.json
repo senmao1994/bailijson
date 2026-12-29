@@ -398,5 +398,22 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.06"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1cBB4Y7EYk",
+      "bvid": "BV1cBB4Y7EYk",
+      "title": "【英雄联盟】波江星神 弗拉基米尔 史诗皮肤 全炫彩正式版展示 吸血鬼",
+      "pic": "http://i0.hdslb.com/bfs/archive/69a5b8679d7a79587f5776ff23cb92226a1ae84d.jpg",
+      "date": "2024-11-24",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "波江星神 弗拉基米尔",
+      "lolSkinId": "8021",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/69a5b8679d7a79587f5776ff23cb92226a1ae84d.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

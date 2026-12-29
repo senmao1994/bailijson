@@ -14,14 +14,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/07d9cdcce5c85f601cade047ad638261fdacec57.jpg",
       "date": "2021-03-18",
       "lastSync": 1784856664,
-      "skinName": "蒸汽机器人",
+      "skinName": "太空律动 “猫猫” 布里和里茨",
       "category": "skin",
       "platform": "lol",
-      "reviewReason": "英雄、平台或皮肤编号待核对",
-      "sourceIds": [
-        "53000"
-      ],
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "lolSkinId": "53029",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/07d9cdcce5c85f601cade047ad638261fdacec57.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV14V4y1u7CE",
@@ -34,7 +34,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "53047",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/f650df30fde2a08c7d8c9781f617816b2fa7ace6.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1iu411F7vt",
@@ -47,7 +50,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "53056",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/8747845b9e330e0614862fdeef59829b59bc3642.jpg|0",
+      "coverEvidence": "classicBadge"
     }
   ]
 }

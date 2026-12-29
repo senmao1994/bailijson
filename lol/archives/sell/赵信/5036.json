@@ -456,7 +456,40 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "5036",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/a464244ddafb847d5b262e386885a8869d70be96.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1nb4y1H7qQ",
+      "bvid": "BV1nb4y1H7qQ",
+      "title": "【英雄联盟】猛虎下山 赵信 全炫彩 虎年限定 特效&3D展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/5a67945d77ffd2cdda3e5081110e5b9bc09216e2.jpg",
+      "date": "2022-01-09",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "猛虎下山 赵信",
+      "lolSkinId": "5036",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/5a67945d77ffd2cdda3e5081110e5b9bc09216e2.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1HL411V7b8",
+      "bvid": "BV1HL411V7b8",
+      "title": "【英雄联盟】猛虎下山 赵信 虎年限定皮肤 特效&3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/bb639e6e5d4fe22ff22ffc85107d7ad68754ebd0.jpg",
+      "date": "2022-01-07",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "猛虎下山 赵信",
+      "lolSkinId": "5036",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/bb639e6e5d4fe22ff22ffc85107d7ad68754ebd0.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

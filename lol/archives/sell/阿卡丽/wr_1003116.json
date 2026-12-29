@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1iSxR6mErK",
+      "bvid": "BV1iSxR6mErK",
+      "title": "【英雄联盟手游】K/DA Heatbringer 阿卡丽 传说皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/c4cb4456780aefc7a1981d009dcfb2e62d7ab7b7.jpg",
+      "date": "2026-11-05",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "K/DA HEATBRINGER 阿卡丽",
+      "wrSkinId": "1003116",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/c4cb4456780aefc7a1981d009dcfb2e62d7ab7b7.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

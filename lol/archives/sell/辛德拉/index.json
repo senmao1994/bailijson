@@ -24,7 +24,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "134005",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/c042b5efbf424d35910138d59eb93a3299a4da36.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1eL4y1N7gf",
@@ -37,7 +40,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "134007",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/60c688af0549b0bfdf6c1164ee26f3f125375deb.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1x8411W7hS",
@@ -50,7 +56,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "134016",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/23d4141beaca9757a923a9bcd9af72ded4a37404.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV14D4y1y7DH",
@@ -63,7 +72,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "134044",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/90ee4b7916494de657acd611c5423c006bcaed71.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1Dq4y1o7ce",
@@ -76,7 +88,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "134025",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/e47947dfb4eb796c6ae51253b8060c54952aa203.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1wN4y1M7g3",
@@ -89,7 +104,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "134006",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/11ad591b15d2b391496e16d53ce672fad9a74140.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1UB4y1Y7kQ",
@@ -102,7 +120,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "134034",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/851a19fa347a535bcbe26fa3cfddde9fe1967b22.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1q84y197zK",
@@ -115,7 +136,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "134054",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/c136afed10108fdc0de3dc8d433b646cc928ec3d.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1qMwCe5EtF",
@@ -128,7 +152,40 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "134065",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/d613b59cc8e84966143f268fd06cb34cefdd71d2.jpg|0",
+      "coverEvidence": "classicBadge"
+    },
+    {
+      "id": "BV1rU4y1476q",
+      "bvid": "BV1rU4y1476q",
+      "title": "【皮肤档案】幽梦玫瑰 辛德拉 全炫彩 1.0特效&3D展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/67a8644a998e64bb77dfa66b4461ac253c8d25db.jpg",
+      "date": "2021-01-24",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "幽梦玫瑰 辛德拉",
+      "lolSkinId": "134016",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/67a8644a998e64bb77dfa66b4461ac253c8d25db.jpg|0",
+      "coverEvidence": "classicLegacy"
+    },
+    {
+      "id": "BV1v54y1s7Ry",
+      "bvid": "BV1v54y1s7Ry",
+      "title": "【皮肤档案】幽梦玫瑰 辛德拉 2021情人节皮肤 1.0特效&3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/e7940074f0afc2b820c064efc8c480c537948d11.jpg",
+      "date": "2021-01-21",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "幽梦玫瑰 辛德拉",
+      "lolSkinId": "134016",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/e7940074f0afc2b820c064efc8c480c537948d11.jpg|0",
+      "coverEvidence": "classicLegacy"
     }
   ]
 }

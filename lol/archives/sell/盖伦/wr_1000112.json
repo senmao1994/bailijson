@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV13Bam6vEAJ",
+      "bvid": "BV13Bam6vEAJ",
+      "title": "【英雄联盟手游】威震逍遥津 盖伦 神话·臻宝皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/e8c778499167069c689f57c78c6c8b6ea0023730.jpg",
+      "date": "2026-10-02",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "威震逍遥津 盖伦",
+      "wrSkinId": "1000112",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/e8c778499167069c689f57c78c6c8b6ea0023730.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

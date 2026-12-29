@@ -51,5 +51,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1BGkazkEPx",
+      "bvid": "BV1BGkazkEPx",
+      "title": "【英雄联盟手游】宇航员 薇古丝 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/c7d28de05096eafd2de7110882ac8e98f53853ab.jpg",
+      "date": "2026-12-05",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "宇航员 薇古丝",
+      "wrSkinId": "1014108",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/c7d28de05096eafd2de7110882ac8e98f53853ab.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

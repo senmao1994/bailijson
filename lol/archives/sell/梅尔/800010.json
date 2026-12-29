@@ -114,7 +114,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "800010",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/d47fa5058bdb6d066368fced1411ff67656e5718.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1KaWg6vESX",
+      "bvid": "BV1KaWg6vESX",
+      "title": "【英雄联盟】至臻 北极星神 梅尔 中型更新(2026) 神话皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/46f4ac98d2f6e2886303c8368c86051754284d2b.jpg",
+      "date": "2026-11-10",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "至臻 北极星神 梅尔",
+      "lolSkinId": "800010",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/46f4ac98d2f6e2886303c8368c86051754284d2b.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

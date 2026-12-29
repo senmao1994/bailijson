@@ -50,5 +50,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1zUbC68E3s",
+      "bvid": "BV1zUbC68E3s",
+      "title": "【英雄联盟手游】水晶玫瑰 蕾欧娜 限定·史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/baac195274f70881fbf89623ea6723d6f71eec04.jpg",
+      "date": "2026-08-15",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "水晶玫瑰 蕾欧娜",
+      "wrSkinId": "1004410",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/baac195274f70881fbf89623ea6723d6f71eec04.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

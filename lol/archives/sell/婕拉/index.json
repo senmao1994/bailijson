@@ -19,7 +19,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "143005",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/5b11ffdcc8734058a8ea9898827b0ce43ae93dc3.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1dj411V78X",
@@ -32,7 +35,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "143006",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/edbe3628f39c80784c9e927c9334d762b4c01310.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1MP4y1W7fw",
@@ -45,7 +51,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "143016",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/3c94f65de21df2965ae0239dbd7f9a9797460040.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1CT411S7Fz",
@@ -58,7 +67,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "143007",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/9f2b8378bb06726e823c83a8859ac691994da265.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1dR4y1m7bq",
@@ -71,7 +83,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "143036",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/b6737af13e4cb3619a68b327a8e0ebf6a25be0bd.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV12F411D7TW",
@@ -84,7 +99,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "143046",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/c4ec662cb65d4be564689f3a76a3293336b3cd8a.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1Az421C77b",
@@ -97,7 +115,40 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "143055",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/8e28d4ec0a0f97a522246a0d6fb2f2048a92dea7.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1Lt4y167E2",
+      "bvid": "BV1Lt4y167E2",
+      "title": "【英雄联盟】水晶玫瑰 婕拉 2021情人节限定 全炫彩 特效＆3D展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/1d97f8f2db8ec70c318d14a991aec6605b955f21.jpg",
+      "date": "2021-01-23",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "水晶玫瑰 婕拉",
+      "lolSkinId": "143007",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/1d97f8f2db8ec70c318d14a991aec6605b955f21.jpg|0",
+      "coverEvidence": "partial"
+    },
+    {
+      "id": "BV1Qf4y1k7t7",
+      "bvid": "BV1Qf4y1k7t7",
+      "title": "【英雄联盟】水晶玫瑰 婕拉 2021情人节限定 特效&3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/3b66eebf579c2e6dea6eae188fa9ccb96c3f58ac.jpg",
+      "date": "2021-01-21",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "水晶玫瑰 婕拉",
+      "lolSkinId": "143007",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/3b66eebf579c2e6dea6eae188fa9ccb96c3f58ac.jpg|0",
+      "coverEvidence": "partial"
     }
   ]
 }

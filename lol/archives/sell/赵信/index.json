@@ -93,11 +93,14 @@
       "pic": "http://i2.hdslb.com/bfs/archive/5930890be4d78e8dc0cf43705d50c757f4c8c7f5.jpg",
       "date": "2023-07-26",
       "lastSync": 1783787991,
-      "skinName": "斗魂无双",
+      "skinName": "斗魂无双 赵信",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1001607",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/5930890be4d78e8dc0cf43705d50c757f4c8c7f5.jpg|0",
+      "coverEvidence": "offsetBadge"
     },
     {
       "id": "BV17wazzTEdc",
@@ -106,11 +109,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/157fdb53d1bbc949e3b46482956a62c59adfbae8.jpg",
       "date": "2025-09-03",
       "lastSync": 1783787991,
-      "skinName": "至臻 斗魂无双",
+      "skinName": "至臻 斗魂无双 赵信",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1001609",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/157fdb53d1bbc949e3b46482956a62c59adfbae8.jpg|0",
+      "coverEvidence": "offsetBadge"
     },
     {
       "id": "BV15VarzqE71",
@@ -119,11 +125,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/3697101c1759ddb27ab03955ad44db9dbdfd7438.jpg",
       "date": "2025-09-03",
       "lastSync": 1783787991,
-      "skinName": "黎明使者",
+      "skinName": "黎明使者 赵信",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1001610",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/3697101c1759ddb27ab03955ad44db9dbdfd7438.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

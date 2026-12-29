@@ -61,5 +61,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1vrcEzcEZz",
+      "bvid": "BV1vrcEzcEZz",
+      "title": "【英雄联盟手游】告白气球 拉克丝 传说·告白气球 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/73228c158e55f9c49f0581e96d99dc8dce9672d2.jpg",
+      "date": "2026-02-13",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "告白气球 拉克丝",
+      "wrSkinId": "1000321",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/73228c158e55f9c49f0581e96d99dc8dce9672d2.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

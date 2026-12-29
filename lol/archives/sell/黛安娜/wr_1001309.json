@@ -56,11 +56,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/59809b5de0c844eda2b13be80e88f3c6c879e53d.jpg",
       "date": "2023-09-22",
       "lastSync": 1783687407,
-      "skinName": "平湖秋月",
+      "skinName": "平湖秋月 黛安娜",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1001309",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/59809b5de0c844eda2b13be80e88f3c6c879e53d.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

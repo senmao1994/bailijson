@@ -16,7 +16,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "166020",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/785ff4f75175caff9f6d55d68961615c0a776f1b.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1fq4y1c7Nm",
@@ -29,7 +32,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "166010",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/b82e9c21aa5e73c7c99eaed5c15a6a92046bb31e.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1NL411p7Rr",
@@ -42,7 +48,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "166001",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/b27fd6ee19bbc2ab758760360228271ffed3e469.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1y44y117RQ",
@@ -51,11 +60,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/92807220bf45aee0568a4fe5871e7869feccef15.jpg",
       "date": "2021-08-03",
       "lastSync": 1784856545,
-      "skinName": "战斗学院",
+      "skinName": "战斗学院 阿克尚",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1010002",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/92807220bf45aee0568a4fe5871e7869feccef15.jpg|0",
+      "coverEvidence": "classicLegacy"
     }
   ]
 }

@@ -19,7 +19,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "119013",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/99d08128fffda88bdaa367d63c064541790f50b1.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1xV4y1g7X4",
@@ -32,7 +35,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "119020",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/e68c9c224460f2654182ef3192c90bf35b1dcfc0.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1FZ4y1R71Z",
@@ -45,7 +51,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "119029",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/7954627615cdb1ecd3c4ab7f74b34fef038a6854.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1X14y1a7MJ",
@@ -58,7 +67,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "119039",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/caf237c8ff1b8f2daa1fc54e00184be16c295636.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1Ap4y1A7TS",
@@ -71,7 +83,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "119048",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/8317e58a6574d659dee009f54802a9248113ba38.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1PT93YjE17",
@@ -84,7 +99,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "119058",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/720f2a7833ef860c087bf9f2f7a35d45b8a28756.jpg|0",
+      "coverEvidence": "offsetBadge"
     },
     {
       "id": "BV13x4y1R7Ww",
@@ -93,11 +111,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/b70596f2823b2460300e33b2bd6bfd72a46d56df.jpg",
       "date": "2023-07-25",
       "lastSync": 1784860730,
-      "skinName": "斗魂无双",
+      "skinName": "斗魂无双 德莱文",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1007708",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/b70596f2823b2460300e33b2bd6bfd72a46d56df.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1Rh4y1y7fy",
@@ -106,11 +127,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/bd6a238fb9c4f614a37716bb17c827dfd394aab9.jpg",
       "date": "2023-07-25",
       "lastSync": 1784860730,
-      "skinName": "斗魂耀世",
+      "skinName": "斗魂耀世 德莱文",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1007709",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/bd6a238fb9c4f614a37716bb17c827dfd394aab9.jpg|0",
+      "coverEvidence": "classicBadge"
     }
   ]
 }

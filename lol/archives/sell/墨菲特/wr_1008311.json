@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1qMWH6SEdb",
+      "bvid": "BV1qMWH6SEdb",
+      "title": "【英雄联盟手游】奇檐怪影 墨菲特 史诗皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/3a555d86c9f2603ada31306c829d4846e8d42bcd.jpg",
+      "date": "2026-11-08",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "奇檐怪影 墨菲特",
+      "wrSkinId": "1008311",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/3a555d86c9f2603ada31306c829d4846e8d42bcd.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

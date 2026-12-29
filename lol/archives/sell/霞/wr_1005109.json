@@ -70,11 +70,14 @@
       "pic": "http://i2.hdslb.com/bfs/archive/90413d13b9cd140d86eb8a9d7f26eb6deac96635.jpg",
       "date": "2026-02-16",
       "lastSync": 1784859237,
-      "skinName": "翩翩绣蕊",
+      "skinName": "翩翩绣蕊 霞",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1005109",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/90413d13b9cd140d86eb8a9d7f26eb6deac96635.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

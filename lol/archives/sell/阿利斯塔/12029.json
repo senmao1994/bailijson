@@ -314,7 +314,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "12029",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/c2ce0616fbf9da9200b6fc2e1bae5f6b0ae3b75c.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1Q54y1s7fk",
+      "bvid": "BV1Q54y1s7fk",
+      "title": "【英雄联盟】福牛守护者 阿利斯塔(牛头) 皮肤＆3D人物展示 2021年福牛限定",
+      "pic": "http://i2.hdslb.com/bfs/archive/51eeeaacefe9c24bc6afceffeb016adfbf3fb351.jpg",
+      "date": "2021-01-21",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "福牛守护者 阿利斯塔",
+      "lolSkinId": "12029",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/51eeeaacefe9c24bc6afceffeb016adfbf3fb351.jpg|0",
+      "coverEvidence": "classicLegacy"
     }
   ]
 }

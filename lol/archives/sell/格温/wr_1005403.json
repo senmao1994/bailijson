@@ -60,11 +60,14 @@
       "pic": "http://i2.hdslb.com/bfs/archive/6c1f8f2ebe8c520ff8a3b7cae7f5fe035f370536.jpg",
       "date": "2025-12-08",
       "lastSync": 1784859311,
-      "skinName": "剪胜裁春",
+      "skinName": "剪胜裁春 格温",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1005403",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/6c1f8f2ebe8c520ff8a3b7cae7f5fe035f370536.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

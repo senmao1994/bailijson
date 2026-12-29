@@ -62,5 +62,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1TPcczYEkN",
+      "bvid": "BV1TPcczYEkN",
+      "title": "【英雄联盟手游】臻藏 告白气球 拉克丝 神话皮肤正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/6ed86f28f90a4f1c1b004b9284998d2af22b1628.jpg",
+      "date": "2026-02-08",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "臻藏 告白气球 拉克丝",
+      "wrSkinId": "1000322",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/6ed86f28f90a4f1c1b004b9284998d2af22b1628.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

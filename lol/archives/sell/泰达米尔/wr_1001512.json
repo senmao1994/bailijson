@@ -64,11 +64,14 @@
       "pic": "http://i2.hdslb.com/bfs/archive/5ade52cffdcb2dc13b6cefe7c17a63a89016cb87.jpg",
       "date": "2026-06-18",
       "lastSync": 1784856690,
-      "skinName": "凌渊贯日",
+      "skinName": "凌渊贯日 泰达米尔",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1001512",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/5ade52cffdcb2dc13b6cefe7c17a63a89016cb87.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

@@ -11,7 +11,10 @@
       "platform": "lol",
       "lolSkinId": "44018",
       "skinName": "太空律动 “爱乐之子” 塔里克",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/4166e2f4e98a285ae8c00c8b9dbf392149c7b3c6.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1eC5qzUEoX",
@@ -24,7 +27,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "44027",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/42b3e1f959e98d49e3998ac7f6e0bf4c22d31ff3.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

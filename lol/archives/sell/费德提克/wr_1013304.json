@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV14Aas6FEdf",
+      "bvid": "BV14Aas6FEdf",
+      "title": "【英雄联盟手游】赤壁风华 怨偶 费德提克 限定·史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/db04a96a26c754e5ded78bb3041e8c2b4551c177.jpg",
+      "date": "2026-09-29",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "赤壁风华 怨偶 费德提克",
+      "wrSkinId": "1013304",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/db04a96a26c754e5ded78bb3041e8c2b4551c177.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

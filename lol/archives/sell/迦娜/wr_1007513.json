@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Sfa26cEy9",
+      "bvid": "BV1Sfa26cEy9",
+      "title": "【英雄联盟手游】赤壁风华 天香 迦娜 限定·史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/55fe44ddb11027bfa1338b8fc10b8cde844cdba4.jpg",
+      "date": "2026-10-02",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "赤壁风华 天香 迦娜",
+      "wrSkinId": "1007513",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/55fe44ddb11027bfa1338b8fc10b8cde844cdba4.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

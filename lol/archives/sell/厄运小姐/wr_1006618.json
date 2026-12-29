@@ -51,5 +51,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1bGb26QEnF",
+      "bvid": "BV1bGb26QEnF",
+      "title": "【英雄联盟手游】水晶玫瑰 厄运小姐·莎拉 限定·传说皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/c70e0586fba97a8ec40ce6f86ace30f82be9e3e8.jpg",
+      "date": "2026-08-16",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "水晶玫瑰 厄运小姐",
+      "wrSkinId": "1006618",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/c70e0586fba97a8ec40ce6f86ace30f82be9e3e8.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

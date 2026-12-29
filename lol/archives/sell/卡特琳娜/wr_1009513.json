@@ -51,5 +51,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Rbge62EiR",
+      "bvid": "BV1Rbge62EiR",
+      "title": "【英雄联盟手游】云栖锐想 卡特琳娜 神话·臻宝皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/d46247044f2e479563ff4b7e908be50fa42bc6f0.jpg",
+      "date": "2026-07-24",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "云栖锐想 卡特琳娜",
+      "wrSkinId": "1009513",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/d46247044f2e479563ff4b7e908be50fa42bc6f0.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

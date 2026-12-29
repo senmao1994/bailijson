@@ -46,5 +46,22 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1zSud6UESZ",
+      "bvid": "BV1zSud6UESZ",
+      "title": "【英雄联盟】睡衣守护者 璐璐 史诗·炫装皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/cc0dab3d0f1dff2290feade37a72ce1d6e242751.jpg",
+      "date": "2026-08-10",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "睡衣守护者 璐璐",
+      "lolSkinId": "117015",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/cc0dab3d0f1dff2290feade37a72ce1d6e242751.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

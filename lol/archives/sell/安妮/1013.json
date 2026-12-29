@@ -263,7 +263,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "1013",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/956a87f3097cbe1a1b0ca7ba6eed7afa6608c584.jpg|0",
+      "coverEvidence": "watermarked"
+    },
+    {
+      "id": "BV1gt4y167Qj",
+      "bvid": "BV1gt4y167Qj",
+      "title": "【英雄联盟】福牛守护者 安妮 特效&3D展示 2021福牛限定",
+      "pic": "http://i1.hdslb.com/bfs/archive/71410f7b5db86acb667dad8d3ee1ff73a56ced90.jpg",
+      "date": "2021-01-21",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "福牛守护者 安妮",
+      "lolSkinId": "1013",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/71410f7b5db86acb667dad8d3ee1ff73a56ced90.jpg|0",
+      "coverEvidence": "watermarked"
     }
   ]
 }

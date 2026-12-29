@@ -55,5 +55,23 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1FwN46sEZm",
+      "bvid": "BV1FwN46sEZm",
+      "title": "【英雄联盟手游】天棱磁魇 魔腾 限定·史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/1520f06d990c16897eab2f15dcba9719dd22a369.jpg",
+      "date": "2026-07-11",
+      "lastSync": 1784856387,
+      "skinName": "天棱磁魇 魔腾",
+      "category": "skin",
+      "platform": "wr",
+      "videoVersion": "2.0",
+      "wrSkinId": "1015103",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/1520f06d990c16897eab2f15dcba9719dd22a369.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

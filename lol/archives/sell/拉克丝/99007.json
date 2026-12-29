@@ -140,5 +140,22 @@
     "updateChinese": "",
     "updateName": "",
     "video": "25.07"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1DLRzYqEYS",
+      "bvid": "BV1DLRzYqEYS",
+      "title": "【英雄联盟】大元素使 拉克丝 终极皮肤 全形态展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/79ce228572e26a649f56f0ce7b2c17890a11c161.jpg",
+      "date": "2025-04-07",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "大元素使 拉克丝",
+      "lolSkinId": "99007",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/79ce228572e26a649f56f0ce7b2c17890a11c161.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

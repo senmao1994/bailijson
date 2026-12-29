@@ -50,5 +50,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Fjam6SEXe",
+      "bvid": "BV1Fjam6SEXe",
+      "title": "【英雄联盟手游】虎卫登神 蔚 神话·臻宝皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/4a1b046e2bc360e662f646e1d0542a7a8786d0e7.jpg",
+      "date": "2026-10-02",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "虎卫登神 蔚",
+      "wrSkinId": "1005012",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/4a1b046e2bc360e662f646e1d0542a7a8786d0e7.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

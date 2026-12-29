@@ -60,11 +60,29 @@
       "pic": "http://i0.hdslb.com/bfs/archive/eea7362aee8bc8a5d7657f76fa18d68269810e08.jpg",
       "date": "2026-07-19",
       "lastSync": 1784476469,
-      "skinName": "水晶玫瑰",
+      "skinName": "水晶玫瑰 阿狸",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1003814",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/eea7362aee8bc8a5d7657f76fa18d68269810e08.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1gft2zqE8J",
+      "bvid": "BV1gft2zqE8J",
+      "title": "【英雄联盟手游】水晶玫瑰 阿狸 传说皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/970dd4af8a48fd0f81433f3e26f60c60dd7ce0e4.jpg",
+      "date": "2025-08-08",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "水晶玫瑰 阿狸",
+      "wrSkinId": "1003814",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/970dd4af8a48fd0f81433f3e26f60c60dd7ce0e4.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

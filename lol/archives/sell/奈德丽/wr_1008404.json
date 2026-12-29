@@ -66,11 +66,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/c255e8ae438604c9aef1d9189980f99b57479a22.jpg",
       "date": "2025-12-28",
       "lastSync": 1784860400,
-      "skinName": "灵魂莲华",
+      "skinName": "灵魂莲华 奈德丽",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1008404",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/c255e8ae438604c9aef1d9189980f99b57479a22.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

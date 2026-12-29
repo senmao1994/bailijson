@@ -15,14 +15,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/f2513053cabb69af1d26516e8ac5c7d3a3d6d0f3.jpg",
       "date": "2022-09-13",
       "lastSync": 1785033270,
-      "skinName": "复仇之矛",
+      "skinName": "黑暗骑士 卡莉丝塔",
       "category": "skin",
       "platform": "lol",
-      "reviewReason": "英雄、平台或皮肤编号待核对",
-      "sourceIds": [
-        "429000"
-      ],
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "lolSkinId": "429005",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/f2513053cabb69af1d26516e8ac5c7d3a3d6d0f3.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1vM411p76u",
@@ -35,7 +35,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "429014",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/b4c1e18852a744053c8a7b9153e9f8bc7a611c21.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1pwuvz3ES2",
@@ -48,7 +51,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "429024",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/b750b45ddb41e761d28cd8ca5e0b5fe01e72125f.jpg|0",
+      "coverEvidence": "offsetBadge"
     },
     {
       "id": "BV11hcxerEcQ",
@@ -57,11 +63,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/e510cf42f0a609e0729bfca994ee792b68918090.jpg",
       "date": "2025-01-11",
       "lastSync": 1785033270,
-      "skinName": "青衫烁锋",
+      "skinName": "青衫烁锋 卡莉丝塔",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1013405",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/e510cf42f0a609e0729bfca994ee792b68918090.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

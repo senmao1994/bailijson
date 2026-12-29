@@ -51,5 +51,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1rqJ46hErT",
+      "bvid": "BV1rqJ46hErT",
+      "title": "【英雄联盟手游】至臻 神凰行者 霞 神话皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/b9edc1f46fac52f52ea74606beb1edae8c20b0de.jpg",
+      "date": "2026-10-16",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "至臻 神凰行者 霞",
+      "wrSkinId": "1005113",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/b9edc1f46fac52f52ea74606beb1edae8c20b0de.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

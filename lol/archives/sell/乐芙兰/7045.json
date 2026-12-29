@@ -412,7 +412,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "7045",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/15f322d3037d4c129c55b75e5fc324104ff18895.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1we4y1i7Qz",
+      "bvid": "BV1we4y1i7Qz",
+      "title": "【英雄联盟】魅惑女巫 乐芙兰（妖姬） T3皮肤/全炫彩 特效&3D展示 2022年万圣节峡谷传说系列",
+      "pic": "http://i1.hdslb.com/bfs/archive/dedbd53c4ccb7b95c78257673e5fa6777083f2ec.jpg",
+      "date": "2022-10-19",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "魅惑女巫 乐芙兰",
+      "lolSkinId": "7045",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/dedbd53c4ccb7b95c78257673e5fa6777083f2ec.jpg|0",
+      "coverEvidence": "classicLegacy"
     }
   ]
 }

@@ -50,5 +50,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1eoJb6xEp6",
+      "bvid": "BV1eoJb6xEp6",
+      "title": "【英雄联盟手游】臻藏 西部魔影 永恩 神话皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/b6f5a42a8c4d43a1b0f99374eece7d8faee09f47.jpg",
+      "date": "2026-10-17",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "臻藏 西部魔影 永恩",
+      "wrSkinId": "1006912",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/b6f5a42a8c4d43a1b0f99374eece7d8faee09f47.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

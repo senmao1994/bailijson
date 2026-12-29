@@ -59,11 +59,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/1930b94479f94e51a74dacb71bc63fdfd8a06030.jpg",
       "date": "2025-12-12",
       "lastSync": 1784860486,
-      "skinName": "山海绘卷",
+      "skinName": "山海绘卷 菲兹",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1008609",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/1930b94479f94e51a74dacb71bc63fdfd8a06030.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

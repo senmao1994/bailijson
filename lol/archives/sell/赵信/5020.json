@@ -279,7 +279,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "5020",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/9e7326ed55289f70e744d94e12d8aaf8af6be8b1.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1VD4y1F7Nn",
+      "bvid": "BV1VD4y1F7Nn",
+      "title": "【英雄联盟】穿星魔锋 赵信 T3皮肤/全炫彩 国服限定 特效＆3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/e40dc9e73a7db015a0f4ec5dd04494feb06d7eab.jpg",
+      "date": "2022-01-02",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "穿星魔锋 赵信",
+      "lolSkinId": "5020",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/e40dc9e73a7db015a0f4ec5dd04494feb06d7eab.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

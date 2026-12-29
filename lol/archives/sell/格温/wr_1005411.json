@@ -66,11 +66,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/45340e6ef83999c049304ce9bf1804f1d23ae2e2.jpg",
       "date": "2026-02-13",
       "lastSync": 1784859311,
-      "skinName": "告白气球",
+      "skinName": "告白气球 格温",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1005411",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/45340e6ef83999c049304ce9bf1804f1d23ae2e2.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

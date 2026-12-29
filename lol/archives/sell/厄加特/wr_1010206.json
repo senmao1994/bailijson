@@ -392,11 +392,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/5240527fff13d6c743a8f30cf1a9c588cb9a0505.jpg",
       "date": "2026-03-01",
       "lastSync": 1783788048,
-      "skinName": "霸天战车",
+      "skinName": "霸天战车 厄加特",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1010206",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/5240527fff13d6c743a8f30cf1a9c588cb9a0505.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

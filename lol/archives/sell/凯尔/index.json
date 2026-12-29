@@ -8,30 +8,20 @@
   },
   "pendingVideos": [
     {
-      "id": "BV1uU4y1P7UA",
-      "bvid": "BV1uU4y1P7UA",
-      "title": "【英雄联盟】五杀摇滚Ⅲ：遗失的章节 凯尔 史诗皮肤 全炫彩正式版展示",
-      "pic": "http://i2.hdslb.com/bfs/archive/6048d6ac60fbd1629611d76fc7ffca9cddbd7a27.jpg",
-      "date": "2021-09-03",
-      "lastSync": 1784871917,
-      "category": "other",
-      "platform": "lol",
-      "reviewReason": "英雄、平台或皮肤编号待核对",
-      "sourceIds": [],
-      "videoVersion": "待核对"
-    },
-    {
       "id": "BV1tkCcBREac",
       "bvid": "BV1tkCcBREac",
       "title": "【英雄联盟手游】深海奇域 凯尔 史诗限定皮肤 正式版展示",
       "pic": "http://i0.hdslb.com/bfs/archive/e0a79a4f7803c4f5e1aca34acf630fc4cd3a290d.jpg",
       "date": "2025-11-10",
       "lastSync": 1784871917,
-      "skinName": "深海奇域",
+      "skinName": "深海奇域 凯尔",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1004112",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/e0a79a4f7803c4f5e1aca34acf630fc4cd3a290d.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

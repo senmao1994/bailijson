@@ -60,11 +60,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/2ef39f043880c04b26a7677d17eab277e8a8398b.jpg",
       "date": "2026-07-23",
       "lastSync": 1784855670,
-      "skinName": "渔帆满载",
+      "skinName": "渔帆满载 亚索",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1003716",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/2ef39f043880c04b26a7677d17eab277e8a8398b.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

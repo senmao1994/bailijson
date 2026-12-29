@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1DZxX6eEK1",
+      "bvid": "BV1DZxX6eEK1",
+      "title": "【英雄联盟手游】K/DA Heatbringer 阿狸 史诗皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/9e6be9c74312a14e84316868bd6bec1ab49844dd.jpg",
+      "date": "2026-11-04",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "K/DA HEATBRINGER 阿狸",
+      "wrSkinId": "1003815",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/9e6be9c74312a14e84316868bd6bec1ab49844dd.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

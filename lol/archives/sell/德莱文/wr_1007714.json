@@ -53,5 +53,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1zTykzCEFg",
+      "bvid": "BV1zTykzCEFg",
+      "title": "【英雄联盟手游】终末锋芒 德莱文 选手联动·神话皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/7e076099b1d26b990588b589639a137bda80f4c8.jpg",
+      "date": "2026-11-25",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "终末锋芒 德莱文",
+      "wrSkinId": "1007714",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/7e076099b1d26b990588b589639a137bda80f4c8.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

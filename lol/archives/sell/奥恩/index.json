@@ -16,7 +16,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "516001",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/b8b91cb4729688c1375325c759b033714e80886a.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1vW4y1H7v5",
@@ -29,7 +32,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "516002",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/4da5d1b64b7f12e0226acb4e2c77a911c6fe0a75.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1kP4y1y7vc",
@@ -42,7 +48,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "516011",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/258de473c1440ee64b33ea18015317c877d94bc9.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV11K421Y7fj",
@@ -55,7 +64,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "516020",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/bdaea93ff8fbfee109612b3e4ffd704b8d4f097b.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1PySqYGEEE",
@@ -64,11 +76,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/19c7ee1391f767da9804aee8776324082563429c.jpg",
       "date": "2024-11-02",
       "lastSync": 1784860127,
-      "skinName": "山海绘卷",
+      "skinName": "山海绘卷 奥恩",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1013604",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/19c7ee1391f767da9804aee8776324082563429c.jpg|0",
+      "coverEvidence": "classicBadge"
     }
   ]
 }

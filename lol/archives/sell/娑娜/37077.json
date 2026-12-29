@@ -130,5 +130,22 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1AGss6BE8w",
+      "bvid": "BV1AGss6BE8w",
+      "title": "【英雄联盟】DJ 娑娜 终极混音 神话幻想皮肤 全型态正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/82233d4337f0bf05925ed6c96e0b13a689d866d3.jpg",
+      "date": "2026-11-15",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "DJ 娑娜 终极混音",
+      "lolSkinId": "37077",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/82233d4337f0bf05925ed6c96e0b13a689d866d3.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

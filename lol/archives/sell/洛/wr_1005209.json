@@ -70,11 +70,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/8d97adebe71784df6fe4a4f26c379f8720fa233a.jpg",
       "date": "2026-02-16",
       "lastSync": 1784859218,
-      "skinName": "翼翼飞花",
+      "skinName": "翼翼飞花 洛",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1005209",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/8d97adebe71784df6fe4a4f26c379f8720fa233a.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

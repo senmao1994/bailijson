@@ -19,7 +19,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "711001",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/47ed647dd5621307531d369d15b9e505b78c5bd0.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1vK411S7Wg",
@@ -32,7 +35,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "711010",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/91d83e4995e4108961506d983538bda2e540b619.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1yeEwzkEeE",
@@ -45,7 +51,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "711020",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/cef6d8528918ebeaad4eab86af28ceccd110f268.jpg|0",
+      "coverEvidence": "offsetBadge"
     },
     {
       "id": "BV1AqEwzrECy",
@@ -54,11 +63,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/8f98dde17fef4c9978ffcedc4c6e268cad5316a7.jpg",
       "date": "2025-05-13",
       "lastSync": 1784858314,
-      "skinName": "星域巫灵",
+      "skinName": "星域巫灵 薇古丝",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1014103",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/8f98dde17fef4c9978ffcedc4c6e268cad5316a7.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

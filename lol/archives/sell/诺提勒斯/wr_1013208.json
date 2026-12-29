@@ -99,5 +99,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1RL8B6rEFS",
+      "bvid": "BV1RL8B6rEFS",
+      "title": "【英雄联盟手游】“圾”流勇进 诺提勒斯 特效皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/b41be85866011eaf368dec0f3e55f0e2d7b2d51c.jpg",
+      "date": "2026-08-22",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "“圾”流勇进 诺提勒斯",
+      "wrSkinId": "1013208",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/b41be85866011eaf368dec0f3e55f0e2d7b2d51c.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

@@ -300,7 +300,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "102008",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/b23a664c46ee88a69a82b9ca78425f40567f31f5.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1Bd4y137Wi",
+      "bvid": "BV1Bd4y137Wi",
+      "title": "【英雄联盟】破败军团 希瓦娜（龙女） T3皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/ffdcfd93feed37c3e88290739d020b723cc7eeba.jpg",
+      "date": "2022-09-12",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "破败军团 希瓦娜",
+      "lolSkinId": "102008",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/ffdcfd93feed37c3e88290739d020b723cc7eeba.jpg|0",
+      "coverEvidence": "classicLegacy"
     }
   ]
 }

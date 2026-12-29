@@ -282,5 +282,23 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.02"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1KozxBmEXm",
+      "bvid": "BV1KozxBmEXm",
+      "title": "【英雄联盟】铁哥们 奥拉夫 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/21f5929bd7bee10aa42379e632057d7e59c6cc1e.jpg",
+      "date": "2026-01-25",
+      "lastSync": 1783702886,
+      "skinName": "铁哥们儿 奥拉夫",
+      "category": "skin",
+      "platform": "lol",
+      "videoVersion": "2.0",
+      "lolSkinId": "2003",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/21f5929bd7bee10aa42379e632057d7e59c6cc1e.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

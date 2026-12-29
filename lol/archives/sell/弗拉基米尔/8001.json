@@ -44,5 +44,22 @@
     "updateChinese": "游戏玩法",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1FhcrzTEQo",
+      "bvid": "BV1FhcrzTEQo",
+      "title": "【英雄联盟】弗拉基米尔伯爵 普通皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/8f15cc5921dc0135802f971437890bd08d33078c.jpg",
+      "date": "2026-03-12",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "弗拉基米尔伯爵",
+      "lolSkinId": "8001",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/8f15cc5921dc0135802f971437890bd08d33078c.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

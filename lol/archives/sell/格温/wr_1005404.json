@@ -67,11 +67,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/34bcb24d65083be95eee147025a62010d6a3526e.jpg",
       "date": "2025-12-08",
       "lastSync": 1784859311,
-      "skinName": "水晶玫瑰",
+      "skinName": "水晶玫瑰 格温",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1005404",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/34bcb24d65083be95eee147025a62010d6a3526e.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

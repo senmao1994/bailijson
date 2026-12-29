@@ -362,7 +362,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "5005",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/5c27f1e403f92f79aff5ab01a8f4ea6f23ab61c5.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1X24y1U7Tb",
+      "bvid": "BV1X24y1U7Tb",
+      "title": "【英雄联盟】赵云 子龙 赵信 三国皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/fd3be07ca52b8915c12f0c4c1f453768f05979a6.jpg",
+      "date": "2022-12-23",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "赵云 子龙",
+      "lolSkinId": "5005",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/fd3be07ca52b8915c12f0c4c1f453768f05979a6.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

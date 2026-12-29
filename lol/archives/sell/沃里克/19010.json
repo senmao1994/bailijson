@@ -277,11 +277,14 @@
       "pic": "http://i2.hdslb.com/bfs/archive/88be2f9ef4194ef9e3dabbe7d117c343b91ea96d.jpg",
       "date": "2022-12-14",
       "lastSync": 1784858521,
-      "skinName": "南天之怒 沃里克 ",
+      "skinName": "南天之怒 沃里克",
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "19010",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/88be2f9ef4194ef9e3dabbe7d117c343b91ea96d.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

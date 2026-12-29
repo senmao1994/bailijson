@@ -11,7 +11,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "240009",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/3d1929e9d4c931044b0ee678b5e9102e673135ce.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1Dh41137Lu",
@@ -24,7 +27,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "240018",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/40899b6e0b17f79106c7fde751591ec7b8e94320.jpg|0",
+      "coverEvidence": "partial"
     },
     {
       "id": "BV1Xv1tYQE8Y",
@@ -33,14 +39,14 @@
       "pic": "http://i2.hdslb.com/bfs/archive/4e70e02c375192508d7aed13472e3c0755d56311.jpg",
       "date": "2024-10-27",
       "lastSync": 1785033045,
-      "skinName": "暴怒骑士",
+      "skinName": "克烈古拉伯爵",
       "category": "skin",
       "platform": "lol",
-      "reviewReason": "英雄、平台或皮肤编号待核对",
-      "sourceIds": [
-        "240000"
-      ],
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "lolSkinId": "240002",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/4e70e02c375192508d7aed13472e3c0755d56311.jpg|0",
+      "coverEvidence": "classicBadge"
     }
   ]
 }

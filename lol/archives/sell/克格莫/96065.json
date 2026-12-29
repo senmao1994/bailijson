@@ -87,5 +87,22 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV19cHY6TE6U",
+      "bvid": "BV19cHY6TE6U",
+      "title": "【英雄联盟】至臻 经典 克格莫男爵 神话皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/6b02e0b172614f36c2568f0de304467db9afbc00.jpg",
+      "date": "2026-10-03",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "至臻 经典 克格莫男爵",
+      "lolSkinId": "96065",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/6b02e0b172614f36c2568f0de304467db9afbc00.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

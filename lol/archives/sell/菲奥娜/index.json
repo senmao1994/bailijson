@@ -11,7 +11,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "114022",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/70d1faf77be9e7c7d474efc83a1b1604bba2efd4.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1Cp4y1W7BF",
@@ -24,7 +27,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "114050",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/7c1e628ee7dd028d162ea5ee6e821fb578445f07.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1rY4y1r7ma",
@@ -33,14 +39,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/46dd97bbd701fd98325c56592f49209089a2e32c.jpg",
       "date": "2022-05-14",
       "lastSync": 1784999698,
-      "skinName": "无双剑姬",
+      "skinName": "iG 菲奥娜",
       "category": "skin",
       "platform": "lol",
-      "reviewReason": "英雄、平台或皮肤编号待核对",
-      "sourceIds": [
-        "114000"
-      ],
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "lolSkinId": "114031",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/46dd97bbd701fd98325c56592f49209089a2e32c.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1fK4y1H76x",
@@ -53,7 +59,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "114050",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/8c927ee4fa4f988dd6e848626bfcaca0b8afe971.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1NK4y1s7AU",
@@ -66,7 +75,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "114051",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/1f97fb50f7ef4237ccb7505dfb2643dccdeb937b.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1JT4y1f7aB",
@@ -79,7 +91,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "114060",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/83fa553d8f8732e4f9b5afbd32410533166da9c4.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1Bg4y1s7J6",
@@ -92,7 +107,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "114069",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/888ba270bb3516f0969a1b3f565f9ad45faca794.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1EC4y1Y7gR",
@@ -105,7 +123,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "114080",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/3b3f14cc151342f918a3cd6c71a3931658faad09.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1jSsge2EXG",
@@ -118,7 +139,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "114089",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/e6e8c74983906be4fb2fdafc44edc8d9ee7b6287.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1zztdz3EFT",
@@ -131,7 +155,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "114098",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/37c2ecd983366d963823e5ed4bc6b0e8d9f80de2.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

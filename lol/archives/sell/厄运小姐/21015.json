@@ -52,8 +52,8 @@
     {
       "id": "BV1W6tQe1ELn",
       "bvid": "BV1W6tQe1ELn",
-      "title": "【英雄联盟】星之守护者/睡衣守护者  厄运小姐·莎拉 史诗皮肤/炫装皮肤 正式版展示 女枪",
-      "pic": "http://i1.hdslb.com/bfs/archive/492596c49cfc5231b0890dd9c87c6b138503bf47.jpg",
+      "title": "【英雄联盟】星之守护者 | 睡衣守护者  厄运小姐·莎拉 史诗皮肤/炫装皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/0fc1781a5003952bc069faaf4cc0cafe68989846.jpg",
       "date": "2024-09-19",
       "lastSync": 1784215842,
       "syncSource": "manual-reskin",
@@ -61,7 +61,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "21015",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/0fc1781a5003952bc069faaf4cc0cafe68989846.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

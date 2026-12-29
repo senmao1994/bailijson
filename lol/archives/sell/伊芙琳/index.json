@@ -26,7 +26,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "28007",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/9c4cb5b522dae9ad17f9240de1347307d9921a74.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV173411s738",
@@ -38,11 +41,11 @@
       "skinName": "至臻 K/DA 伊芙琳 (2022)",
       "category": "skin",
       "platform": "lol",
-      "reviewReason": "英雄、平台或皮肤编号待核对",
-      "sourceIds": [
-        "28031"
-      ],
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "lolSkinId": "28031",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/85d0aa79bb421976104f3dbe610e4c5a7e1831ee.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1Lg411Q7AF",
@@ -55,7 +58,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "28015",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/1fe0c96b57fc2603eb7187127b499f66eb11d6a0.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1jp4y1d7ZW",
@@ -68,7 +74,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "28008",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/80ebd36108764f2f068ad908f43a6b13e3351f71.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1kg411M7gu",
@@ -81,7 +90,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "28024",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/55c5dd34361b4608db4769e5c4337587b3fcef2a.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV19D4y1C7gu",
@@ -94,7 +106,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "28032",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/95d672a7e9ded82d75e81e1a704b016f8ca87aa5.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1Cu411H7EB",
@@ -107,7 +122,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "28042",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/f916365848e73abe7f868148166bc490a2ffd5d7.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1hH4y1s7JQ",
@@ -120,7 +138,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "28052",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/da920c87ae0a9957afc904139017a5b82e6c4c2f.jpg|0",
+      "coverEvidence": "partial"
     },
     {
       "id": "BV1Ry421v7e4",
@@ -133,7 +154,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "28053",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/40ff979141fda026b07a2ff7cadfd37163396275.jpg|0",
+      "coverEvidence": "partial"
     },
     {
       "id": "BV1V1KKzBEnY",
@@ -146,7 +170,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "28064",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/bc8d868b0adfd29bbfac7943f1619f4a01494474.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

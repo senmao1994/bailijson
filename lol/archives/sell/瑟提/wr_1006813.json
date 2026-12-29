@@ -53,5 +53,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1gfWb6fEnX",
+      "bvid": "BV1gfWb6fEnX",
+      "title": "【英雄联盟手游】臻藏 灵魂莲华 瑟提 神话皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/39192771b23981ae4356309c3335b1d30d2b0557.jpg",
+      "date": "2026-11-09",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "臻藏 灵魂莲华 瑟提",
+      "wrSkinId": "1006813",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/39192771b23981ae4356309c3335b1d30d2b0557.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

@@ -59,11 +59,14 @@
       "pic": "http://i0.hdslb.com/bfs/archive/bdf6709302047c691e45de8a200c450bf730bbdf.jpg",
       "date": "2026-07-25",
       "lastSync": 1784998504,
-      "skinName": "碧空悠游",
+      "skinName": "碧空悠游 卡尔玛",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1000710",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/bdf6709302047c691e45de8a200c450bf730bbdf.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

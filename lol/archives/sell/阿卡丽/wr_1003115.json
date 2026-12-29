@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1zxbk64Eeq",
+      "bvid": "BV1zxbk64Eeq",
+      "title": "【英雄联盟手游】臻藏 水晶玫瑰 阿卡丽 神话皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/6773b5a5cadf914305505dc72bd3ae1978479c5c.jpg",
+      "date": "2026-08-15",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "臻藏 水晶玫瑰 阿卡丽",
+      "wrSkinId": "1003115",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/6773b5a5cadf914305505dc72bd3ae1978479c5c.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

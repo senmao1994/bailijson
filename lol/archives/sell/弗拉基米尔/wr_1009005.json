@@ -47,5 +47,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1ahA3zkErr",
+      "bvid": "BV1ahA3zkErr",
+      "title": "【英雄联盟手游】天棱寒雨 弗拉基米尔 史诗·限定皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/38b47e64fb1ca65ef3cc4c7540fc91174e9e7700.jpg",
+      "date": "2026-03-22",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "天棱寒雨 弗拉基米尔",
+      "wrSkinId": "1009005",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/38b47e64fb1ca65ef3cc4c7540fc91174e9e7700.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

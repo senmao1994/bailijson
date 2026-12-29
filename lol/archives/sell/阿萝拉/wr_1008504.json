@@ -60,11 +60,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/802da2bee612280677da0d5d2321812e7d97c97c.jpg",
       "date": "2026-07-23",
       "lastSync": 1784855936,
-      "skinName": "露展虹舞",
+      "skinName": "露展虹舞 阿萝拉",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1008504",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/802da2bee612280677da0d5d2321812e7d97c97c.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

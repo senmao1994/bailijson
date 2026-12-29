@@ -108,5 +108,23 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.09"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Jj411e7MM",
+      "bvid": "BV1Jj411e7MM",
+      "title": "【英雄联盟】摄魂猎手 薇恩 神话皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/efddbe2d2aaf4b5870777ecc7e18ace73efacb44.jpg",
+      "date": "2023-10-27",
+      "lastSync": 1783702633,
+      "skinName": "摄魂使者 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "videoVersion": "2.0",
+      "lolSkinId": "67010",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/efddbe2d2aaf4b5870777ecc7e18ace73efacb44.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

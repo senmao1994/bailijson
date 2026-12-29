@@ -48,5 +48,22 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1op4A6MEC4",
+      "bvid": "BV1op4A6MEC4",
+      "title": "【英雄联盟】K/DA 金曲制作人 伊芙琳 神话幻想皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/3752a098d22021be2d92cb3f4d1c75062f5e119c.jpg",
+      "date": "2026-11-03",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "K/DA 金曲制作人 伊芙琳",
+      "lolSkinId": "28066",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/3752a098d22021be2d92cb3f4d1c75062f5e119c.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

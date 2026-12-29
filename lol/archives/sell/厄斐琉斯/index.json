@@ -18,7 +18,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "523020",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/f9d4997b955d76db8ba899a98ca7f74dc0627c33.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1Bu411k7hH",
@@ -27,14 +30,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/21f9e52242496d124cfdc24bdcf67d69a36cc1df.jpg",
       "date": "2022-04-28",
       "lastSync": 1785033399,
-      "skinName": "残月之肃",
+      "skinName": "EDG 厄斐琉斯",
       "category": "skin",
       "platform": "lol",
-      "reviewReason": "英雄、平台或皮肤编号待核对",
-      "sourceIds": [
-        "523000"
-      ],
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "lolSkinId": "523018",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/21f9e52242496d124cfdc24bdcf67d69a36cc1df.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1Nt4y167DF",
@@ -47,7 +50,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "523009",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/8180603db62cc11526a3a6dd579ba4ea56a649b1.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1Lr4y1M7aT",
@@ -60,7 +66,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "523009",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/c3e3e2ea37740a8be2d43b43584fd64072fb252e.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1fP4y1k7YH",
@@ -73,7 +82,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "523001",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/2910c349cdd77ffaf5af83b59ce0302584c79d46.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1uz4y1P7xF",
@@ -86,7 +98,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "523030",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/f122070f9aefaa4e996dc2dba75fbe202d02850e.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV17c8fzQEJo",
@@ -99,7 +114,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "523040",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/77e9ce99fef4fc9646936eda1b947ea5781832be.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

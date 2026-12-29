@@ -353,5 +353,22 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV18y17BLECK",
+      "bvid": "BV18y17BLECK",
+      "title": "【英雄联盟】熊猫娃娃 拉克丝 慈善限定皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/65f83b5320a597806f4ff8e216742918cb2a3196.jpg",
+      "date": "2025-11-04",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "熊猫娃娃 拉克丝",
+      "lolSkinId": "99072",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/65f83b5320a597806f4ff8e216742918cb2a3196.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

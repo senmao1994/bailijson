@@ -240,7 +240,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "89034",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/4668b386a111963b2a918afa9dfcaa7565ab05f9.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV14L4y1c7Dq",
+      "bvid": "BV14L4y1c7Dq",
+      "title": "【英雄联盟】西部魔影 大小姐 蕾欧娜 T2皮肤 特效&3D 详细展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/2443b92e684aa09a4b041756ed4c66f6a1f99d41.jpg",
+      "date": "2022-05-02",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "西部魔影 大小姐 蕾欧娜",
+      "lolSkinId": "89034",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/2443b92e684aa09a4b041756ed4c66f6a1f99d41.jpg|0",
+      "coverEvidence": "classicLegacy"
     }
   ]
 }

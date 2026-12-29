@@ -148,11 +148,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/2f6d8fa9a7932e6e8cca33d1ccc5558a17361294.jpg",
       "date": "2026-05-03",
       "lastSync": 1785114989,
-      "skinName": "极速虹影",
+      "skinName": "极速虹影 阿萝拉",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1008502",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/2f6d8fa9a7932e6e8cca33d1ccc5558a17361294.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

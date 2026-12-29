@@ -398,7 +398,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "64003",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/2198addd218ce14a6e7271d12bd3a5ad23dfd2fe.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1mcsteVE7D",
@@ -411,7 +414,11 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "64003",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/de492be2c66eeaf044f4ea6804747585a3830f71.jpg|0",
+      "coverEvidence": "classicBadge",
+      "archiveRole": "chroma"
     },
     {
       "id": "BV1Ex2VY4Etn",
@@ -424,7 +431,26 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "64003",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/6c388d8a856a4232bb5f5a42c44e96cda682c408.jpg|0",
+      "coverEvidence": "classicBadge",
+      "archiveRole": "chroma"
+    },
+    {
+      "id": "BV1cg4y1Q7Vr",
+      "bvid": "BV1cg4y1Q7Vr",
+      "title": "【英雄联盟】龙的传人 李青 全炫彩（新增龙啸九天）正式版展示 2012龙年限定",
+      "pic": "http://i1.hdslb.com/bfs/archive/aed039ef1f5039992a1b2c4f5c410f77b43a844d.jpg",
+      "date": "2024-01-08",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "龙的传人 李青",
+      "lolSkinId": "64003",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/aed039ef1f5039992a1b2c4f5c410f77b43a844d.jpg|0",
+      "coverEvidence": "classicBadge"
     }
   ]
 }

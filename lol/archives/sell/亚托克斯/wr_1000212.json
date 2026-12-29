@@ -68,11 +68,14 @@
       "pic": "http://i2.hdslb.com/bfs/archive/0bf3b24d3a5b57214d0bc1a422bade563043fead.jpg",
       "date": "2025-12-30",
       "lastSync": 1784858444,
-      "skinName": "天神下凡",
+      "skinName": "天神下凡 亚托克斯",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1000212",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/0bf3b24d3a5b57214d0bc1a422bade563043fead.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

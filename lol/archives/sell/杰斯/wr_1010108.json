@@ -51,5 +51,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1E1bX6WEs6",
+      "bvid": "BV1E1bX6WEs6",
+      "title": "【英雄联盟手游】水晶玫瑰 杰斯 限定·史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/2d2d946d78187d5d1ef87a8db2c1c2838516f9d7.jpg",
+      "date": "2026-08-16",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "水晶玫瑰 杰斯",
+      "wrSkinId": "1010108",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/2d2d946d78187d5d1ef87a8db2c1c2838516f9d7.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

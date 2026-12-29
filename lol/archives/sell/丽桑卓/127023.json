@@ -423,7 +423,26 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "127023",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/278219ae94f991bc20b3e2ae1d909af0e1894e45.jpg|0",
+      "coverEvidence": "partial"
+    },
+    {
+      "id": "BV1QL411V7TK",
+      "bvid": "BV1QL411V7TK",
+      "title": "【英雄联盟】青花瓷：蛇 丽桑卓 T3皮肤 特效&3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/1224015d9822cc164c762f3e8fbaff6896d86572.jpg",
+      "date": "2022-01-06",
+      "lastSync": 1784859580,
+      "skinName": "青花瓷 丽桑卓",
+      "category": "skin",
+      "platform": "lol",
+      "videoVersion": "1.0",
+      "lolSkinId": "127023",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/1224015d9822cc164c762f3e8fbaff6896d86572.jpg|0",
+      "coverEvidence": "partial"
     }
   ]
 }

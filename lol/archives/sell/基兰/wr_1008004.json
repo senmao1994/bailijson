@@ -60,11 +60,14 @@
       "pic": "http://i2.hdslb.com/bfs/archive/622b27ee13f7e630d4dea2d03779c6ec07ee257b.jpg",
       "date": "2026-05-31",
       "lastSync": 1784856965,
-      "skinName": "战斗学院",
+      "skinName": "战斗学院 基兰",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1008004",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/622b27ee13f7e630d4dea2d03779c6ec07ee257b.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

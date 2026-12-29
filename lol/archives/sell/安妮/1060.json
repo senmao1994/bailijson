@@ -46,5 +46,22 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1dn3P6eE25",
+      "bvid": "BV1dn3P6eE25",
+      "title": "【英雄联盟】哥特萝莉 安妮 现代 特效皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/4ba92714fbbadda4c3fa911b43b9d3eba2e6a8ee.jpg",
+      "date": "2026-07-28",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "哥特萝莉 安妮 现代",
+      "lolSkinId": "1060",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/4ba92714fbbadda4c3fa911b43b9d3eba2e6a8ee.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

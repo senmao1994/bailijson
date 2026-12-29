@@ -121,7 +121,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "236006",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/9b7e265c6f9310b5b550fbd0e86a65e77cb7fd6f.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1CG411878n",
+      "bvid": "BV1CG411878n",
+      "title": "【英雄联盟】源计划：雷 卢锡安 T3皮肤/惩戒炫彩 特效&3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/524baf0ef3abfa552c4b554c7f82105debc92d1f.jpg",
+      "date": "2022-08-14",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "源计划：雷 卢锡安",
+      "lolSkinId": "236006",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/524baf0ef3abfa552c4b554c7f82105debc92d1f.jpg|0",
+      "coverEvidence": "classicLegacy"
     }
   ]
 }

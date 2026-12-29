@@ -395,7 +395,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "79039",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/dbb3a9bee44be45c1f943997e4a8ff0ba3a85528.jpg|0",
+      "coverEvidence": "classicBadge"
+    },
+    {
+      "id": "BV1yP4G6GE4s",
+      "bvid": "BV1yP4G6GE4s",
+      "title": "【英雄联盟】超级音乐粉丝 古拉加斯 生来惹火 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/49454fe52a024d934992b6d4b7d2c2077ba50ddb.jpg",
+      "date": "2026-11-03",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "超级音乐粉丝 古拉加斯",
+      "lolSkinId": "79039",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/49454fe52a024d934992b6d4b7d2c2077ba50ddb.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

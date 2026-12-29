@@ -44,5 +44,22 @@
     "updateChinese": "游戏玩法",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1JxwFzpEnq",
+      "bvid": "BV1JxwFzpEnq",
+      "title": "【英雄联盟】血石领主 弗拉基米尔 传说皮肤 正式版展示 鲜血领主",
+      "pic": "http://i0.hdslb.com/bfs/archive/1f4636f18037943ffa2c1b75509e845d750d9765.jpg",
+      "date": "2026-03-11",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "血石领主 弗拉基米尔",
+      "lolSkinId": "8005",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/1f4636f18037943ffa2c1b75509e845d750d9765.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

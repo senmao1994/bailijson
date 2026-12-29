@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1wjW867Enh",
+      "bvid": "BV1wjW867Enh",
+      "title": "【英雄联盟手游】焦土新皇 布兰德 臻宝·神话皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/22a2b0b21721d57daef501d3bd169bb4bcc1a28c.jpg",
+      "date": "2026-11-09",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "焦土新皇 布兰德",
+      "wrSkinId": "1011914",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/22a2b0b21721d57daef501d3bd169bb4bcc1a28c.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

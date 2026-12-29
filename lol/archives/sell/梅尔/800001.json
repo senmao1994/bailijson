@@ -358,7 +358,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "800001",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/2be41f54bd66d57db684b595e04d0e067f8896f6.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1ZfWU68EJP",
+      "bvid": "BV1ZfWU68EJP",
+      "title": "【英雄联盟】皮城议员 梅尔 中型更新(2026) 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/21f713697ae632bfbd77defbec80ff6f4bd60bd7.jpg",
+      "date": "2026-11-11",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "皮城议员 梅尔",
+      "lolSkinId": "800001",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/21f713697ae632bfbd77defbec80ff6f4bd60bd7.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

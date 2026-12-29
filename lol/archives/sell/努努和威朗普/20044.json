@@ -373,5 +373,23 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV18xskepEc1",
+      "bvid": "BV18xskepEc1",
+      "title": "【英雄联盟】魔域梦魇 努努与威朗普 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/e08ea895e35b6e0ede484cde12028ad6ac594307.jpg",
+      "date": "2024-09-22",
+      "lastSync": 1784872593,
+      "skinName": "魔域梦魇 努努和威朗普",
+      "category": "skin",
+      "platform": "lol",
+      "videoVersion": "2.0",
+      "lolSkinId": "20044",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/e08ea895e35b6e0ede484cde12028ad6ac594307.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

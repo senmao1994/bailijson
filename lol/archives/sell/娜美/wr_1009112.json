@@ -50,5 +50,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1jeby6fELn",
+      "bvid": "BV1jeby6fELn",
+      "title": "【英雄联盟手游】水晶玫瑰 娜美 限定·史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/038a8d87046df54064a71623b88cfa0132c64c3d.jpg",
+      "date": "2026-08-15",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "水晶玫瑰 娜美",
+      "wrSkinId": "1009112",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/038a8d87046df54064a71623b88cfa0132c64c3d.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

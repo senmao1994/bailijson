@@ -51,5 +51,23 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1kqiwBaEMx",
+      "bvid": "BV1kqiwBaEMx",
+      "title": "【英雄联盟手游】定海神珍 御定乾坤 孙悟空 神话皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/cd48554cfaa4d3bf354033e470d83e2ea3d74e5f.jpg",
+      "date": "2026-01-02",
+      "lastSync": 1784860343,
+      "skinName": "定海神珍：御定乾坤 孙悟空",
+      "category": "skin",
+      "platform": "wr",
+      "videoVersion": "2.0",
+      "wrSkinId": "1000907",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/cd48554cfaa4d3bf354033e470d83e2ea3d74e5f.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

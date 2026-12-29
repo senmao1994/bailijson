@@ -52,5 +52,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Pobk6KEqM",
+      "bvid": "BV1Pobk6KEqM",
+      "title": "【英雄联盟手游】至臻 水晶玫瑰 娑娜 神话皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/7c2fa07a08291e388aeff9be51ecd983f718facf.jpg",
+      "date": "2026-08-15",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "至臻 水晶玫瑰 娑娜",
+      "wrSkinId": "1004713",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/7c2fa07a08291e388aeff9be51ecd983f718facf.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

@@ -50,5 +50,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1nBbD6nEeT",
+      "bvid": "BV1nBbD6nEeT",
+      "title": "【英雄联盟手游】水晶玫瑰 蔚 限定·史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/e31119cd018500317e50d3d384d071b1cb0b4f24.jpg",
+      "date": "2026-08-16",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "水晶玫瑰 蔚",
+      "wrSkinId": "1005005",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/e31119cd018500317e50d3d384d071b1cb0b4f24.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

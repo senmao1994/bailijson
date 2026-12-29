@@ -104,5 +104,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV12QWn6hEVK",
+      "bvid": "BV12QWn6hEVK",
+      "title": "【英雄联盟手游】卷笔刀 克格莫 宝典限定·史诗皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/de896c4f41260f209a188b236c124a9b385d4d50.jpg",
+      "date": "2026-11-09",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "卷笔刀 克格莫",
+      "wrSkinId": "1011004",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/de896c4f41260f209a188b236c124a9b385d4d50.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

@@ -388,15 +388,18 @@
     {
       "id": "BV1AL4y1b7Fe",
       "bvid": "BV1AL4y1b7Fe",
-      "title": "【英雄联盟】虎头虎脑 崔丝塔娜 虎年限定 全炫彩 特效&3D展示",
-      "pic": "http://i1.hdslb.com/bfs/archive/a6a920ab3c0b07c91dfca29ea4f1b97a1d086c7a.jpg",
+      "title": "【英雄联盟】虎头虎脑 崔丝塔娜 虎年限定·史诗 全炫彩 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/7dc496a30bbb28afdb8f5f05106a80ae71edf9df.jpg",
       "date": "2022-01-11",
       "lastSync": 1784860760,
       "skinName": "虎头虎脑 崔丝塔娜",
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "18041",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/7dc496a30bbb28afdb8f5f05106a80ae71edf9df.jpg|0",
+      "coverEvidence": "offsetBadge"
     },
     {
       "id": "BV1Gu411U7xF",
@@ -409,7 +412,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "18041",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/45fae0618d323b37b3cb77b709d23a4e20a4dcfa.jpg|0",
+      "coverEvidence": "partial"
     }
   ]
 }

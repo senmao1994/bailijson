@@ -53,5 +53,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1BRb16PEsd",
+      "bvid": "BV1BRb16PEsd",
+      "title": "【英雄联盟手游】水晶玫瑰 亚索 限定·传说皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/6b24081d4aceede1321298696730806d02345285.jpg",
+      "date": "2026-08-16",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "水晶玫瑰 亚索",
+      "wrSkinId": "1003717",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/6b24081d4aceede1321298696730806d02345285.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

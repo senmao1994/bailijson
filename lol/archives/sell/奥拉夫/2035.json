@@ -391,5 +391,23 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.01"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1WQ4y1y7j2",
+      "bvid": "BV1WQ4y1y7j2",
+      "title": "【英雄联盟】五杀摇滚Ⅲ：遗失的章节 奥拉夫 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/bac737b51f180eb6e085e8b2cf045bafb9535812.jpg",
+      "date": "2021-09-09",
+      "lastSync": 1783702886,
+      "skinName": "五杀摇滚 III：遗失的章节 奥拉夫",
+      "category": "skin",
+      "platform": "lol",
+      "videoVersion": "2.0",
+      "lolSkinId": "2035",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/bac737b51f180eb6e085e8b2cf045bafb9535812.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

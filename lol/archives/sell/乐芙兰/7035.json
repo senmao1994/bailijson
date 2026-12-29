@@ -456,7 +456,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "7035",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/6238c6b2cd67248396b0e7879fc34c15e2a66e4e.jpg|0",
+      "coverEvidence": "offsetBadge"
     },
     {
       "bvid": "BV1oF411B7TY",
@@ -464,7 +467,13 @@
       "skinName": "幻执事 乐芙兰",
       "platform": "lol",
       "lolSkinId": "7035",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "title": "【英雄联盟】幻执事 乐芙兰 T3皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/9c49b7ff1092337a1f9e8b24ee3730abb5feaa18.jpg",
+      "date": "2021-12-07",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/9c49b7ff1092337a1f9e8b24ee3730abb5feaa18.jpg|0",
+      "coverEvidence": "classicLegacy"
     }
   ]
 }

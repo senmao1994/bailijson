@@ -51,5 +51,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1RTnh6hEWq",
+      "bvid": "BV1RTnh6hEWq",
+      "title": "【英雄联盟手游】女帝 奈德丽 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/9aba37471c663995fd7d8f3779b8e6328e98b0a3.jpg",
+      "date": "2026-10-23",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "女帝 奈德丽",
+      "wrSkinId": "1008406",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/9aba37471c663995fd7d8f3779b8e6328e98b0a3.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

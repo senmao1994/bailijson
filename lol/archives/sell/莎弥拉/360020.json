@@ -361,7 +361,25 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "360020",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/4cf6e858ed37fe64bdfac6533796e0e273e34974.jpg|0",
+      "coverEvidence": "classicLegacy"
+    },
+    {
+      "id": "BV1fx7L6HE6L",
+      "bvid": "BV1fx7L6HE6L",
+      "title": "【英雄联盟】西部魔影 持枪女巫 莎弥拉 至强 圣堂炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/96b146195e6d8d1cf0f259017290ab440a87d7ff.jpg",
+      "date": "2026-06-27",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "西部魔影 持枪女巫 莎弥拉",
+      "lolSkinId": "360020",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/96b146195e6d8d1cf0f259017290ab440a87d7ff.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

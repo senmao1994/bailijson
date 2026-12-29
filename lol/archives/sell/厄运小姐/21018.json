@@ -52,8 +52,8 @@
     {
       "id": "BV1GNtReTEf6",
       "bvid": "BV1GNtReTEf6",
-      "title": "【英雄联盟】魅惑女巫  厄运小姐·莎拉 史诗皮肤 正式版展示 女枪",
-      "pic": "http://i1.hdslb.com/bfs/archive/43375a3eec93a5a806317e98eb6272321fea2ad5.jpg",
+      "title": "【英雄联盟】魅惑女巫  厄运小姐·莎拉 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/4d297a70b2f68283284a1cf3b32101d5f92887e2.jpg",
       "date": "2024-09-19",
       "lastSync": 1784215851,
       "syncSource": "manual-reskin",
@@ -61,7 +61,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "21018",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/4d297a70b2f68283284a1cf3b32101d5f92887e2.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

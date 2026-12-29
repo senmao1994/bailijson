@@ -11,7 +11,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "526001",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/da01720e73d521e23e356494c7d362d214326848.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1uT411E7kB",
@@ -24,7 +27,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "526010",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/2c2da17b02fa272f7cef8dca7c200a08f67850b0.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1aJ4m1776g",
@@ -37,7 +43,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "526020",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/2c6db1ec1d69bda0453d3d1d5e768d5d079fc1b9.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1nF9ZYqEgQ",
@@ -50,7 +59,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "526030",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/48443bb7381f072f8eaa53000e8ee060fbbb11c2.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

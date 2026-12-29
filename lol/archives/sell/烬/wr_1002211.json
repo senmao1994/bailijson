@@ -56,11 +56,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/e2c01036417ec2af146966459410140475a0d5b0.jpg",
       "date": "2026-06-20",
       "lastSync": 1783695235,
-      "skinName": "青花瓷",
+      "skinName": "青花瓷 烬",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1002211",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/e2c01036417ec2af146966459410140475a0d5b0.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

@@ -45,5 +45,37 @@
     "updateChinese": "",
     "updateName": "",
     "video": "25.11"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Cfj3z8EV4",
+      "bvid": "BV1Cfj3z8EV4",
+      "title": "【英雄联盟】黑色玫瑰假面舞会 弗拉基米尔 25.11版本优化版展示 吸血鬼",
+      "pic": "http://i2.hdslb.com/bfs/archive/f0ba6bda6e9f0316c530e40ab24d953d731a2ad4.jpg",
+      "date": "2025-05-25",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "黑色玫瑰假面舞会 弗拉基米尔",
+      "lolSkinId": "8048",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/f0ba6bda6e9f0316c530e40ab24d953d731a2ad4.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV1Wor5YxEJL",
+      "bvid": "BV1Wor5YxEJL",
+      "title": "【英雄联盟】黑色玫瑰假面舞会 弗拉基米尔 活动皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/9e1af31fc4d29f7fd996d5f52b5d73c2734a5eab.jpg",
+      "date": "2025-01-06",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "黑色玫瑰假面舞会 弗拉基米尔",
+      "lolSkinId": "8048",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/9e1af31fc4d29f7fd996d5f52b5d73c2734a5eab.jpg|0",
+      "coverEvidence": "watermarked"
+    }
+  ]
 }

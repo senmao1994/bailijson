@@ -51,5 +51,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1qKWJ6VEdY",
+      "bvid": "BV1qKWJ6VEdY",
+      "title": "【英雄联盟手游】午夜亡灵 赛小恩 赛恩 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/642d8cd67101b5b7e358a5d3b79a77ce190e24ce.jpg",
+      "date": "2026-11-08",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "午夜亡灵 赛小恩 赛恩",
+      "wrSkinId": "1012508",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/642d8cd67101b5b7e358a5d3b79a77ce190e24ce.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

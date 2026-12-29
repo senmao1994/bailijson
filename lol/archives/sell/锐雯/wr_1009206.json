@@ -50,5 +50,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1o8b96pEdt",
+      "bvid": "BV1o8b96pEdt",
+      "title": "【英雄联盟手游】水晶玫瑰 锐雯 限定·史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/84ff12e95160132d74e54b52647f59c62e6f9eda.jpg",
+      "date": "2026-08-16",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "水晶玫瑰 锐雯",
+      "wrSkinId": "1009206",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/84ff12e95160132d74e54b52647f59c62e6f9eda.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

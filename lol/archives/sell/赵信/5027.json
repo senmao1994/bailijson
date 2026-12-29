@@ -411,7 +411,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "5027",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/78a6ef17adf0188d4c2f0d972ff640638b7e2d06.jpg|0",
+      "coverEvidence": "offsetBadge"
     },
     {
       "bvid": "BV1914y1a71g",
@@ -419,7 +422,13 @@
       "skinName": "黑暗骑士 赵信",
       "platform": "lol",
       "lolSkinId": "5027",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "title": "【英雄联盟】黑暗骑士 赵信 T3皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/c092956a9a7ec688f6314f42d834babb0b70f4f8.jpg",
+      "date": "2022-09-13",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/c092956a9a7ec688f6314f42d834babb0b70f4f8.jpg|0",
+      "coverEvidence": "offsetBadge"
     }
   ]
 }

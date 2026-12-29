@@ -46,5 +46,22 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1h43w6XEum",
+      "bvid": "BV1h43w6XEum",
+      "title": "【英雄联盟】暗黑灵魂 阿利斯塔 现代 普通皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/c0b52ef6f65fa2996768ca7dad84cf218763a96b.jpg",
+      "date": "2026-07-27",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "暗黑灵魂 阿利斯塔 现代",
+      "lolSkinId": "12049",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/c0b52ef6f65fa2996768ca7dad84cf218763a96b.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

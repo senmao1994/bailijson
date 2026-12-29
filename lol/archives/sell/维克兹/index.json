@@ -16,7 +16,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "161011",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/7c1c3e359b764a23d985df135167ff1b695fe631.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1Vz4y1c77h",
@@ -29,7 +32,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "161020",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/dba16f770f149af0e77311f737b4568c82b9a9b3.jpg|0",
+      "coverEvidence": "classicBadge"
     }
   ]
 }

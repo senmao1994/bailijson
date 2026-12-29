@@ -51,5 +51,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Cdkbz1E1e",
+      "bvid": "BV1Cdkbz1E1e",
+      "title": "【英雄联盟手游】宇航员 烬 超级联赛·史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/491bc7b8fe25bb2202c63eef4b68154d9ffb7e4e.jpg",
+      "date": "2026-12-05",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "宇航员 烬",
+      "wrSkinId": "1002214",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/491bc7b8fe25bb2202c63eef4b68154d9ffb7e4e.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

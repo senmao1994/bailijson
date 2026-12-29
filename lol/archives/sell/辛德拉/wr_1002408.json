@@ -51,5 +51,22 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Wv3u68EaW",
+      "bvid": "BV1Wv3u68EaW",
+      "title": "【英雄联盟手游】碧空悠游 辛德拉 夏日限定·传说皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/62ee619eb44913ca87946a123ca07f84e90c94f1.jpg",
+      "date": "2026-07-25",
+      "category": "skin",
+      "platform": "wr",
+      "skinName": "碧空悠游 辛德拉",
+      "wrSkinId": "1002408",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/62ee619eb44913ca87946a123ca07f84e90c94f1.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ]
 }

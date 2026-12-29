@@ -18,7 +18,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "37004",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/2d9023b2b2b409037efbc771ddad22ee3570c0ce.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1UN41117ZJ",
@@ -31,7 +34,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "37017",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/e8ed8acf60b37343ce4a90bf7e52ef2fba6dd2ca.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1ky4y1G7ku",
@@ -40,14 +46,14 @@
       "pic": "http://i2.hdslb.com/bfs/archive/d1b765ba483d8db4374b5b3bbeff2b53fad43292.jpg",
       "date": "2021-09-01",
       "lastSync": 1784859138,
-      "skinName": "琴瑟仙女",
+      "skinName": "五杀摇滚 III：遗失的章节 娑娜",
       "category": "skin",
       "platform": "lol",
-      "reviewReason": "英雄、平台或皮肤编号待核对",
-      "sourceIds": [
-        "37000"
-      ],
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "lolSkinId": "37026",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/d1b765ba483d8db4374b5b3bbeff2b53fad43292.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1UL4y1A7FC",
@@ -60,7 +66,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "37035",
-      "videoVersion": "待核对"
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/2b430cfdcf0ffb85be134783451dec5b8241054b.jpg|0",
+      "coverEvidence": "classicLegacy"
     },
     {
       "id": "BV1Gu4y197rp",
@@ -73,7 +82,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "37045",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/192d7f365be34171a6510291fe41b9429467f510.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1Cu4y1i7jt",
@@ -86,7 +98,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "37046",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/98cab27ec5d650d8ae09c8bce42cc7545a7f490f.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV18QtCeNEEq",
@@ -99,7 +114,10 @@
       "category": "skin",
       "platform": "lol",
       "lolSkinId": "37056",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/b6a85f93f68863a705970c59a86717ca621b8ebf.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1ZoyKYPERd",
@@ -108,11 +126,14 @@
       "pic": "http://i1.hdslb.com/bfs/archive/26c6005540d2fc5942aa8ff140210416ffe3ef1b.jpg",
       "date": "2024-10-17",
       "lastSync": 1784859138,
-      "skinName": "星域圣音",
+      "skinName": "星域圣音 娑娜",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1004709",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i1.hdslb.com/bfs/archive/26c6005540d2fc5942aa8ff140210416ffe3ef1b.jpg|0",
+      "coverEvidence": "classicBadge"
     },
     {
       "id": "BV1VnhNzAEUo",
@@ -121,11 +142,29 @@
       "pic": "http://i0.hdslb.com/bfs/archive/a6f0467d7ff6c02bd63eafa8a9089bec64bef4c7.jpg",
       "date": "2025-08-02",
       "lastSync": 1784859138,
-      "skinName": "水晶玫瑰",
+      "skinName": "水晶玫瑰 娑娜",
       "category": "skin",
       "platform": "wr",
       "wrSkinId": "1004705",
-      "videoVersion": "待核对"
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/a6f0467d7ff6c02bd63eafa8a9089bec64bef4c7.jpg|0",
+      "coverEvidence": "offsetBadge"
+    },
+    {
+      "id": "BV16F411n7LK",
+      "bvid": "BV16F411n7LK",
+      "title": "【英雄联盟】古琴余韵 娑娜 龙年限定（龙琴） 皮肤/炫金天籁 特效&3D展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/8479e8237c29badd46ad69a50331ed7e9bb3f2db.jpg",
+      "date": "2022-01-29",
+      "category": "skin",
+      "platform": "lol",
+      "skinName": "古琴余韵 娑娜",
+      "lolSkinId": "37004",
+      "videoVersion": "1.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i2.hdslb.com/bfs/archive/8479e8237c29badd46ad69a50331ed7e9bb3f2db.jpg|0",
+      "coverEvidence": "partial"
     }
   ]
 }
