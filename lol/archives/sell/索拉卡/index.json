@@ -10,5 +10,36 @@
     "alias": "Soraka",
     "key": 16,
     "title": "众星之子"
-  }
+  },
+  "pendingVideos": [
+    {
+      "id": "BV1vd43eEEH5",
+      "bvid": "BV1vd43eEEH5",
+      "title": "【英雄联盟】众星之子 索拉卡 英雄特效更新 2024正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/33ee7e214c7c761c4f09d1bae584fd545aee3fa6.jpg",
+      "date": "2024-10-03",
+      "lastSync": 1784872553,
+      "skinName": "众星之子",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "16000"
+      ],
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1wVmKYLEZz",
+      "bvid": "BV1wVmKYLEZz",
+      "title": "【英雄联盟手游】  星域学者 索拉卡 正式版展示 奶妈",
+      "pic": "http://i0.hdslb.com/bfs/archive/4db850e7898d6948e6b142488807bbd2126b2fe0.jpg",
+      "date": "2024-10-16",
+      "lastSync": 1784872553,
+      "skinName": "星域学者",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1009709",
+      "videoVersion": "待核对"
+    }
+  ]
 }

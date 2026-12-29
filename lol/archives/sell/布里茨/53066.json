@@ -399,5 +399,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1CXXLB2EuB",
+      "bvid": "BV1CXXLB2EuB",
+      "title": "【英雄联盟】泡泡飘飘拳 布里茨 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/9c6ffe6b7de80d2be150240bad36d50ebe28045e.jpg",
+      "date": "2026-03-28",
+      "lastSync": 1784856664,
+      "skinName": "泡泡飘飘拳 布里茨",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "53066",
+      "videoVersion": "待核对"
+    }
+  ]
 }

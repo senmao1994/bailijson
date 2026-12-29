@@ -228,5 +228,20 @@
     "updateName": "",
     "video": "26.11"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Tg411p7TL",
+      "bvid": "BV1Tg411p7TL",
+      "title": "【英雄联盟】北极星神 黛安娜 冰雪节·传说皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/c9e8294af3f987990bdc25c4b4a8a07b26a8b15d.jpg",
+      "date": "2022-12-09",
+      "lastSync": 1783687407,
+      "skinName": "北极星神 黛安娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "131047",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -286,5 +286,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "25.10"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1qS4y117rx",
+      "bvid": "BV1qS4y117rx",
+      "title": "【英雄联盟】孤勇之隐 瑞兹 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/0655888aff0f147d2c8a9f9608e5785087cfb2f7.jpg",
+      "date": "2022-04-07",
+      "lastSync": 1783786788,
+      "skinName": "孤勇之隐 瑞兹",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "13020",
+      "videoVersion": "待核对"
+    }
+  ]
 }

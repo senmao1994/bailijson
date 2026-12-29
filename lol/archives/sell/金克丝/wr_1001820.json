@@ -47,5 +47,20 @@
     "activityTitle": "觉醒之路",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV17z2EBaE9B",
+      "bvid": "BV17z2EBaE9B",
+      "title": "【英雄联盟手游】狂潮·终焉宣言 金克丝 觉醒·终极皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/3dfb101c56e28da129b96a9c451b021a3386a866.jpg",
+      "date": "2025-12-06",
+      "lastSync": 1784860651,
+      "skinName": "狂潮·终焉宣言",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1001820",
+      "videoVersion": "待核对"
+    }
+  ]
 }

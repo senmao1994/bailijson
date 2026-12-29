@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1yXokBKEWk",
+      "bvid": "BV1yXokBKEWk",
+      "title": "【英雄联盟】苍穹之光 薇恩 特效皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/e05554ef0268c2801bb27d066578d8e674b03de4.jpg",
+      "date": "2026-04-27",
+      "lastSync": 1783702633,
+      "skinName": "苍穹之光 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "67006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

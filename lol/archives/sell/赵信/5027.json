@@ -398,5 +398,28 @@
     "updateChinese": "视觉更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1UNhizCEfy",
+      "bvid": "BV1UNhizCEfy",
+      "title": "【英雄联盟】黑暗骑士 赵信 视觉更新2025 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/78a6ef17adf0188d4c2f0d972ff640638b7e2d06.jpg",
+      "date": "2025-08-30",
+      "lastSync": 1783787991,
+      "skinName": "黑暗骑士 赵信",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "5027",
+      "videoVersion": "待核对"
+    },
+    {
+      "bvid": "BV1914y1a71g",
+      "category": "skin",
+      "skinName": "黑暗骑士 赵信",
+      "platform": "lol",
+      "lolSkinId": "5027",
+      "videoVersion": "待核对"
+    }
+  ]
 }

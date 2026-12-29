@@ -47,5 +47,17 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1zFU9zXEKV",
+      "category": "skin",
+      "skinName": "胜利之树 茂凯",
+      "platform": "lol",
+      "lolSkinId": "57007",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

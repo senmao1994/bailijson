@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV14SL26JEEA",
+      "bvid": "BV14SL26JEEA",
+      "title": "【英雄联盟】暗黑女武神 黛安娜 伴生皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/8766eee9335812fc6918b66b206200472c844940.jpg",
+      "date": "2026-05-20",
+      "lastSync": 1783687407,
+      "skinName": "暗黑女武神 黛安娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "131001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

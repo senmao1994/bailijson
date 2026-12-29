@@ -288,5 +288,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Gqj867Ewi",
+      "bvid": "BV1Gqj867Ewi",
+      "title": "【英雄联盟】绝息圣堂 慎 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/560a71508c43cf2add0be031e96237095cecf3a6.jpg",
+      "date": "2026-06-21",
+      "lastSync": 1784856619,
+      "skinName": "绝息圣堂 慎",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "98054",
+      "videoVersion": "待核对"
+    }
+  ]
 }

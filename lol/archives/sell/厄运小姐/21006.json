@@ -46,5 +46,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1zRpweWEQV",
+      "bvid": "BV1zRpweWEQV",
+      "title": "【英雄联盟】黑帮狂花 厄运小姐·莎拉 皮肤特效更新 正式版展示 女枪",
+      "pic": "http://i1.hdslb.com/bfs/archive/e5ce9ff414e7509071ec08c407ac53252fa4f46d.jpg",
+      "date": "2024-09-04",
+      "lastSync": 1784215775,
+      "skinName": "黑帮狂花 厄运小姐",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "21006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

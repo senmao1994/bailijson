@@ -179,5 +179,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "14.23"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1hHzZYHErz",
+      "bvid": "BV1hHzZYHErz",
+      "title": "【英雄联盟】暗影 沃里克 荣誉皮肤全炫彩 正式版展示 狼人",
+      "pic": "http://i0.hdslb.com/bfs/archive/2f711642c31bbc61a3ad5d7986f29910940378f6.jpg",
+      "date": "2024-12-01",
+      "lastSync": 1784858521,
+      "skinName": "暗影 沃里克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "19001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

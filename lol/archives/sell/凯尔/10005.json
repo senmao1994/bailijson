@@ -44,5 +44,20 @@
     "updateChinese": "游戏玩法更新",
     "updateName": "",
     "video": "26.06"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1D24y1T7m3",
+      "bvid": "BV1D24y1T7m3",
+      "title": "【英雄联盟】圣光审判 凯尔 2023正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/9611c132f31c6c9b7956abda7445ecd90d58547a.jpg",
+      "date": "2023-05-09",
+      "lastSync": 1784871917,
+      "skinName": "圣光审判 凯尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "10005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

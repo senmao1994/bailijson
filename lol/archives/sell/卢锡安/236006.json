@@ -108,5 +108,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "25.12"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1hoNizUEFU",
+      "bvid": "BV1hoNizUEFU",
+      "title": "【英雄联盟】源计划：雷 卢锡安 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/9b7e265c6f9310b5b550fbd0e86a65e77cb7fd6f.jpg",
+      "date": "2025-06-17",
+      "lastSync": 1784860678,
+      "skinName": "源计划：雷 卢锡安",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "236006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

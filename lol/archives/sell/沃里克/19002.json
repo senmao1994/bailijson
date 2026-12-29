@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "14.23"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV11XzoY3EjG",
+      "bvid": "BV11XzoY3EjG",
+      "title": "【英雄联盟】海牛狼人&披着海牛的狼 沃里克 正式版展示 狼人",
+      "pic": "http://i0.hdslb.com/bfs/archive/d9baf578f67e0d49b2f2d0f73320516f9a9fa693.jpg",
+      "date": "2024-12-01",
+      "lastSync": 1784858521,
+      "skinName": "披着海牛的狼 沃里克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "19002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

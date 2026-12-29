@@ -1,7 +1,57 @@
-﻿{
-    "id":  "vayne",
-    "name":  "薇恩",
-    "alias":  "Vayne",
-    "key":  67,
-    "title":  "暗夜猎手"
+{
+  "id": "vayne",
+  "name": "薇恩",
+  "alias": "Vayne",
+  "key": 67,
+  "title": "暗夜猎手",
+  "pendingVideos": [
+    {
+      "id": "BV1qQ9sBAEti",
+      "bvid": "BV1qQ9sBAEti",
+      "title": "【英雄联盟】暗夜猎手 薇恩 初始英雄档案展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/fab4a725d671fb180ab632e74a31d3eea7e5c5e2.jpg",
+      "date": "2026-04-29",
+      "lastSync": 1783702633,
+      "skinName": "暗夜猎手",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "67000"
+      ],
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1Jj411e7MM",
+      "bvid": "BV1Jj411e7MM",
+      "title": "【英雄联盟】摄魂猎手 薇恩 神话皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/efddbe2d2aaf4b5870777ecc7e18ace73efacb44.jpg",
+      "date": "2023-10-27",
+      "lastSync": 1783702633,
+      "skinName": "暗夜猎手",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "67000"
+      ],
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1XL4y1T7xw",
+      "bvid": "BV1XL4y1T7xw",
+      "title": "【英雄联盟】至臻 烈焰美人 薇恩 (2022) 典藏皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/24118e3a5913880408ca57f207773467ef0414d1.jpg",
+      "date": "2022-03-18",
+      "lastSync": 1783702633,
+      "skinName": "至臻 烈焰美人 薇恩 (2022)",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "67033"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -47,5 +47,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1R9yQzAEEK",
+      "category": "skin",
+      "skinName": "新创战纪 希维尔",
+      "platform": "lol",
+      "lolSkinId": "15009",
+      "videoVersion": "待核对"
+    }
+  ]
 }

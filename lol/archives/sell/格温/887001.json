@@ -382,5 +382,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1GK4y1m7tr",
+      "bvid": "BV1GK4y1m7tr",
+      "title": "【英雄联盟】太空律动 百万调音 格温 伴生T3皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/75199e41d27080d98e7d2f4274b454311ac44e20.jpg",
+      "date": "2021-04-04",
+      "lastSync": 1784859311,
+      "skinName": "太空律动 “百万调音” 格温",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "887001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -229,5 +229,21 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1StNb65E6W",
+      "bvid": "BV1StNb65E6W",
+      "title": "【英雄联盟】T1 安蓓萨 S15冠军战队皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/b3e9a372ca5a0c277d3e3e93b05b31e13bd43460.jpg",
+      "author": "白礼白里白",
+      "date": "2026年07月14日 17:42:00",
+      "lastSync": 1784392516,
+      "skinName": "T1 安蓓萨",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "799008",
+      "videoVersion": "待核对"
+    }
+  ]
 }

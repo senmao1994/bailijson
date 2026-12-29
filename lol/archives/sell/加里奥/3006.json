@@ -253,5 +253,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "14.21"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1yQSnYaEvH",
+      "bvid": "BV1yQSnYaEvH",
+      "title": "【英雄联盟】鸡里奥 加里奥 特效皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/4cee14a6680c3c52e391c022d095219dcdce8d6d.jpg",
+      "date": "2024-10-31",
+      "lastSync": 1783658414,
+      "skinName": "鸡里奥",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "3006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

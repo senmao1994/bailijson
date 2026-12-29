@@ -272,5 +272,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1bUkkzZEdV",
+      "category": "skin",
+      "skinName": "奥德赛 墨菲特",
+      "platform": "lol",
+      "lolSkinId": "54016",
+      "videoVersion": "待核对"
+    }
+  ]
 }

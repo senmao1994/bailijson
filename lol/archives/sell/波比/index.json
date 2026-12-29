@@ -4,5 +4,46 @@
   "alias": "bobi",
   "key": "10076",
   "title": "圣锤之毅",
-  "platform": "wr"
+  "platform": "wr",
+  "pendingVideos": [
+    {
+      "id": "BV1T9Pie7EE2",
+      "bvid": "BV1T9Pie7EE2",
+      "title": "【英雄联盟】海克斯科技 波比 神话皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/c2e1c683e8b3f82d0509e6f5ad6b23cc67d11aa3.jpg",
+      "date": "2025-02-25",
+      "lastSync": 1784856490,
+      "skinName": "海克斯科技 波比",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "78015",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1Rr4y117RA",
+      "bvid": "BV1Rr4y117RA",
+      "title": "【英雄联盟】魅惑女巫 波比 T3皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/e8a994956fb64f1f459e8a2e4e206c85cf496c48.jpg",
+      "date": "2021-10-07",
+      "lastSync": 1784856490,
+      "skinName": "魅惑女巫 波比",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "78024",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1Dw411F7cD",
+      "bvid": "BV1Dw411F7cD",
+      "title": "【英雄联盟】咖啡甜心 波比 T3皮肤/全炫彩 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/72fbceb0843082713bd2ae9359d6fe9259a3eda3.jpg",
+      "date": "2023-10-23",
+      "lastSync": 1784856490,
+      "skinName": "咖啡甜心 波比",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "78033",
+      "videoVersion": "待核对"
+    }
+  ]
 }

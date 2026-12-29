@@ -398,5 +398,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1hry3BFEf8",
+      "bvid": "BV1hry3BFEf8",
+      "title": "【英雄联盟】青蛙雨衣 崔丝塔娜 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/28e581e873a16d2bea1a3bceced0c8df466f4ab5.jpg",
+      "date": "2025-11-18",
+      "lastSync": 1784860760,
+      "skinName": "青蛙雨衣 崔丝塔娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "18070",
+      "videoVersion": "待核对"
+    }
+  ]
 }

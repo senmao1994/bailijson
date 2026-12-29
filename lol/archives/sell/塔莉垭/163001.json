@@ -86,5 +86,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1Yyt66kEQM",
+      "category": "skin",
+      "skinName": "弗雷尔卓德 塔莉垭",
+      "platform": "lol",
+      "lolSkinId": "163001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

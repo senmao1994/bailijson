@@ -91,5 +91,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV16CiiBxEMZ",
+      "bvid": "BV16CiiBxEMZ",
+      "title": "【英雄联盟】至臻 蒙面女郎 莫甘娜 神话·至臻皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/7ad73b2949e31fe65540d07d247e3afa190de4ce.jpg",
+      "date": "2026-01-04",
+      "lastSync": 1784859699,
+      "skinName": "至臻 蒙面女郎 莫甘娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "25081",
+      "videoVersion": "待核对"
+    }
+  ]
 }

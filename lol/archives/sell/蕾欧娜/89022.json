@@ -91,5 +91,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.04"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV15V411H755",
+      "bvid": "BV15V411H755",
+      "title": "【英雄联盟】DWG 蕾欧娜 S10冠军皮肤&精锐炫彩 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/de4901031cde0690cc158410aa5956f4bc863ec1.jpg",
+      "date": "2021-04-15",
+      "lastSync": 1783662705,
+      "skinName": "DWG 蕾欧娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "89022",
+      "videoVersion": "待核对"
+    }
+  ]
 }

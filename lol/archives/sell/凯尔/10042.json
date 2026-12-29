@@ -286,5 +286,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1eU4y1U7t3",
+      "bvid": "BV1eU4y1U7t3",
+      "title": "【英雄联盟】食日天使 凯尔 史诗皮肤 全炫彩正式版",
+      "pic": "http://i0.hdslb.com/bfs/archive/0b2f572da817f0c125312a191c362a20457c2bf7.jpg",
+      "date": "2022-04-30",
+      "lastSync": 1784871917,
+      "skinName": "食日天使 凯尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "10042",
+      "videoVersion": "待核对"
+    }
+  ]
 }

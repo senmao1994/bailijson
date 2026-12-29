@@ -336,5 +336,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV13N411q7Az",
+      "bvid": "BV13N411q7Az",
+      "title": "【英雄联盟】星界圣骑双子 努努和威朗普  T3皮肤/全炫彩 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/21bcb08a74928f1894f35f412e363b696492e9b6.jpg",
+      "date": "2023-08-29",
+      "lastSync": 1784872593,
+      "skinName": "星界圣骑双子 努努和威朗普",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "20035",
+      "videoVersion": "待核对"
+    }
+  ]
 }

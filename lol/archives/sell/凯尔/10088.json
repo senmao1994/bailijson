@@ -47,5 +47,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1Gr3Y6yEXC",
+      "category": "skin",
+      "skinName": "创始者 银白审判 凯尔",
+      "platform": "lol",
+      "lolSkinId": "10088",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -398,5 +398,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1jfG961EaD",
+      "bvid": "BV1jfG961EaD",
+      "title": "【英雄联盟】玛格丽特披萨大厨 赛恩 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/e6d0600a303a820b63954d55886aa685fbc50fb6.jpg",
+      "date": "2026-05-25",
+      "lastSync": 1784857251,
+      "skinName": "玛格丽特披萨大厨 赛恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "14050",
+      "videoVersion": "待核对"
+    }
+  ]
 }

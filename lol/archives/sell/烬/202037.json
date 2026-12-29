@@ -46,5 +46,20 @@
     "updateName": "",
     "video": "26.13"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV19F411r73H",
+      "bvid": "BV19F411r73H",
+      "title": "【英雄联盟】暗星绝杀 烬 神话幻想皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/65991eedf4656a27bb83e0f21f5ca561f5c13b1b.jpg",
+      "date": "2023-08-27",
+      "lastSync": 1783695235,
+      "skinName": "暗星绝杀 烬",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "202037",
+      "videoVersion": "待核对"
+    }
+  ]
 }

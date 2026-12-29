@@ -61,5 +61,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1wx4y1s7ig",
+      "bvid": "BV1wx4y1s7ig",
+      "title": "【英雄联盟手游】电玩魔爵 佛耶戈 史诗·伴生皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/7a61fafd85dff09301826c079861598ce46c275e.jpg",
+      "date": "2024-08-11",
+      "lastSync": 1784860103,
+      "skinName": "电玩魔爵",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1005702",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -300,5 +300,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1Pc3o6FE3N",
+      "category": "skin",
+      "skinName": "屠龙勇士 潘森",
+      "platform": "lol",
+      "lolSkinId": "80006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

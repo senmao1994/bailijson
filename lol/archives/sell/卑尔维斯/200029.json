@@ -336,5 +336,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1Tfuo6aEjy",
+      "category": "skin",
+      "skinName": "花仙子 卑尔维斯",
+      "platform": "lol",
+      "lolSkinId": "200029",
+      "videoVersion": "待核对"
+    }
+  ]
 }

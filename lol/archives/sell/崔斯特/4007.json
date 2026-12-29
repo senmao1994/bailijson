@@ -50,5 +50,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Au4y1a7M4",
+      "bvid": "BV1Au4y1a7M4",
+      "title": "【英雄联盟】地底世界 崔斯特 特效皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/ad18c63196c93b8e1884bef05e25ad73be2f0278.jpg",
+      "date": "2023-11-03",
+      "lastSync": 1783704165,
+      "skinName": "地底世界 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4007",
+      "videoVersion": "待核对"
+    }
+  ]
 }

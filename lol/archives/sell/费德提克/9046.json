@@ -399,5 +399,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1g6xWzeEzb",
+      "bvid": "BV1g6xWzeEzb",
+      "title": "【英雄联盟】绝命花妖 费德提克 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/7f201c2b0ed2f812f9412be9eabdd6284c6509db.jpg",
+      "date": "2025-10-04",
+      "lastSync": 1783779464,
+      "skinName": "绝命花妖 费德提克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "9046",
+      "videoVersion": "待核对"
+    }
+  ]
 }

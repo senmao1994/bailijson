@@ -101,5 +101,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1N1S4B3Eqb",
+      "bvid": "BV1N1S4B3Eqb",
+      "title": "【英雄联盟】至臻 北极星神 梅尔 神话皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/d47fa5058bdb6d066368fced1411ff67656e5718.jpg",
+      "date": "2025-12-02",
+      "lastSync": 1784596968,
+      "skinName": "至臻 北极星神 梅尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "800010",
+      "videoVersion": "待核对"
+    }
+  ]
 }

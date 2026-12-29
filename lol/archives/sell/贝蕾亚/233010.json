@@ -373,5 +373,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1pH4y1c74W",
+      "bvid": "BV1pH4y1c74W",
+      "title": "【英雄联盟】幻灵海魔人 贝蕾亚 T3皮肤/全炫彩 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/8a50b37402d573ce9f97df90b43d03c3b67ced8e.jpg",
+      "date": "2024-07-31",
+      "lastSync": 1784860154,
+      "skinName": "幻灵海魔人 贝蕾亚",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "233010",
+      "videoVersion": "待核对"
+    }
+  ]
 }

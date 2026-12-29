@@ -50,5 +50,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1nRZvB1EHt",
+      "bvid": "BV1nRZvB1EHt",
+      "title": "【英雄联盟】逍遥赌侠 崔斯特 普通皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/e9e34669ab55e649d23803681194cdbdffe3aa48.jpg",
+      "date": "2026-02-19",
+      "lastSync": 1783704165,
+      "skinName": "逍遥赌侠 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4009",
+      "videoVersion": "待核对"
+    }
+  ]
 }

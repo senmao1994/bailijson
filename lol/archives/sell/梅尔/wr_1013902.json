@@ -55,5 +55,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1ofwxzRER8",
+      "bvid": "BV1ofwxzRER8",
+      "title": "【英雄联盟手游】告白乐章·情声 梅尔 史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/a25523bef69e5137b8eef1a6eb9f73471996d25b.jpg",
+      "date": "2026-03-14",
+      "lastSync": 1784596968,
+      "skinName": "告白乐章·情声",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1013902",
+      "videoVersion": "待核对"
+    }
+  ]
 }

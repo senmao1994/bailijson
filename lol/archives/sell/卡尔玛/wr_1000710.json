@@ -50,5 +50,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Go3u6LEQg",
+      "bvid": "BV1Go3u6LEQg",
+      "title": "【英雄联盟手游】碧空悠游 卡尔玛 夏日限定·史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/bdf6709302047c691e45de8a200c450bf730bbdf.jpg",
+      "date": "2026-07-25",
+      "lastSync": 1784998504,
+      "skinName": "碧空悠游",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1000710",
+      "videoVersion": "待核对"
+    }
+  ]
 }

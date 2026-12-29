@@ -86,5 +86,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1duSgYnErJ",
+      "bvid": "BV1duSgYnErJ",
+      "title": "【英雄联盟】至臻 双城之战2 指挥官 凯特琳 神话皮肤全炫彩 正式版展示 女警 小蛋糕",
+      "pic": "http://i0.hdslb.com/bfs/archive/df7724d367f98e076d54c30b74ead7ef0be8aafd.jpg",
+      "date": "2024-11-20",
+      "lastSync": 1784859333,
+      "skinName": "至臻 双城之战2 指挥官 凯特琳",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "51051",
+      "videoVersion": "待核对"
+    }
+  ]
 }

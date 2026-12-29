@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "26.09"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV16z4y1a7Mb",
+      "bvid": "BV16z4y1a7Mb",
+      "title": "【英雄联盟】战场女武神 凯尔 2023正式版展示 天使",
+      "pic": "http://i1.hdslb.com/bfs/archive/5e030284fdb6f946bef947e59f57ddc4cfcbc71f.jpg",
+      "date": "2023-05-09",
+      "lastSync": 1784871917,
+      "skinName": "战场女武神 凯尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "10004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

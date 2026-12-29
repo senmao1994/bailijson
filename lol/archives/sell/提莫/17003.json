@@ -46,5 +46,21 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Vs1dYPE8a",
+      "bvid": "BV1Vs1dYPE8a",
+      "title": "【英雄联盟】密林猎手 提莫 视觉更新2024 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/0e7be0ab2f1e2b9f6e35b0ffd6717ec99468fc58.jpg",
+      "author": "白礼白里白",
+      "date": "2024年10月06日 01:30:00",
+      "lastSync": 1785575534,
+      "skinName": "密林猎手 提莫",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "17003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

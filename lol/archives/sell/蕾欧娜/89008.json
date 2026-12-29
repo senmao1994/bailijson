@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.12"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1stEE6rE23",
+      "bvid": "BV1stEE6rE23",
+      "title": "【英雄联盟】源计划：山 蕾欧娜 史诗皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/2b9e92916be1311912439a726ffd229f88148203.jpg",
+      "date": "2026-06-09",
+      "lastSync": 1783662705,
+      "skinName": "源计划：山 蕾欧娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "89008",
+      "videoVersion": "待核对"
+    }
+  ]
 }

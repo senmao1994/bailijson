@@ -337,5 +337,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Yx4y1K7Eb",
+      "bvid": "BV1Yx4y1K7Eb",
+      "title": "【英雄联盟】绝息圣堂 厄运小姐·莎拉 史诗皮肤 全炫彩正式版展示 女枪",
+      "pic": "http://i1.hdslb.com/bfs/archive/b7297563420f497ee95c6f39ed42ac999d5f6579.jpg",
+      "date": "2023-03-05",
+      "lastSync": 1784215775,
+      "skinName": "绝息圣堂 厄运小姐",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "21040",
+      "videoVersion": "待核对"
+    }
+  ]
 }

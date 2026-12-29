@@ -79,5 +79,33 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.02"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV11Z4y1c78Z",
+      "bvid": "BV11Z4y1c78Z",
+      "title": "【英雄联盟】腥红之月 亚托克斯 普通/至臻 特效&3D展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/4b9b58f8f8950ca22e6f2d642c0ab611ea4dfbbb.jpg",
+      "date": "2021-04-12",
+      "lastSync": 1784858444,
+      "skinName": "腥红之月 亚托克斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "266007",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1rorCBtEcq",
+      "bvid": "BV1rorCBtEcq",
+      "title": "【英雄联盟】腥红之月 亚托克斯 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/66560433442b0c1cf2e6ae6354cd3b2930e60c13.jpg",
+      "date": "2026-01-16",
+      "lastSync": 1784858444,
+      "skinName": "腥红之月 亚托克斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "266007",
+      "videoVersion": "待核对"
+    }
+  ]
 }

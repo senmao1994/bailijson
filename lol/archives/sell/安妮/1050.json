@@ -401,5 +401,20 @@
     "updateName": "",
     "video": "25.24"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1P7s3etErz",
+      "bvid": "BV1P7s3etErz",
+      "title": "【英雄联盟】战斗公主 安妮 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/cc04d0ee63652cd0bd8457a9e9ea80a50a3ff146.jpg",
+      "date": "2024-08-29",
+      "lastSync": 1785484815,
+      "skinName": "战斗公主 安妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1050",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -311,5 +311,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV17FGo6XE2p",
+      "bvid": "BV17FGo6XE2p",
+      "title": "【英雄联盟】飞天意面 维克兹 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/60fab666b3257ec6c50b1369617f5afbe899934e.jpg",
+      "date": "2026-05-25",
+      "lastSync": 1784857051,
+      "skinName": "飞天意面 维克兹",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "161029",
+      "videoVersion": "待核对"
+    }
+  ]
 }

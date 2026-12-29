@@ -442,5 +442,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.09"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV11q6aYuEVP",
+      "bvid": "BV11q6aYuEVP",
+      "title": "【英雄联盟】 胜利剑圣 易大师 S14赛季皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/24c8e7a0d35c84fcf1bb5cea354dc07b0412a8b4.jpg",
+      "date": "2024-12-29",
+      "lastSync": 1784601921,
+      "skinName": "胜利剑圣 易",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "11106",
+      "videoVersion": "待核对"
+    }
+  ]
 }

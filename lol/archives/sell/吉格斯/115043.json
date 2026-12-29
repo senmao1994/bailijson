@@ -282,5 +282,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1JpF7zhEMe",
+      "bvid": "BV1JpF7zhEMe",
+      "title": "【英雄联盟】龙马烈焰 吉格斯 史诗·马年年限皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/7571a74c67262a09623ec9cd9f976b4b0134751b.jpg",
+      "date": "2026-02-07",
+      "lastSync": 1784859432,
+      "skinName": "龙马烈焰 吉格斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "115043",
+      "videoVersion": "待核对"
+    }
+  ]
 }

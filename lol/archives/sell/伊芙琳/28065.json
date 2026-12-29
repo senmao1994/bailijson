@@ -272,5 +272,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1Dqxh6BES6",
+      "category": "skin",
+      "skinName": "K/DA 生来惹火 伊芙琳",
+      "platform": "lol",
+      "lolSkinId": "28065",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -287,5 +287,20 @@
     "updateName": "",
     "video": "26.13"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1aN411d7iP",
+      "bvid": "BV1aN411d7iP",
+      "title": "【英雄联盟】山海绘卷 烬 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/1ff9fd2365663e1f3d6c241012696df7185c2ea5.jpg",
+      "date": "2021-01-27",
+      "lastSync": 1783695235,
+      "skinName": "山海绘卷 烬",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "202014",
+      "videoVersion": "待核对"
+    }
+  ]
 }

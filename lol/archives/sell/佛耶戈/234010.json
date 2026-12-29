@@ -282,5 +282,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.02"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1jh411W7ax",
+      "bvid": "BV1jh411W7ax",
+      "title": "【英雄联盟】五杀摇滚之杂音 佛耶戈 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/89699cb94ba09657b75cd31e8d433a8062523990.jpg",
+      "date": "2021-08-30",
+      "lastSync": 1784860103,
+      "skinName": "五杀摇滚之噪音 佛耶戈",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "234010",
+      "videoVersion": "待核对"
+    }
+  ]
 }

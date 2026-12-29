@@ -102,5 +102,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1CqE36HEQC",
+      "bvid": "BV1CqE36HEQC",
+      "title": "【英雄联盟】至臻 恶魔假日 乐芙兰 神话皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/2f8ed2cbb59e209aaa8ac102dfa330b6b62a0c9c.jpg",
+      "date": "2026-06-09",
+      "lastSync": 1783687367,
+      "skinName": "至臻 恶魔假日 乐芙兰",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "7059",
+      "videoVersion": "待核对"
+    }
+  ]
 }

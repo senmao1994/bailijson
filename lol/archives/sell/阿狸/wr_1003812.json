@@ -50,5 +50,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1zoKN6cEuC",
+      "bvid": "BV1zoKN6cEuC",
+      "title": "【英雄联盟手游】星之守护者 永绽盛芒 阿狸 神话炫彩皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/f0a69244574933fbee11894fcb72ad4b5d13fff7.jpg",
+      "date": "2026-07-18",
+      "lastSync": 1784392060,
+      "skinName": "星之守护者 永绽盛芒",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1003812",
+      "videoVersion": "待核对"
+    }
+  ]
 }

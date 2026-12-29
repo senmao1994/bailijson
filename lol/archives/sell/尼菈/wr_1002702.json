@@ -55,5 +55,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1eX4y1n7fK",
+      "bvid": "BV1eX4y1n7fK",
+      "title": "【英雄联盟手游】斗魂无双 尼菈 史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/55e5e667a99a88e3998d73cc31d67c7d926d8039.jpg",
+      "date": "2023-07-24",
+      "lastSync": 1784858637,
+      "skinName": "斗魂无双",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1002702",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -287,5 +287,15 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.06"
-  }
+  },
+  "videos": [
+    {
+      "bvid": "BV11h411s7FX",
+      "category": "skin",
+      "skinName": "咖啡甜心 弗拉基米尔",
+      "platform": "lol",
+      "lolSkinId": "8030",
+      "videoVersion": "待核对"
+    }
+  ]
 }

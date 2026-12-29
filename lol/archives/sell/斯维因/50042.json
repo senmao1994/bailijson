@@ -399,5 +399,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1UXX9BcEHr",
+      "bvid": "BV1UXX9BcEHr",
+      "title": "【英雄联盟】 炸鸡之王 斯维因 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/6675813b7487b92a03386f75208d74e34950b314.jpg",
+      "date": "2026-03-30",
+      "lastSync": 1783755335,
+      "skinName": "炸鸡之王 斯维因",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "50042",
+      "videoVersion": "待核对"
+    }
+  ]
 }

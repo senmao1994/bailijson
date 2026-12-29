@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1qZoPBEEKM",
+      "bvid": "BV1qZoPBEEKM",
+      "title": "【英雄联盟】星战 易 特效皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/7503ed15853a00932e9380e1147345ba9dfd5b13.jpg",
+      "date": "2026-04-20",
+      "lastSync": 1784601921,
+      "skinName": "星战 易",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "11002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

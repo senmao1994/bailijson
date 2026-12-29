@@ -55,5 +55,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1UU9ZBVEjj",
+      "bvid": "BV1UU9ZBVEjj",
+      "title": "【英雄联盟手游】极速虹影 艾瑞莉娅 星速竞逐·史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/003ce2164b65e6cb449dc877ee93bfcb27378e7b.jpg",
+      "date": "2026-05-03",
+      "lastSync": 1784857072,
+      "skinName": "极速虹影",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1009413",
+      "videoVersion": "待核对"
+    }
+  ]
 }

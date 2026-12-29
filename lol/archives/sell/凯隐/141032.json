@@ -198,5 +198,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1B7Hm6QEQb",
+      "category": "skin",
+      "skinName": "心之钢 我行我路 凯隐",
+      "platform": "lol",
+      "lolSkinId": "141032",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -48,5 +48,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1GG3E6TEUz",
+      "bvid": "BV1GG3E6TEUz",
+      "title": "【英雄联盟】铁锈浓浓 布里茨 特效皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/b1d40b20c566632f406a2296fb42f824622e39e1.jpg",
+      "date": "2026-07-26",
+      "lastSync": 1785114895,
+      "skinName": "铁锈浓浓 布里茨",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "53076",
+      "videoVersion": "待核对"
+    }
+  ]
 }

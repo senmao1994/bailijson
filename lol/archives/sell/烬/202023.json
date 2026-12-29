@@ -78,5 +78,20 @@
     "updateName": "",
     "video": "26.13"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1ob4y1D7G8",
+      "bvid": "BV1ob4y1D7G8",
+      "title": "【英雄联盟】DWG 烬 S10冠军纪念 全炫彩 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/e5b65a57bb51adc1f6cde98f66b94c565b0935d9.jpg",
+      "date": "2021-04-17",
+      "lastSync": 1783695235,
+      "skinName": "DWG 烬",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "202023",
+      "videoVersion": "待核对"
+    }
+  ]
 }

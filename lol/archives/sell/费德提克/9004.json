@@ -45,5 +45,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "26.08"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1ZFDwBZEZ9",
+      "bvid": "BV1ZFDwBZEZ9",
+      "title": "【英雄联盟】南瓜头 费德提克 普通皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/377f4e216b50c796f64d1e15ba3f66d05e70bf8e.jpg",
+      "date": "2026-04-06",
+      "lastSync": 1783779464,
+      "skinName": "南瓜头 费德提克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "9004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -47,5 +47,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV12KyDzjEv1",
+      "category": "skin",
+      "skinName": "海克斯科技 克格莫",
+      "platform": "lol",
+      "lolSkinId": "96010",
+      "videoVersion": "待核对"
+    }
+  ]
 }

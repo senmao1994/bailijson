@@ -4,5 +4,75 @@
   "alias": "taidamier",
   "key": "10015",
   "title": "蛮族之王",
-  "platform": "wr"
+  "platform": "wr",
+  "pendingVideos": [
+    {
+      "id": "BV16d4y1Y77v",
+      "bvid": "BV16d4y1Y77v",
+      "title": "【英雄联盟】关羽 云长 泰达米尔（蛮王） 特效&3D展示 春节庆典：纷争国度系列",
+      "pic": "http://i1.hdslb.com/bfs/archive/71456cf1d4cc1c400aa0cb5b2d438392667348f6.jpg",
+      "date": "2022-12-20",
+      "lastSync": 1784856690,
+      "skinName": "关羽 云长",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "23006",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1GU4y1h7V4",
+      "bvid": "BV1GU4y1h7V4",
+      "title": "【英雄联盟】腥红之月 泰达米尔 T3皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/c362c307c1344f921c3a94829229496bdd81322b.jpg",
+      "date": "2021-04-12",
+      "lastSync": 1784856690,
+      "skinName": "腥红之月 泰达米尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "23010",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1PJ4m1e7dG",
+      "bvid": "BV1PJ4m1e7dG",
+      "title": "【英雄联盟】胜利之神 泰达米尔 S13赛季第二赛段 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/6af088ceb3a93d5aa6064a3eb2cd090a8d5dd477.jpg",
+      "date": "2024-02-18",
+      "lastSync": 1784856690,
+      "skinName": "蛮族之王",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "23000"
+      ],
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1pXeDzUEJK",
+      "bvid": "BV1pXeDzUEJK",
+      "title": "【英雄联盟】暗裔英雄 泰达米尔 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/2ed116bf87de5f6730f61e515fca082e489af9e8.jpg",
+      "date": "2025-08-28",
+      "lastSync": 1784856690,
+      "skinName": "暗裔英雄 泰达米尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "23037",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1pH4y1m7a4",
+      "bvid": "BV1pH4y1m7a4",
+      "title": "【英雄联盟手游】玉剑传说 沧浪破云 泰达米尔 T3皮肤展示 英雄联盟手游先发皮肤 蛮王",
+      "pic": "http://i1.hdslb.com/bfs/archive/35ab84f0982915ca9e7a9fcf855a5f42e70ca9f6.jpg",
+      "date": "2023-09-22",
+      "lastSync": 1784856690,
+      "skinName": "沧浪破云",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1001508",
+      "videoVersion": "待核对"
+    }
+  ]
 }

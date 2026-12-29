@@ -282,5 +282,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1HL6qBuEbx",
+      "bvid": "BV1HL6qBuEbx",
+      "title": "【英雄联盟】龙马烈焰 波比 史诗·马年年限皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/2c265280310427feed5b4e16abc6ee843fb0fb19.jpg",
+      "date": "2026-01-30",
+      "lastSync": 1784856490,
+      "skinName": "龙马烈焰 波比",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "78042",
+      "videoVersion": "待核对"
+    }
+  ]
 }

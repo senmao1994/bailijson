@@ -49,5 +49,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1r1c7zqECh",
+      "bvid": "BV1r1c7zqECh",
+      "title": "【英雄联盟】 奥斯曼大帝 泰达米尔 TGA限定皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/5b3a4361afd4f9b3fc58441887b2adca34a31341.jpg",
+      "date": "2026-02-13",
+      "lastSync": 1784856690,
+      "skinName": "奥斯曼大帝 泰达米尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "23005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

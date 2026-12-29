@@ -49,5 +49,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1nqNw6WEQa",
+      "bvid": "BV1nqNw6WEQa",
+      "title": "【英雄联盟手游】蒜泥狠 璐璐 乐斗·特效皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/27bbedecafadb6aa6610ec4633b0aaa31a41582f.jpg",
+      "date": "2026-07-12",
+      "lastSync": 1784856240,
+      "skinName": "蒜泥狠",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1004811",
+      "videoVersion": "待核对"
+    }
+  ]
 }

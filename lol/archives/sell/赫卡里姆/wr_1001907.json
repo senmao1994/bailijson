@@ -61,5 +61,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1gx6hBME95",
+      "bvid": "BV1gx6hBME95",
+      "title": "【英雄联盟手游】蕊雪盈春：晏安 赫卡里姆 史诗·马年限定 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/db950989cffbe9c7ba78c6cebcad011d7e321abd.jpg",
+      "date": "2026-02-02",
+      "lastSync": 1784857844,
+      "skinName": "蕊雪盈春：晏安",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1001907",
+      "videoVersion": "待核对"
+    }
+  ]
 }

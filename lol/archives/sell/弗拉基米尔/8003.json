@@ -45,5 +45,15 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "bvid": "BV1DvckzpEF6",
+      "category": "skin",
+      "skinName": "诺斯费拉图  弗拉基米尔",
+      "platform": "lol",
+      "lolSkinId": "8003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

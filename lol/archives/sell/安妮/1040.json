@@ -445,5 +445,20 @@
     "updateName": "",
     "video": "25.24"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1ou4y137GZ",
+      "bvid": "BV1ou4y137GZ",
+      "title": "【英雄联盟】北极星使者 安妮 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/c6c91a6821b1ff5badd5ff671830796d3affce79.jpg",
+      "date": "2023-12-08",
+      "lastSync": 1785484815,
+      "skinName": "北极星使者 安妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1040",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -289,5 +289,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1m5411v7uE",
+      "bvid": "BV1m5411v7uE",
+      "title": "【英雄联盟】神龙尊者 夜之龙 薇恩 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/de6497a717dc6bffe7670a79bc6c9705ab388c1f.jpg",
+      "date": "2024-01-09",
+      "lastSync": 1783702633,
+      "skinName": "神龙尊者 夜之龙 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "67055",
+      "videoVersion": "待核对"
+    }
+  ]
 }

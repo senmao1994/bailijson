@@ -373,5 +373,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1tE4m1R73h",
+      "bvid": "BV1tE4m1R73h",
+      "title": "【英雄联盟】海魔女 卑尔维斯 T3皮肤/全炫彩 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/c8e30022cb7fd540105b0f9e2316286779d73f5e.jpg",
+      "date": "2024-07-17",
+      "lastSync": 1785033005,
+      "skinName": "海魔女 卑尔维斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "200019",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -346,5 +346,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1psHy6nE7h",
+      "category": "skin",
+      "skinName": "心之钢 我行我路 奎桑提",
+      "platform": "lol",
+      "lolSkinId": "897018",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -51,5 +51,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV12bgx6yE6i",
+      "bvid": "BV12bgx6yE6i",
+      "title": "【英雄联盟手游】露展虹舞 阿萝拉 神话·臻宝皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/802da2bee612280677da0d5d2321812e7d97c97c.jpg",
+      "date": "2026-07-23",
+      "lastSync": 1784855936,
+      "skinName": "露展虹舞",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1008504",
+      "videoVersion": "待核对"
+    }
+  ]
 }

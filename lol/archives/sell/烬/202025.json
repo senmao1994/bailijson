@@ -318,5 +318,20 @@
     "updateName": "",
     "video": "26.13"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1z84y1i7AF",
+      "bvid": "BV1z84y1i7AF",
+      "title": "【英雄联盟】至高天 烬 史诗皮肤 全炫彩正式版皮肤",
+      "pic": "http://i1.hdslb.com/bfs/archive/57dda159abac3f2a6b54b59ca9c82cd0e1d50c36.jpg",
+      "date": "2022-11-01",
+      "lastSync": 1783695235,
+      "skinName": "至高天 烬",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "202025",
+      "videoVersion": "待核对"
+    }
+  ]
 }

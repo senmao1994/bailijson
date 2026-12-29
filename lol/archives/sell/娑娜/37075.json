@@ -91,5 +91,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1UYPLzSEGK",
+      "bvid": "BV1UYPLzSEGK",
+      "title": "【英雄联盟】至臻 安魂曲 娑娜 神话皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/3ba99f927cb6edc03d648b012dbcdb9da1dcf5ed.jpg",
+      "date": "2026-03-02",
+      "lastSync": 1784859138,
+      "skinName": "至臻 安魂曲 娑娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "37075",
+      "videoVersion": "待核对"
+    }
+  ]
 }

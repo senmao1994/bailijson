@@ -50,5 +50,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV195fGBqEHd",
+      "bvid": "BV195fGBqEHd",
+      "title": "【英雄联盟】探戈灵魂 崔斯特 普通皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/865403b5b93b365a119790857faa480d8a668104.jpg",
+      "date": "2026-02-20",
+      "lastSync": 1783704165,
+      "skinName": "探戈灵魂 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -437,5 +437,33 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.02"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1F44y187iA",
+      "bvid": "BV1F44y187iA",
+      "title": "【英雄联盟】黑夜使者 泰达米尔 T3皮肤/全炫彩 特效＆3D展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/e8f4cd6d93da31a903b3ede1fa91d9d4ddbbd0e2.jpg",
+      "date": "2021-09-22",
+      "lastSync": 1784856690,
+      "skinName": "黑夜使者 泰达米尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "23018",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV15KzEBzEpX",
+      "bvid": "BV15KzEBzEpX",
+      "title": "【英雄联盟】黑夜使者 泰达米尔 至强 圣堂炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/3c0a48d0fe6c900be6bb2ee5908fb881f11e0f16.jpg",
+      "date": "2026-01-21",
+      "lastSync": 1784856690,
+      "skinName": "黑夜使者 泰达米尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "23018",
+      "videoVersion": "待核对"
+    }
+  ]
 }

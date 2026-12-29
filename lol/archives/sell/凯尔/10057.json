@@ -289,5 +289,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.09"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1o44y1c72n",
+      "bvid": "BV1o44y1c72n",
+      "title": "【英雄联盟】玉剑传说 翼剑仙 凯尔 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/2eff2bf73c0f3ef45ab713fe904678354e3bda21.jpg",
+      "date": "2023-08-15",
+      "lastSync": 1784871917,
+      "skinName": "玉剑传说 翼剑仙",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "10057",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "25.10"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1pxJVzrERw",
+      "bvid": "BV1pxJVzrERw",
+      "title": "【英雄联盟】美国大叔 瑞兹 模型皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/9e0dcee40ff05a2748f3db03b73f5c83858cb5cb.jpg",
+      "date": "2025-05-18",
+      "lastSync": 1783786788,
+      "skinName": "美国大叔 瑞兹",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "13003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

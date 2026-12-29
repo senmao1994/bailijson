@@ -61,5 +61,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1z9FozkEQ4",
+      "bvid": "BV1z9FozkEQ4",
+      "title": "【英雄联盟手游】至臻 告白气球 伊泽瑞尔 神话皮肤展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/0d55fe082a0731b924dcbbbf3e8e1825571b2967.jpg",
+      "date": "2026-02-08",
+      "lastSync": 1784858420,
+      "skinName": "至臻 告白气球",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1009817",
+      "videoVersion": "待核对"
+    }
+  ]
 }

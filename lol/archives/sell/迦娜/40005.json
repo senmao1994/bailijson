@@ -47,5 +47,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1uAha6JECx",
+      "category": "skin",
+      "skinName": "女主播 迦娜",
+      "platform": "lol",
+      "lolSkinId": "40005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

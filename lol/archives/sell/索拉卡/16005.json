@@ -44,5 +44,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV14zxXeEEUD",
+      "bvid": "BV14zxXeEEUD",
+      "title": "【英雄联盟】 蕉泥座人 索拉卡 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/8ef9a77b61feba4b6e535a291f6f268f663addc6.jpg",
+      "date": "2024-10-03",
+      "lastSync": 1784872553,
+      "skinName": "蕉泥座人 索拉卡",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "16005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -228,5 +228,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV154uU6HEhM",
+      "category": "skin",
+      "skinName": "驯龙女巫 璐璐",
+      "platform": "lol",
+      "lolSkinId": "117003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

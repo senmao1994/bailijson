@@ -317,5 +317,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV16z421i7Uj",
+      "bvid": "BV16z421i7Uj",
+      "title": "【英雄联盟】幻灵巨熊 俄洛伊 T3皮肤/全炫彩 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/1f2bafe5f999f4810859a0431bc22c22a6999a77.jpg",
+      "date": "2024-07-31",
+      "lastSync": 1784857285,
+      "skinName": "幻灵巨熊 俄洛伊",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "420027",
+      "videoVersion": "待核对"
+    }
+  ]
 }

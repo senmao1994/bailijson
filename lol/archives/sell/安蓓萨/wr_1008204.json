@@ -47,5 +47,21 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1YfQcBpEAY",
+      "bvid": "BV1YfQcBpEAY",
+      "title": "【英雄联盟手游】斗魂无双 安蓓萨 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/b332e0a9f29b8d44512d663a5011ef5038e32bd0.jpg",
+      "author": "白礼白里白",
+      "date": "2026年04月10日 20:44:00",
+      "lastSync": 1784392512,
+      "skinName": "斗魂无双",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1008204",
+      "videoVersion": "待核对"
+    }
+  ]
 }

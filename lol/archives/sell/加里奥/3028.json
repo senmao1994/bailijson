@@ -480,5 +480,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1pP4y1C7Mw",
+      "bvid": "BV1pP4y1C7Mw",
+      "title": "【英雄联盟】剪纸仙灵 加里奥 史诗·兔年年限 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/ab63b6bca5a3fc64e084a2685c56af59ad127c47.jpg",
+      "date": "2023-01-07",
+      "lastSync": 1783658414,
+      "skinName": "剪纸仙灵 加里奥",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "3028",
+      "videoVersion": "待核对"
+    }
+  ]
 }

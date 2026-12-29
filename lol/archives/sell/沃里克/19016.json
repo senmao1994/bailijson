@@ -317,5 +317,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "14.22"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV13m4y157z6",
+      "bvid": "BV13m4y157z6",
+      "title": "【英雄联盟】源计划：末日 沃里克 T3皮肤全炫彩 正式版展示 狼人",
+      "pic": "http://i2.hdslb.com/bfs/archive/0fe396171d0632155ac26e6bb3de42091ad29c69.jpg",
+      "date": "2023-09-19",
+      "lastSync": 1784858521,
+      "skinName": "源计划：末日 沃里克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "19016",
+      "videoVersion": "待核对"
+    }
+  ]
 }

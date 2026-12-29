@@ -288,5 +288,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1bAj866Eg7",
+      "bvid": "BV1bAj866Eg7",
+      "title": "【英雄联盟】绝息圣堂 烬 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/d25d66c995ac790f9df4cc8b1c2f9408f3fc6b4a.jpg",
+      "date": "2026-06-21",
+      "lastSync": 1783695235,
+      "skinName": "绝息圣堂 烬",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "202064",
+      "videoVersion": "待核对"
+    }
+  ]
 }

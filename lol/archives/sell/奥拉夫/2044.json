@@ -398,5 +398,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.01"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1En4y1o7zm",
+      "bvid": "BV1En4y1o7zm",
+      "title": "【英雄联盟】地狱火 奥拉夫 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/7c838712626341e5c8b33fa4a28fe106e4b44d43.jpg",
+      "date": "2024-05-29",
+      "lastSync": 1783702886,
+      "skinName": "地狱火 奥拉夫",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "2044",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -10,5 +10,55 @@
     "alias": "Teemo",
     "key": 17,
     "title": "迅捷斥候"
-  }
+  },
+  "pendingVideos": [
+    {
+      "id": "BV1SH1BYGEF2",
+      "bvid": "BV1SH1BYGEF2",
+      "title": "【英雄联盟】 提莫 约德尔人的一大步 史诗皮肤 视觉更新2024 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/8c8e4c674810d8c978600bfbc0daa3e48ac3a2d5.jpg",
+      "author": "白礼白里白",
+      "date": "2024年10月06日 21:41:00",
+      "lastSync": 1785575539,
+      "skinName": "迅捷斥候",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "17000"
+      ],
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1Ee1RYMEct",
+      "bvid": "BV1Ee1RYMEct",
+      "title": "【英雄联盟】迅捷斥候 提莫 视觉更新2024 英雄档案展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/61e82a2dbc0e4aadbd055d7e327e38c5f6a128a1.jpg",
+      "author": "白礼白里白",
+      "date": "2024年10月05日 20:10:00",
+      "lastSync": 1785575531,
+      "skinName": "迅捷斥候",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "17000"
+      ],
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1PecAe3EqW",
+      "bvid": "BV1PecAe3EqW",
+      "title": "【英雄联盟手游】灵机慧谋 提莫 限定史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/bf6d4f8f8ed7cfff2b4fa167a969501e2e9496b0.jpg",
+      "author": "白礼白里白",
+      "date": "2025年01月11日 20:15:00",
+      "lastSync": 1785575531,
+      "skinName": "灵机慧谋",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1004612",
+      "videoVersion": "待核对"
+    }
+  ]
 }

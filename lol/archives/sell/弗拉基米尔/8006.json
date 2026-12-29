@@ -44,5 +44,15 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.06"
-  }
+  },
+  "videos": [
+    {
+      "bvid": "BV1RTcRzcEJ5",
+      "category": "skin",
+      "skinName": "摄魂男爵 弗拉基米尔",
+      "platform": "lol",
+      "lolSkinId": "8006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

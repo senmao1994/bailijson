@@ -402,5 +402,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV16uFpz1ErF",
+      "bvid": "BV16uFpz1ErF",
+      "title": "【英雄联盟】龙马烈焰 悠米 史诗·马年年限皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/8adf8fa71c0ef4f6947892c0f8f0280cb8d3b3f7.jpg",
+      "date": "2026-02-07",
+      "lastSync": 1784859409,
+      "skinName": "龙马烈焰 悠米",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "350070",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -44,5 +44,20 @@
     "updateChinese": "视觉更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1RpaszxENf",
+      "bvid": "BV1RpaszxENf",
+      "title": "【英雄联盟】秘密特工 赵信 视觉更新2025 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/fe8c11092e6b7448e8153969d09ebac0fc42b487.jpg",
+      "date": "2025-09-01",
+      "lastSync": 1783787991,
+      "skinName": "秘密特工 赵信",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "5006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

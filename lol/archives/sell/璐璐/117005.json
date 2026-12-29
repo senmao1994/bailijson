@@ -300,5 +300,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1fUu96rEgo",
+      "category": "skin",
+      "skinName": "泳池派对 璐璐",
+      "platform": "lol",
+      "lolSkinId": "117005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

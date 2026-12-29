@@ -399,5 +399,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1q6wBz4Em3",
+      "bvid": "BV1q6wBz4Em3",
+      "title": "【英雄联盟】银焰骑士 纳亚菲利 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/06f743bb0222414fef65a26888b1d6e141a8f3ff.jpg",
+      "date": "2026-03-18",
+      "lastSync": 1784858498,
+      "skinName": "银焰骑士 纳亚菲利",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "950029",
+      "videoVersion": "待核对"
+    }
+  ]
 }

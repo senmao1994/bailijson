@@ -77,5 +77,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV17RXaBnEig",
+      "bvid": "BV17RXaBnEig",
+      "title": "【英雄联盟】至臻 小气大亨 莫德凯撒 神话皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/07a2ae5ffb15500494b8fe8426b67c1bc9196297.jpg",
+      "date": "2026-03-30",
+      "lastSync": 1784856822,
+      "skinName": "至臻 小气大亨 莫德凯撒",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "82055",
+      "videoVersion": "待核对"
+    }
+  ]
 }

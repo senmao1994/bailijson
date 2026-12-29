@@ -54,5 +54,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1ytJV6FEYo",
+      "bvid": "BV1ytJV6FEYo",
+      "title": "【英雄联盟手游】勇士辉煌 嘉文四世 NBA联动·史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/fc874f3ef3f27b208b4a940ca3424858c45a4cfc.jpg",
+      "date": "2026-06-13",
+      "lastSync": 1784856850,
+      "skinName": "勇士辉煌",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1005613",
+      "videoVersion": "待核对"
+    }
+  ]
 }

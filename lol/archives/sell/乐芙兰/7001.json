@@ -44,5 +44,20 @@
     "updateChinese": "视觉更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1BeZHYGEbv",
+      "bvid": "BV1BeZHYGEbv",
+      "title": "【英雄联盟】潮流女王 乐芙兰 普通皮肤 视觉更新2025 正式版展示 妖姬",
+      "pic": "http://i1.hdslb.com/bfs/archive/e6221e61d445536de323a058f93ae53d622422c3.jpg",
+      "date": "2025-03-31",
+      "lastSync": 1783687367,
+      "skinName": "潮流女王 乐芙兰",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "7001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -201,5 +201,20 @@
     "updateChinese": "2018年6月",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV12VfPBKEQ1",
+      "bvid": "BV12VfPBKEQ1",
+      "title": "【英雄联盟】战地机甲 厄加特 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/0ceb06fb30b0da2c203d4c85834e061221dc2a05.jpg",
+      "date": "2026-02-22",
+      "lastSync": 1783788048,
+      "skinName": "战地机甲 厄加特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "6003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

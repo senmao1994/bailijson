@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "14.23"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Ep6KY9EvZ",
+      "bvid": "BV1Ep6KY9EvZ",
+      "title": "【英雄联盟】冻原猎手 沃里克 特效皮肤 正式版展示 狼人",
+      "pic": "http://i0.hdslb.com/bfs/archive/71ef29619039e6609d108c9b56b4b01298663a02.jpg",
+      "date": "2024-12-02",
+      "lastSync": 1784858521,
+      "skinName": "冻原猎手 沃里克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "19004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

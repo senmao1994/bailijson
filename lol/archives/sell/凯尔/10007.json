@@ -44,5 +44,20 @@
     "updateChinese": "游戏玩法更新",
     "updateName": "",
     "video": "26.10"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1po4y147sd",
+      "bvid": "BV1po4y147sd",
+      "title": "【英雄联盟】防暴天使 凯尔 特效皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/fc38318fe2f0b48a47bb045c35008e637d6475b3.jpg",
+      "date": "2023-05-09",
+      "lastSync": 1784871917,
+      "skinName": "防暴天使 凯尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "10007",
+      "videoVersion": "待核对"
+    }
+  ]
 }

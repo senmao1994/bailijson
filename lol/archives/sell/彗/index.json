@@ -10,5 +10,36 @@
     "alias": "Hwei",
     "key": 910,
     "title": "异画师"
-  }
+  },
+  "pendingVideos": [
+    {
+      "id": "BV1Jc411i7R5",
+      "bvid": "BV1Jc411i7R5",
+      "title": "【英雄联盟】异画师 彗 英雄正式版展示 Hwei",
+      "pic": "http://i1.hdslb.com/bfs/archive/85d48a3da241aabe5dc2de24fe992d80f18d86d2.jpg",
+      "date": "2023-12-05",
+      "lastSync": 1784856916,
+      "skinName": "异画师",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "910000"
+      ],
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1JG411v7Rw",
+      "bvid": "BV1JG411v7Rw",
+      "title": "【英雄联盟】北极星使者 彗 T3伴生皮肤/全炫彩 正式版展示 Hwei",
+      "pic": "http://i2.hdslb.com/bfs/archive/0a84d77549a85473a0721cc1d4f13a890427835c.jpg",
+      "date": "2023-12-05",
+      "lastSync": 1784856916,
+      "skinName": "北极星使者 彗",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "910001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

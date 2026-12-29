@@ -336,5 +336,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1DYuZ6uERQ",
+      "category": "skin",
+      "skinName": "花仙子 璐璐",
+      "platform": "lol",
+      "lolSkinId": "117056",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1y6DkBXE1b",
+      "bvid": "BV1y6DkBXE1b",
+      "title": "【英雄联盟】源计划：改 · 林 易 神话幻想皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/13a69db7d16b509335be7341a32e9d7310f49487.jpg",
+      "date": "2026-04-11",
+      "lastSync": 1784601921,
+      "skinName": "源计划：改 · 林 易",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "11116",
+      "videoVersion": "待核对"
+    }
+  ]
 }

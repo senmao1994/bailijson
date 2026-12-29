@@ -50,5 +50,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1NSf3BRE9Y",
+      "bvid": "BV1NSf3BRE9Y",
+      "title": "【英雄联盟】魔幻卡牌 崔斯特 传说皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/f92b85cb274b61735e9bea25637b4162c7f9ff52.jpg",
+      "date": "2026-02-20",
+      "lastSync": 1783704165,
+      "skinName": "魔幻卡牌 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

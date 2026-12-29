@@ -233,5 +233,30 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV11g41167iq",
+      "bvid": "BV11g41167iq",
+      "title": "【英雄联盟】胜利枪神 卢锡安 S10赛季奖励皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/6ec04e5bec2510e619a8cd6f3fc62b00d05fac53.jpg",
+      "date": "2022-08-16",
+      "lastSync": 1784860678,
+      "skinName": "胜利枪神 卢锡安",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "236025",
+      "videoVersion": "待核对"
+    },
+    {
+      "bvid": "BV1re2EzREQh",
+      "category": "skin",
+      "skinName": "胜利枪神 卢锡安",
+      "platform": "lol",
+      "lolSkinId": "236025",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

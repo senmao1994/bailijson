@@ -46,5 +46,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1ZFuS6ZEdW",
+      "category": "skin",
+      "skinName": "糖果女巫 璐璐",
+      "platform": "lol",
+      "lolSkinId": "117001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

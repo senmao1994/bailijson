@@ -418,5 +418,30 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV19L4y1i7WD",
+      "bvid": "BV19L4y1i7WD",
+      "title": "【英雄联盟】胜利机器人 布里茨 S11赛季奖励皮肤/全炫彩（单排/双排 灵活排位） 特效＆3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/908633f488f90c0a4febb77fb1441fd85dc6de84.jpg",
+      "date": "2021-10-28",
+      "lastSync": 1784856664,
+      "skinName": "胜利机器人 布里茨",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "53036",
+      "videoVersion": "待核对"
+    },
+    {
+      "bvid": "BV1y62wz2Eoh",
+      "category": "skin",
+      "skinName": "胜利机器人 布里茨",
+      "platform": "lol",
+      "lolSkinId": "53036",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

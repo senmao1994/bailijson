@@ -354,5 +354,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.11"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1JK4y1K7We",
+      "bvid": "BV1JK4y1K7We",
+      "title": "【英雄联盟】腥红之月 希维尔 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/ed1ced74f6eebaaf30c75106660833ea2bd52bbc.jpg",
+      "date": "2021-04-11",
+      "lastSync": 1784858143,
+      "skinName": "腥红之月 希维尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "15016",
+      "videoVersion": "待核对"
+    }
+  ]
 }

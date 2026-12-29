@@ -95,5 +95,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1MANA6qE1g",
+      "bvid": "BV1MANA6qE1g",
+      "title": "【英雄联盟手游】影坛巨匠 瑞兹 宝典限定·史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/f3297ad393929eae3f6aacd67deee8e436164e81.jpg",
+      "date": "2026-07-11",
+      "lastSync": 1783786788,
+      "skinName": "影坛巨匠",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1013706",
+      "videoVersion": "待核对"
+    }
+  ]
 }

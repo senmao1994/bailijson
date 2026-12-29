@@ -55,5 +55,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1pfjn63E1x",
+      "bvid": "BV1pfjn63E1x",
+      "title": "【英雄联盟手游】灭迹行者 烬 宝典限定皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/9d02be0b00fcb7743fc31cd5bf9c6ee1a6431fc1.jpg",
+      "date": "2026-06-20",
+      "lastSync": 1783695235,
+      "skinName": "灭迹行者",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1002206",
+      "videoVersion": "待核对"
+    }
+  ]
 }

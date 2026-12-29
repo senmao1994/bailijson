@@ -311,5 +311,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1VPZRBHEUD",
+      "bvid": "BV1VPZRBHEUD",
+      "title": "【英雄联盟】奥德赛 崔斯特 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/afaa4fb9d86c8cc60c2f11d5a5dea27f385113b9.jpg",
+      "date": "2026-02-19",
+      "lastSync": 1783704165,
+      "skinName": "奥德赛 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4013",
+      "videoVersion": "待核对"
+    }
+  ]
 }

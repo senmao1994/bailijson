@@ -46,5 +46,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": "26.01"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1NeqYBfEhs",
+      "bvid": "BV1NeqYBfEhs",
+      "title": "【英雄联盟】舞会公主 安妮 限定皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/141740d499539541d21ea6f26eac1041b425b5d1.jpg",
+      "date": "2025-12-16",
+      "lastSync": 1785484815,
+      "skinName": "舞会公主 安妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

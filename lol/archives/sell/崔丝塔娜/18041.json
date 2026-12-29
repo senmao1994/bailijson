@@ -383,5 +383,33 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1AL4y1b7Fe",
+      "bvid": "BV1AL4y1b7Fe",
+      "title": "【英雄联盟】虎头虎脑 崔丝塔娜 虎年限定 全炫彩 特效&3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/a6a920ab3c0b07c91dfca29ea4f1b97a1d086c7a.jpg",
+      "date": "2022-01-11",
+      "lastSync": 1784860760,
+      "skinName": "虎头虎脑 崔丝塔娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "18041",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1Gu411U7xF",
+      "bvid": "BV1Gu411U7xF",
+      "title": "【英雄联盟】虎头虎脑 崔丝塔娜 虎年限定皮肤 特效&3D展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/45fae0618d323b37b3cb77b709d23a4e20a4dcfa.jpg",
+      "date": "2022-01-07",
+      "lastSync": 1784860760,
+      "skinName": "虎头虎脑 崔丝塔娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "18041",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -85,5 +85,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1AE4m1d7Pq",
+      "bvid": "BV1AE4m1d7Pq",
+      "title": "【英雄联盟】T1 奥莉安娜 T3皮肤/精锐炫彩 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/e6c18533a4f76352f866e2d9fa8d57f78e1a446c.jpg",
+      "date": "2024-08-14",
+      "lastSync": 1784858475,
+      "skinName": "T1 奥莉安娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "61038",
+      "videoVersion": "待核对"
+    }
+  ]
 }

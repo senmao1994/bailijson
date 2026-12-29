@@ -44,5 +44,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1vfxDedEFZ",
+      "bvid": "BV1vfxDedEFZ",
+      "title": "【英雄联盟】 圣洁化身 索拉卡  特效皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/529325e11d1da3d70b21dbcb7faa26bfeb4759ca.jpg",
+      "date": "2024-10-03",
+      "lastSync": 1784872553,
+      "skinName": "圣洁化身 索拉卡",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "16003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

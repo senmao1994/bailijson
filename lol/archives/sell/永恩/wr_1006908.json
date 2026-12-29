@@ -53,5 +53,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1D38wzmEqV",
+      "bvid": "BV1D38wzmEqV",
+      "title": "【英雄联盟手游】寻道世尊 永恩 终极皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/b3535a16129363e0e044801d3aedb5195c6ad0d1.jpg",
+      "date": "2025-07-23",
+      "lastSync": 1784859722,
+      "skinName": "寻道世尊",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1006908",
+      "videoVersion": "待核对"
+    }
+  ]
 }

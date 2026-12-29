@@ -61,5 +61,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1DPFgz8Edw",
+      "bvid": "BV1DPFgz8Edw",
+      "title": "【英雄联盟手游】蕊雪盈春：淑瑞 丽桑卓 史诗·马年限定 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/c608cfd959759764bbae47b7c1f2045f3d5c7b82.jpg",
+      "date": "2026-02-03",
+      "lastSync": 1784859580,
+      "skinName": "蕊雪盈春：淑瑞",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1010906",
+      "videoVersion": "待核对"
+    }
+  ]
 }

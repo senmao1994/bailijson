@@ -47,5 +47,17 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1tySLzwEK7",
+      "category": "skin",
+      "skinName": "永恒 胜利之剑 亚托克斯",
+      "platform": "lol",
+      "lolSkinId": "266041",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

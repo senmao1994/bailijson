@@ -196,5 +196,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1AeL16rE2U",
+      "bvid": "BV1AeL16rE2U",
+      "title": "【英雄联盟】黑潮 黛安娜 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/7f9205a9751d99e95bd38a43a12af380bac0188b.jpg",
+      "date": "2026-05-20",
+      "lastSync": 1783687407,
+      "skinName": "黑潮 黛安娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "131012",
+      "videoVersion": "待核对"
+    }
+  ]
 }

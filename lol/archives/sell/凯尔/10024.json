@@ -286,5 +286,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.09"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Ck4y1j7bg",
+      "bvid": "BV1Ck4y1j7bg",
+      "title": "【英雄联盟】屠龙勇士 凯尔 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/93b109c53f222e30199746bee50f772efe0b2a19.jpg",
+      "date": "2023-05-11",
+      "lastSync": 1784871917,
+      "skinName": "屠龙勇士 凯尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "10024",
+      "videoVersion": "待核对"
+    }
+  ]
 }

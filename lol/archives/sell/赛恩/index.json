@@ -13,5 +13,62 @@
     "key": "10125",
     "title": "亡灵战神",
     "platform": "wr"
-  }
+  },
+  "pendingVideos": [
+    {
+      "id": "BV1tp4y1L7Hy",
+      "bvid": "BV1tp4y1L7Hy",
+      "title": "【英雄联盟】霸天零式 赛恩 T2皮肤/全炫彩 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/382249a1a8ccb2134752cd91395185242cf081bb.jpg",
+      "date": "2023-09-06",
+      "lastSync": 1784857251,
+      "skinName": "霸天零式 赛恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "14005",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1Kf4y1p7p9",
+      "bvid": "BV1Kf4y1p7p9",
+      "title": "【英雄联盟】黯晶战神 赛恩 T3皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/ead9a2b481a8935dfa368d1158dbce77f7f5ed21.jpg",
+      "date": "2021-04-19",
+      "lastSync": 1784857251,
+      "skinName": "黯晶战神 赛恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "14022",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1h34y1L7pN",
+      "bvid": "BV1h34y1L7pN",
+      "title": "【英雄联盟】西部魔影 合成天使 赛恩 T3皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/669060ab059b0b919c9d1cd77cd80c98c18e9659.jpg",
+      "date": "2022-06-04",
+      "lastSync": 1784857251,
+      "skinName": "西部魔影 合成天使 赛恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "14030",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1uN4y1R7GS",
+      "bvid": "BV1uN4y1R7GS",
+      "title": "【英雄联盟】星神圣骑 赛恩  T3皮肤/全炫彩 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/ae58eb28ce8265ca460c6c41a4fe5b23573433e9.jpg",
+      "date": "2023-08-29",
+      "lastSync": 1784857251,
+      "skinName": "亡灵战神",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "14000"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

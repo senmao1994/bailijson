@@ -373,5 +373,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1oo4y1q7Ag",
+      "bvid": "BV1oo4y1q7Ag",
+      "title": "【英雄联盟】花仙贤者 米利欧 T3皮肤/全炫彩 最终版展示 仙子之庭 花仙子",
+      "pic": "http://i0.hdslb.com/bfs/archive/3e1f0be0e723d1767795e47ae1c993e46cd052c2.jpg",
+      "date": "2023-03-22",
+      "lastSync": 1784860699,
+      "skinName": "花仙贤者 米利欧",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "902001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

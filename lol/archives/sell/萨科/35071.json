@@ -91,5 +91,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1qUoCBZEhF",
+      "bvid": "BV1qUoCBZEhF",
+      "title": "【英雄联盟】至臻 万魔殿 萨科 神话皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/35603bfb2923b64ce81df561c1140100af5e393e.jpg",
+      "date": "2026-04-27",
+      "lastSync": 1784857902,
+      "skinName": "至臻 万魔殿 萨科",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "35071",
+      "videoVersion": "待核对"
+    }
+  ]
 }

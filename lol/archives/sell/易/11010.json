@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.08"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1BM4y1F7TL",
+      "bvid": "BV1BM4y1F7TL",
+      "title": "【英雄联盟】 斩星魔剑 易 史诗·限定皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/3cb6b79d5abfb38f65f663391cacc0b6dbc3d490.jpg",
+      "date": "2022-01-01",
+      "lastSync": 1784601921,
+      "skinName": "斩星魔剑 易",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "11010",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -86,5 +86,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1gh3m6mETM",
+      "bvid": "BV1gh3m6mETM",
+      "title": "【英雄联盟】征服者 阿利斯塔 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/4bb125f8855f7cb8e3d4ca369589b5c6f5cfb502.jpg",
+      "date": "2026-08-01",
+      "lastSync": 1785923982,
+      "skinName": "征服者 阿利斯塔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "12020",
+      "videoVersion": "待核对"
+    }
+  ]
 }

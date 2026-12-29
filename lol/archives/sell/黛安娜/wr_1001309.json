@@ -47,5 +47,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1ap4y1w7yF",
+      "bvid": "BV1ap4y1w7yF",
+      "title": "【英雄联盟手游】玉剑传说 平湖秋月 黛安娜 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/59809b5de0c844eda2b13be80e88f3c6c879e53d.jpg",
+      "date": "2023-09-22",
+      "lastSync": 1783687407,
+      "skinName": "平湖秋月",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1001309",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -383,5 +383,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV169Ng6yEaM",
+      "bvid": "BV169Ng6yEaM",
+      "title": "【英雄联盟】胜利之傲 雷恩加尔 S16第二主题赛季皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/d5c430ee9a63f215f71d8b5e1b0302d331eb8134.jpg",
+      "date": "2026-07-12",
+      "lastSync": 1784856177,
+      "skinName": "胜利之傲 雷恩加尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "107049",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -345,5 +345,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1VFwvemEzQ",
+      "bvid": "BV1VFwvemEzQ",
+      "title": "【英雄联盟】皮城议员 梅尔 伴生·史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/2be41f54bd66d57db684b595e04d0e067f8896f6.jpg",
+      "date": "2025-01-22",
+      "lastSync": 1784596968,
+      "skinName": "皮城议员 梅尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "800001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

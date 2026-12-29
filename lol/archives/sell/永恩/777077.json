@@ -346,5 +346,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV15hpc6nEiJ",
+      "category": "skin",
+      "skinName": "心之钢 我行我路 永恩",
+      "platform": "lol",
+      "lolSkinId": "777077",
+      "videoVersion": "待核对"
+    }
+  ]
 }

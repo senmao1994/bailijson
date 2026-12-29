@@ -52,5 +52,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1fFiwBoEZp",
+      "bvid": "BV1fFiwBoEZp",
+      "title": "【英雄联盟手游】金猴耀世 孙悟空 神话·传承皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/3d438e84bdf9444cddaf7953fb12f754747295d5.jpg",
+      "date": "2026-01-02",
+      "lastSync": 1784860343,
+      "skinName": "金猴耀世",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1000908",
+      "videoVersion": "待核对"
+    }
+  ]
 }

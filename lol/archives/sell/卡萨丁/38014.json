@@ -47,5 +47,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1k7yXz2ExF",
+      "category": "skin",
+      "skinName": "海克斯科技 卡萨丁",
+      "platform": "lol",
+      "lolSkinId": "38014",
+      "videoVersion": "待核对"
+    }
+  ]
 }

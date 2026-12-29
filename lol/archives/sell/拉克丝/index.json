@@ -5,5 +5,23 @@
     "alias": "Lux",
     "key": 99,
     "title": "光辉女郎"
-  }
+  },
+  "pendingVideos": [
+    {
+      "bvid": "BV1sr421j75G",
+      "category": "skin",
+      "skinName": "花仙子 拉克丝",
+      "platform": "lol",
+      "lolSkinId": "99061",
+      "videoVersion": "待核对"
+    },
+    {
+      "bvid": "BV14V411K7QT",
+      "category": "skin",
+      "skinName": "斗魂觉醒 拉克丝",
+      "platform": "lol",
+      "lolSkinId": "99038",
+      "videoVersion": "待核对"
+    }
+  ]
 }

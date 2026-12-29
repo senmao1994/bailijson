@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "25.10"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1NNEgzvEX9",
+      "bvid": "BV1NNEgzvEX9",
+      "title": "【英雄联盟】瑞兹·白须 模型皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/78f4391ca17b42b027e112e0374782cde5490fce.jpg",
+      "date": "2025-05-11",
+      "lastSync": 1783786788,
+      "skinName": "瑞兹·白须",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "13009",
+      "videoVersion": "待核对"
+    }
+  ]
 }

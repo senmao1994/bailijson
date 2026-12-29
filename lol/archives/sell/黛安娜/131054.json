@@ -322,5 +322,20 @@
     "updateName": "",
     "video": "26.11"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1kA4m1L773",
+      "bvid": "BV1kA4m1L773",
+      "title": "【英雄联盟】天龙之子 黛安娜 龙年限定·史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/756577830bcd294de06fd47be6e910b5e725ceee.jpg",
+      "date": "2024-02-04",
+      "lastSync": 1783687407,
+      "skinName": "天龙之子 黛安娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "131054",
+      "videoVersion": "待核对"
+    }
+  ]
 }

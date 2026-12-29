@@ -350,5 +350,22 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.24"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1epwLecEem",
+      "bvid": "BV1epwLecEem",
+      "title": "【英雄联盟】剪纸仙灵 娜美 蛇年年限·史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/4146c9e2c4ac8cb005f5d076d70632c93092199e.jpg",
+      "date": "2025-01-17",
+      "lastSync": 1784860526,
+      "skinName": "剪纸仙灵 娜美",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "267058",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

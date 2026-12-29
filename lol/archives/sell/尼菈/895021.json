@@ -398,5 +398,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1teT1zGEqR",
+      "bvid": "BV1teT1zGEqR",
+      "title": "【英雄联盟】墨之影 尼菈 史诗皮肤 全炫彩正式版",
+      "pic": "http://i1.hdslb.com/bfs/archive/9827b48ec115e111bd2e1280400be75dd69a4958.jpg",
+      "date": "2025-06-08",
+      "lastSync": 1784858637,
+      "skinName": "墨之影 尼菈",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "895021",
+      "videoVersion": "待核对"
+    }
+  ]
 }

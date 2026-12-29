@@ -44,5 +44,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1nh45ePEYn",
+      "bvid": "BV1nh45ePEYn",
+      "title": "【英雄联盟】森林女神 索拉卡 特效皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/d6a13107759c7ed66698bab4dbc9d00206a7bd2d.jpg",
+      "date": "2024-10-03",
+      "lastSync": 1784872553,
+      "skinName": "森林女神 索拉卡",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "16001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

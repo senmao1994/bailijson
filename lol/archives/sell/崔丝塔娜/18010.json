@@ -272,5 +272,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1V7hH6FEGP",
+      "category": "skin",
+      "skinName": "驯龙炮手 崔丝塔娜",
+      "platform": "lol",
+      "lolSkinId": "18010",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -348,5 +348,20 @@
     "updateName": "",
     "video": "26.14"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1bY4y1t7rX",
+      "bvid": "BV1bY4y1t7rX",
+      "title": "【英雄联盟】西部魔影 持枪女巫 莎弥拉 T3皮肤/全炫彩 特效&3D 展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/4cf6e858ed37fe64bdfac6533796e0e273e34974.jpg",
+      "date": "2022-05-17",
+      "lastSync": 1784857003,
+      "skinName": "西部魔影 持枪女巫 莎弥拉",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "360020",
+      "videoVersion": "待核对"
+    }
+  ]
 }

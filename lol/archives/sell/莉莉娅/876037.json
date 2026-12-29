@@ -398,5 +398,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1odt8zeE4k",
+      "bvid": "BV1odt8zeE4k",
+      "title": "【英雄联盟】打保龄球的莉莉娅 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/3777321cee61a840fb2c68e11e3e7f38c574f087.jpg",
+      "date": "2025-08-09",
+      "lastSync": 1784859751,
+      "skinName": "打保龄球的莉莉娅",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "876037",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -227,5 +227,21 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV19fDTYVEre",
+      "bvid": "BV19fDTYVEre",
+      "title": "【英雄联盟】狼神英灵 安蓓萨 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/fe282e8dbdd3d54b0e5a52970cf8d3dde2eb6b9e.jpg",
+      "author": "白礼白里白",
+      "date": "2024年11月06日 01:23:00",
+      "lastSync": 1784392510,
+      "skinName": "狼神英灵 安蓓萨",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "799001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

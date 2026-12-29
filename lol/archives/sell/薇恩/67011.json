@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Xa411T7ZD",
+      "bvid": "BV1Xa411T7ZD",
+      "title": "【英雄联盟】源计划：净化 薇恩 传说皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/e742d3a29cedb99ceedd491d49af1b9b40d48cc2.jpg",
+      "date": "2022-08-03",
+      "lastSync": 1783702633,
+      "skinName": "源计划：净化 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "67011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

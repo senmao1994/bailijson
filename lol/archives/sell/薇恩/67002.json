@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1wH9xBkE3D",
+      "bvid": "BV1wH9xBkE3D",
+      "title": "【英雄联盟】猎天使魔女 薇恩 普通皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/bdaf8166e499ded713146a119b3bb0ac56d1a6f1.jpg",
+      "date": "2026-04-29",
+      "lastSync": 1783702633,
+      "skinName": "猎天使魔女 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "67002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

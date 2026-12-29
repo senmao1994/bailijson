@@ -52,5 +52,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1nDNg62EQn",
+      "bvid": "BV1nDNg62EQn",
+      "title": "仙灵之息：蚀之澈 韦鲁斯 皮肤预览 - 英雄联盟手游 |  Elf Forest Varus Skin Spotlight",
+      "pic": "http://i0.hdslb.com/bfs/archive/1a5ccd3f19e403c2b362e9d8e8c600daf4226a68.jpg",
+      "date": "2026-07-13",
+      "lastSync": 1784354122,
+      "skinName": "仙灵之息：蚀之澈",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1009319",
+      "videoVersion": "待核对"
+    }
+  ]
 }

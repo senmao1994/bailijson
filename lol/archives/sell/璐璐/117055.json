@@ -47,5 +47,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1WHeozNEaM",
+      "bvid": "BV1WHeozNEaM",
+      "title": "【英雄联盟】愚乐之巫 璐璐 通行证活动皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/ef03a1cd46f724a67550136b1d299a71fedb8b43.jpg",
+      "date": "2025-08-25",
+      "lastSync": 1784856240,
+      "skinName": "愚乐之巫 璐璐",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "117055",
+      "videoVersion": "待核对"
+    }
+  ]
 }

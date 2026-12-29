@@ -46,5 +46,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV16VuA6YEsF",
+      "bvid": "BV16VuA6YEsF",
+      "title": "【英雄联盟】地狱火 阿利斯塔 特效皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/112d02d66beec92eb622920c1784c9b1c9b3f941.jpg",
+      "date": "2026-08-04",
+      "lastSync": 1785923982,
+      "skinName": "地狱火 阿利斯塔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "12006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

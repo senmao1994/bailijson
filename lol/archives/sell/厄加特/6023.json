@@ -291,5 +291,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1ng41127rD",
+      "bvid": "BV1ng41127rD",
+      "title": "【英雄联盟】魔域梦魇 厄加特 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/b6b7522fcd4906a05704fe95ecb37079f272a204.jpg",
+      "date": "2022-09-17",
+      "lastSync": 1783788048,
+      "skinName": "魔域梦魇 厄加特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "6023",
+      "videoVersion": "待核对"
+    }
+  ]
 }

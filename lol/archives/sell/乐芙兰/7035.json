@@ -443,5 +443,28 @@
     "updateChinese": "视觉更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1kDZwYfEsX",
+      "bvid": "BV1kDZwYfEsX",
+      "title": "【英雄联盟】幻执事 乐芙兰 史诗皮肤 视觉更新2025 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/6238c6b2cd67248396b0e7879fc34c15e2a66e4e.jpg",
+      "date": "2025-03-29",
+      "lastSync": 1783687367,
+      "skinName": "幻执事 乐芙兰",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "7035",
+      "videoVersion": "待核对"
+    },
+    {
+      "bvid": "BV1oF411B7TY",
+      "category": "skin",
+      "skinName": "幻执事 乐芙兰",
+      "platform": "lol",
+      "lolSkinId": "7035",
+      "videoVersion": "待核对"
+    }
+  ]
 }

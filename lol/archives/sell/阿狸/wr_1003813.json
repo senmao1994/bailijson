@@ -51,5 +51,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1mBKN6VEYy",
+      "bvid": "BV1mBKN6VEYy",
+      "title": "【英雄联盟手游】山海绘卷 阿狸 限定·史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/621a7f899c8924c8257f0ea7adcef71ecfc8588f.jpg",
+      "date": "2026-07-19",
+      "lastSync": 1784392060,
+      "skinName": "山海绘卷",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1003813",
+      "videoVersion": "待核对"
+    }
+  ]
 }

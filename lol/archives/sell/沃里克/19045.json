@@ -443,5 +443,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "14.22"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1KV4y1N7Wb",
+      "bvid": "BV1KV4y1N7Wb",
+      "title": "【英雄联盟】北极星使者 沃里克 史诗皮肤 全炫彩正式版展示 狼人",
+      "pic": "http://i0.hdslb.com/bfs/archive/64d2961c40d6af0fa6416de8cc6da099ea419e88.jpg",
+      "date": "2022-12-10",
+      "lastSync": 1784858521,
+      "skinName": "北极星使者 沃里克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "19045",
+      "videoVersion": "待核对"
+    }
+  ]
 }

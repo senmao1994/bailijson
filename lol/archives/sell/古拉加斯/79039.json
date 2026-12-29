@@ -382,5 +382,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1ZF2HYLEmZ",
+      "bvid": "BV1ZF2HYLEmZ",
+      "title": "【英雄联盟】 超级音乐粉丝 古拉加斯 T3皮肤/全炫彩 正式版展示 酒桶",
+      "pic": "http://i0.hdslb.com/bfs/archive/dbb3a9bee44be45c1f943997e4a8ff0ba3a85528.jpg",
+      "date": "2024-10-08",
+      "lastSync": 1784999481,
+      "skinName": "超级音乐粉丝 古拉加斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "79039",
+      "videoVersion": "待核对"
+    }
+  ]
 }

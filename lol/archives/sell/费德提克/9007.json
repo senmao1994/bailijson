@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新\r",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1XMDFByEjV",
+      "bvid": "BV1XMDFByEjV",
+      "title": "【英雄联盟】糖果使徒 费德提克 特效皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/7c25bea34ce6e49064aef5ba55d3ada39fc24a5f.jpg",
+      "date": "2026-04-06",
+      "lastSync": 1783779464,
+      "skinName": "糖果使徒 费德提克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "9007",
+      "videoVersion": "待核对"
+    }
+  ]
 }

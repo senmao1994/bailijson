@@ -264,5 +264,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1qnGG6hEUT",
+      "bvid": "BV1qnGG6hEUT",
+      "title": "【英雄联盟】黯晶巨牛 阿利斯塔 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/1e2d199d6921104b5c3d861e67fa77400b51410d.jpg",
+      "date": "2026-08-01",
+      "lastSync": 1785923982,
+      "skinName": "黯晶巨牛 阿利斯塔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "12022",
+      "videoVersion": "待核对"
+    }
+  ]
 }

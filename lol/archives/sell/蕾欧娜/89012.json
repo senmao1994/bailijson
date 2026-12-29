@@ -287,5 +287,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.12"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1yU4y1Z7pb",
+      "bvid": "BV1yU4y1Z7pb",
+      "title": "【英雄联盟】机神朱雀 蕾欧娜 年限·史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/4d4496d0d2efcd9490fa5f41a0b8567c6d3b6eb4.jpg",
+      "date": "2022-03-01",
+      "lastSync": 1783662705,
+      "skinName": "机神朱雀 蕾欧娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "89012",
+      "videoVersion": "待核对"
+    }
+  ]
 }

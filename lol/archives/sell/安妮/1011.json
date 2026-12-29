@@ -46,5 +46,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.01"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV13Cq3BVE1B",
+      "bvid": "BV13Cq3BVE1B",
+      "title": "【英雄联盟】银河魔装机神 安妮 史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/4a31b6e48a0c726585199c194d33af972e9a40e7.jpg",
+      "date": "2025-12-17",
+      "lastSync": 1785484815,
+      "skinName": "银河魔装机神 安妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

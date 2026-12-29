@@ -4,5 +4,75 @@
   "alias": "jialiao",
   "key": "10099",
   "title": "正义巨像",
-  "platform": "wr"
+  "platform": "wr",
+  "pendingVideos": [
+    {
+      "id": "BV17zSBYvEHz",
+      "bvid": "BV17zSBYvEHz",
+      "title": "【英雄联盟】 正义巨像 加里奥 英雄档案 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/908acad39486ebdf3ccec5f3e22e90537aa62142.jpg",
+      "date": "2024-11-02",
+      "lastSync": 1783658414,
+      "skinName": "正义巨像",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "3000"
+      ],
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1xHTZ6fEH1",
+      "bvid": "BV1xHTZ6fEH1",
+      "title": "夺宝重击！ 加里奥 皮肤预览 - 英雄联盟手游 |  Garden Party Galio Skin Spotlight",
+      "pic": "http://i0.hdslb.com/bfs/archive/1be09dec182267f88e8d680eb7380587575ccf9c.jpg",
+      "date": "2026-07-05",
+      "lastSync": 1783658212,
+      "skinName": "夺宝重击！",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1009912",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1QHgXz5EPi",
+      "bvid": "BV1QHgXz5EPi",
+      "title": "冠翎巨神像 加里奥 皮肤预览 - 英雄联盟手游 | Glorious Aigrette Galio Skin Spotlight",
+      "pic": "http://i0.hdslb.com/bfs/archive/978229c36e037c14a34cf4c982ed1443a0033137.jpg",
+      "date": "2025-07-01",
+      "lastSync": 1783658212,
+      "skinName": "冠翎巨神像",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1009909",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1rN41167vB",
+      "bvid": "BV1rN41167vB",
+      "title": "神龙守卫 加里奥 皮肤预览 - 英雄联盟手游 | Dragon Guardian Galio Skin Spotlight",
+      "pic": "http://i2.hdslb.com/bfs/archive/633712c51ea1d8fd31b2282f486bae8512df0ca2.jpg",
+      "date": "2023-06-19",
+      "lastSync": 1783658212,
+      "skinName": "神龙守卫",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1009908",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1Cc411L7gi",
+      "bvid": "BV1Cc411L7gi",
+      "title": "鸡里奥 皮肤预览 - 英雄联盟手游 | Birdio",
+      "pic": "http://i2.hdslb.com/bfs/archive/d61b07bbee69647a88b91f761aabbc9b40dd484f.jpg",
+      "date": "2023-03-26",
+      "lastSync": 1783658212,
+      "skinName": "鸡里奥",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1009902",
+      "videoVersion": "待核对"
+    }
+  ]
 }

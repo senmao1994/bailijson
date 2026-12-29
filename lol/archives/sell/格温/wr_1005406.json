@@ -52,5 +52,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1uEyuYZEBN",
+      "bvid": "BV1uEyuYZEBN",
+      "title": "【英雄联盟手游】 星域裁断使 格温 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/aa6a037836814d35760c07579172a87a75f03302.jpg",
+      "date": "2024-10-18",
+      "lastSync": 1784859311,
+      "skinName": "星域裁断使",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1005406",
+      "videoVersion": "待核对"
+    }
+  ]
 }

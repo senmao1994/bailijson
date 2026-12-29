@@ -49,5 +49,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "14.21"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1FJDPY5ENu",
+      "bvid": "BV1FJDPY5ENu",
+      "title": "【英雄联盟】战地之王 加里奥 普通皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/d765e0a3b4444f413b72802ff8cd4ce7899e923e.jpg",
+      "date": "2024-11-02",
+      "lastSync": 1783658414,
+      "skinName": "战地之王 加里奥",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "3003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1VVPFzEEdz",
+      "bvid": "BV1VVPFzEEdz",
+      "title": "【英雄联盟】腐化禁魔石巨像 泽拉斯 通行证皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/74766d440d1a29c75aa5659b8f11534cc7483cd7.jpg",
+      "date": "2026-03-03",
+      "lastSync": 1784859078,
+      "skinName": "腐化禁魔石巨像 泽拉斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "101032",
+      "videoVersion": "待核对"
+    }
+  ]
 }

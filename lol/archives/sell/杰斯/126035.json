@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV18rSuY6EAA",
+      "bvid": "BV18rSuY6EAA",
+      "title": "【英雄联盟】双城之战2 幸存者 杰斯 传说皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/17be0b65fe74505d79fa643c7c284a90177a726f.jpg",
+      "date": "2024-11-20",
+      "lastSync": 1784858593,
+      "skinName": "双城之战2 幸存者 杰斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "126035",
+      "videoVersion": "待核对"
+    }
+  ]
 }

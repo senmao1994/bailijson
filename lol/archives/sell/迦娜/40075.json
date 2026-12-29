@@ -40,5 +40,17 @@
   "chromas": [],
   "formsCount": 0,
   "forms": [],
-  "tiers": []
+  "tiers": [],
+  "videos": [
+    {
+      "bvid": "BV1LVUWzaEyM",
+      "category": "skin",
+      "skinName": "永恒 胜利女神 迦娜",
+      "platform": "lol",
+      "lolSkinId": "40075",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

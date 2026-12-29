@@ -234,5 +234,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1MJh666ELH",
+      "category": "skin",
+      "skinName": "欧米伽小队 魔鬼伞兵",
+      "platform": "lol",
+      "lolSkinId": "18012",
+      "videoVersion": "待核对"
+    }
+  ]
 }

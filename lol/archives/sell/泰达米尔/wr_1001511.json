@@ -59,5 +59,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1KtzCBhEVA",
+      "bvid": "BV1KtzCBhEVA",
+      "title": "【英雄联盟手游】兄弟已百暴！泰达米尔 乐斗专属皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/4c7ff64baee1132ea0a79d49ce4adf9eef7933cb.jpg",
+      "date": "2026-01-24",
+      "lastSync": 1784856690,
+      "skinName": "兄弟已百暴！",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1001511",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -414,5 +414,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Ww4m1f7JD",
+      "bvid": "BV1Ww4m1f7JD",
+      "title": "【英雄联盟】青花瓷 艾瑞莉娅 T3皮肤全炫彩 正式版展示 刀妹",
+      "pic": "http://i2.hdslb.com/bfs/archive/4c60668dddfc34694ce1d530e3ac2139c0966c5e.jpg",
+      "date": "2024-02-27",
+      "lastSync": 1784857072,
+      "skinName": "青花瓷 艾瑞莉娅",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "39045",
+      "videoVersion": "待核对"
+    }
+  ]
 }

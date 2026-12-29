@@ -346,5 +346,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1Zwxn6QECc",
+      "category": "skin",
+      "skinName": "K/DA 生来惹火 阿狸",
+      "platform": "lol",
+      "lolSkinId": "103097",
+      "videoVersion": "待核对"
+    }
+  ]
 }

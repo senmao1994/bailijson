@@ -44,5 +44,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV15kxQe4Es3",
+      "bvid": "BV15kxQe4Es3",
+      "title": "【英雄联盟】月光女神阿忒弥斯 索拉卡 普通皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/3f8ced7ad4422e547f007c04ee1c97f2b6792c8e.jpg",
+      "date": "2024-10-03",
+      "lastSync": 1784872553,
+      "skinName": "月光女神阿忒弥斯 索拉卡",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "16002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

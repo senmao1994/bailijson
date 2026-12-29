@@ -310,5 +310,20 @@
     "updateChinese": "视觉更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1oEaVz8E7Q",
+      "bvid": "BV1oEaVz8E7Q",
+      "title": "【英雄联盟】屠龙勇士 赵信 视觉更新2025 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/184e9e34d81794e588c0bc7abec881d0e43b69ec.jpg",
+      "date": "2025-09-01",
+      "lastSync": 1783787991,
+      "skinName": "屠龙勇士 赵信",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "5013",
+      "videoVersion": "待核对"
+    }
+  ]
 }

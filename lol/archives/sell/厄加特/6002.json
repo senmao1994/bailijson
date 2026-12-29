@@ -50,5 +50,20 @@
     "updateChinese": "2018年6月",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV17hfsBLERE",
+      "bvid": "BV17hfsBLERE",
+      "title": "【英雄联盟】电锯狂人 厄加特 普通皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/279c595d294dce7b0a6380265b22c3649c97113d.jpg",
+      "date": "2026-02-25",
+      "lastSync": 1783788048,
+      "skinName": "电锯狂人 厄加特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "6002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

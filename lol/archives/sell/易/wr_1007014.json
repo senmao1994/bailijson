@@ -48,5 +48,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1uQd6BKEsi",
+      "bvid": "BV1uQd6BKEsi",
+      "title": "【英雄联盟手游】神龙尊者 玄龙绛天 易 神话·限定皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/b8d1f1e0e5453ec0d03a6bdf53a696997f5e1142.jpg",
+      "date": "2026-04-20",
+      "lastSync": 1784601921,
+      "skinName": "玄龙绛天",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1007014",
+      "videoVersion": "待核对"
+    }
+  ]
 }

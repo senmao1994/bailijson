@@ -6,5 +6,23 @@
     "key": "10133",
     "title": "远古恐惧",
     "platform": "wr"
-  }
+  },
+  "pendingVideos": [
+    {
+      "id": "BV1AyDJBQEGC",
+      "bvid": "BV1AyDJBQEGC",
+      "title": "【英雄联盟】远古恐惧 费德提克 英雄初始皮肤展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/0622786bb608a44d0381d9c8e381da8432b5428f.jpg",
+      "date": "2026-04-09",
+      "lastSync": 1783779464,
+      "skinName": "远古恐惧",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "9000"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

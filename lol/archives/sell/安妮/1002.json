@@ -46,5 +46,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1AhmBBYEXQ",
+      "bvid": "BV1AhmBBYEXQ",
+      "title": "【英雄联盟】小红帽 安妮 普通皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/b58a9220022aff65f4f3724ca4a31430eb8a44a5.jpg",
+      "date": "2025-12-15",
+      "lastSync": 1785484815,
+      "skinName": "小红帽 安妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

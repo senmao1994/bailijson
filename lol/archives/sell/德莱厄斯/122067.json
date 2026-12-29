@@ -228,5 +228,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1DU1kBUE3V",
+      "bvid": "BV1DU1kBUE3V",
+      "title": "【英雄联盟】机神 德莱厄斯 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/3503b8c8f4f9c8dbeff3d97e3acb70f53a140519.jpg",
+      "date": "2025-11-04",
+      "lastSync": 1784856874,
+      "skinName": "机神 德莱厄斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "122067",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -58,5 +58,33 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1xTJj63Eiv",
+      "bvid": "BV1xTJj63Eiv",
+      "title": "幽绝剑煞 厄加特 皮肤预览 - 英雄联盟手游 |  Abyssal Sword Urgot Skin Spotlight",
+      "pic": "http://i1.hdslb.com/bfs/archive/6147192429836602a7e01072338165d4e13fa929.jpg",
+      "date": "2026-06-13",
+      "lastSync": 1783788715,
+      "skinName": "幽绝剑煞",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1010207",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV17qjw6CETf",
+      "bvid": "BV17qjw6CETf",
+      "title": "【英雄联盟手游】幽绝剑煞 厄加特 史诗皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/0d5f620261355077107f10665d7b99e1c474a456.jpg",
+      "date": "2026-06-18",
+      "lastSync": 1783788048,
+      "skinName": "幽绝剑煞",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1010207",
+      "videoVersion": "待核对"
+    }
+  ]
 }

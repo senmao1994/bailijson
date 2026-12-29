@@ -398,5 +398,15 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "bvid": "BV149DXB9EoX",
+      "category": "skin",
+      "skinName": "灵能特工 弗拉基米尔",
+      "platform": "lol",
+      "lolSkinId": "8049",
+      "videoVersion": "待核对"
+    }
+  ]
 }

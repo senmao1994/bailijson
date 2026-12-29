@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1F2E36jEgL",
+      "bvid": "BV1F2E36jEgL",
+      "title": "【英雄联盟】恶魔假日 彗 史诗皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/f206529102667b576f3680bf9d94a00ffb268b57.jpg",
+      "date": "2026-06-08",
+      "lastSync": 1784856916,
+      "skinName": "恶魔假日 彗",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "910021",
+      "videoVersion": "待核对"
+    }
+  ]
 }

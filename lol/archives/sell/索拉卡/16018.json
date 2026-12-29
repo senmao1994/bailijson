@@ -287,5 +287,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1xQ4y1U7qo",
+      "bvid": "BV1xQ4y1U7qo",
+      "title": "【英雄联盟】咖啡甜心 索拉卡 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/f2ea481128073bae91e9d9c0f618edd7af8ac94c.jpg",
+      "date": "2021-11-16",
+      "lastSync": 1784872553,
+      "skinName": "咖啡甜心 索拉卡",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "16018",
+      "videoVersion": "待核对"
+    }
+  ]
 }

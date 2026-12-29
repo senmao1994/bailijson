@@ -44,5 +44,15 @@
     "updateChinese": "游戏玩法",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "bvid": "BV13kwFzrEZb",
+      "category": "skin",
+      "skinName": "霹雳游侠 弗拉基米尔",
+      "platform": "lol",
+      "lolSkinId": "8004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

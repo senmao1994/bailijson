@@ -229,5 +229,20 @@
     "updateName": "",
     "video": "26.09"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1ko4y1L7s4",
+      "bvid": "BV1ko4y1L7s4",
+      "title": "【英雄联盟】墨之影武者 易 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/c11f023e128436f30a69d9be4a2729fda6104377.jpg",
+      "date": "2023-04-29",
+      "lastSync": 1784601921,
+      "skinName": "墨之影武者 易",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "11089",
+      "videoVersion": "待核对"
+    }
+  ]
 }

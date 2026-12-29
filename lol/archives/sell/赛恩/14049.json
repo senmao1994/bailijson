@@ -48,5 +48,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1jA9HYfEua",
+      "bvid": "BV1jA9HYfEua",
+      "title": "【英雄联盟】最高清算 赛恩 活动皮肤正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/474a6c82f897bdc447690502256e2080bd91d782.jpg",
+      "date": "2025-03-05",
+      "lastSync": 1784857251,
+      "skinName": "最高清算 赛恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "14049",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -55,5 +55,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1zN9fBaExT",
+      "bvid": "BV1zN9fBaExT",
+      "title": "【英雄联盟手游】水晶玫瑰 薇恩 限定·史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/f30bcc07da326675d82e5c3e0f8f7c548fb7fa50.jpg",
+      "date": "2026-05-03",
+      "lastSync": 1783702633,
+      "skinName": "水晶玫瑰",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1001011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -149,5 +149,21 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1uW4y187i9",
+      "bvid": "BV1uW4y187i9",
+      "title": "【英雄联盟】KDA ALL OUT 萨勒芬妮 腾讯服版本 T1终极皮肤 展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/252d28b1301ccb04d5126b54f3e92b02a99687e0.jpg",
+      "date": "2022-08-23",
+      "lastSync": 1784216207,
+      "syncSource": "manual-reskin",
+      "skinName": "K/DA ALL OUT 萨勒芬妮 独立音乐人",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "147001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

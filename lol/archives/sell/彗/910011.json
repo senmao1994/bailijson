@@ -384,5 +384,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1cyK5z3ErG",
+      "bvid": "BV1cyK5z3ErG",
+      "title": "【英雄联盟】灵魂莲华 彗 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/272b70337502f8814fbe76cfd08b14c4084cf2f0.jpg",
+      "date": "2025-06-25",
+      "lastSync": 1784856916,
+      "skinName": "灵魂莲华 彗",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "910011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

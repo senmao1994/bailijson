@@ -286,5 +286,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1d64y1v728",
+      "bvid": "BV1d64y1v728",
+      "title": "【英雄联盟】腥红之月 易 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/442a5b9109159917b171f454de792a171ac314c5.jpg",
+      "date": "2021-04-14",
+      "lastSync": 1784601921,
+      "skinName": "腥红之月 易",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "11024",
+      "videoVersion": "待核对"
+    }
+  ]
 }

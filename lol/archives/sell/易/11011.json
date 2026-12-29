@@ -199,5 +199,20 @@
     "updateName": "",
     "video": "26.08"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1SV4y1e7eD",
+      "bvid": "BV1SV4y1e7eD",
+      "title": "【英雄联盟】玉剑传说 无极 易 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/dd004c13f575b520a34782f918d8fb6fb2274f1e.jpg",
+      "date": "2023-08-06",
+      "lastSync": 1784601921,
+      "skinName": "玉剑传说 无极",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "11011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

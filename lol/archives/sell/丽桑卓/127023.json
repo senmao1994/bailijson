@@ -410,5 +410,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1qq4y1A77J",
+      "bvid": "BV1qq4y1A77J",
+      "title": "【英雄联盟】青花瓷 丽桑卓 全炫彩 特效&3D展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/278219ae94f991bc20b3e2ae1d909af0e1894e45.jpg",
+      "date": "2022-01-14",
+      "lastSync": 1784859580,
+      "skinName": "青花瓷 丽桑卓",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "127023",
+      "videoVersion": "待核对"
+    }
+  ]
 }

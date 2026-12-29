@@ -321,5 +321,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1XW42197Ki",
+      "bvid": "BV1XW42197Ki",
+      "title": "【英雄联盟】幻灵战斗兔 阿萝拉 伴生·史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/0daec5879b2e47619799256c331fba137d0157e8.jpg",
+      "date": "2024-07-20",
+      "lastSync": 1785114989,
+      "skinName": "幻灵战斗兔 阿萝拉",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "893001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

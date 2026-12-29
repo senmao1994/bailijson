@@ -399,5 +399,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV15KX5BcEZh",
+      "bvid": "BV15KX5BcEZh",
+      "title": "【英雄联盟】哈巴狗训练师 瑟庄妮 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/3169ff559f7d97d741a720e160106b6909bf2e41.jpg",
+      "date": "2026-03-28",
+      "lastSync": 1784858340,
+      "skinName": "哈巴狗训练师 瑟庄妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "113048",
+      "videoVersion": "待核对"
+    }
+  ]
 }

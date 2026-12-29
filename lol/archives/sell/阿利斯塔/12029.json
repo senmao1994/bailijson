@@ -301,5 +301,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Rv4y1f7eM",
+      "bvid": "BV1Rv4y1f7eM",
+      "title": "【英雄联盟】福牛守护者 阿利斯塔 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/c2ce0616fbf9da9200b6fc2e1bae5f6b0ae3b75c.jpg",
+      "date": "2021-01-29",
+      "lastSync": 1785925007,
+      "skinName": "福牛守护者 阿利斯塔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "12029",
+      "videoVersion": "待核对"
+    }
+  ]
 }

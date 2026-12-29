@@ -287,5 +287,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.08"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Se411g7eh",
+      "bvid": "BV1Se411g7eh",
+      "title": "【英雄联盟】灵能特工 易 史诗·9周年限定皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/1ecb561d6f7071be32817a539352bc8ce30b61d0.jpg",
+      "date": "2022-09-04",
+      "lastSync": 1784601921,
+      "skinName": "灵能特工 易",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "11033",
+      "videoVersion": "待核对"
+    }
+  ]
 }

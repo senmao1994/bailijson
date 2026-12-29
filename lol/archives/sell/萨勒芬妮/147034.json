@@ -346,5 +346,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Dj411U7U1",
+      "bvid": "BV1Dj411U7U1",
+      "title": "【英雄联盟】星之守护者 萨勒芬妮 T3皮肤/全炫彩正式版展示 歌姬 小萨",
+      "pic": "http://i0.hdslb.com/bfs/archive/f9d540374de9153b84bbbb905cf5ee8d0abc5a8f.jpg",
+      "date": "2023-06-26",
+      "lastSync": 1784216128,
+      "skinName": "星之守护者 萨勒芬妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "147034",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -55,5 +55,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1VFR3BsEfA",
+      "bvid": "BV1VFR3BsEfA",
+      "title": "【英雄联盟手游】博瀚超擎 赫卡里姆 星速竞逐·传说皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/97ddba6f6416123fcef595c507d178c735700dab.jpg",
+      "date": "2026-05-02",
+      "lastSync": 1784857844,
+      "skinName": "博瀚超擎",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1001906",
+      "videoVersion": "待核对"
+    }
+  ]
 }

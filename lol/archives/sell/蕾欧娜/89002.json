@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.12"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1vcJp6zEDs",
+      "bvid": "BV1vcJp6zEDs",
+      "title": "【英雄联盟】神圣守卫 蕾欧娜 普通皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/99d291e64d64887965fc307efccda07504ceb0be.jpg",
+      "date": "2026-06-13",
+      "lastSync": 1783662705,
+      "skinName": "神圣守卫 蕾欧娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "89002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

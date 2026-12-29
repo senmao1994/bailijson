@@ -47,5 +47,29 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1G716YXE4H",
+      "bvid": "BV1G716YXE4H",
+      "title": "【英雄联盟】 至臻 灵魂莲华 提莫 神话皮肤 视觉更新正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/445e53db501ededb8a5e984720d56c1b4f8bfc23.jpg",
+      "author": "白礼白里白",
+      "date": "2024年10月07日 11:00:00",
+      "lastSync": 1785575543,
+      "skinName": "至臻 灵魂莲华 提莫",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "17027",
+      "videoVersion": "待核对"
+    },
+    {
+      "bvid": "BV1iU4y1Y7PY",
+      "category": "skin",
+      "skinName": "至臻 灵魂莲华 提莫",
+      "platform": "lol",
+      "lolSkinId": "17027",
+      "videoVersion": "待核对"
+    }
+  ]
 }

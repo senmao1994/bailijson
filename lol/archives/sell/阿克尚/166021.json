@@ -287,5 +287,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1BQ7T6aEBw",
+      "bvid": "BV1BQ7T6aEBw",
+      "title": "【英雄联盟】西部魔影 阿克尚 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/99ea205b423a2577cc1bcc5a0da5dcd239108511.jpg",
+      "date": "2026-06-22",
+      "lastSync": 1784856545,
+      "skinName": "西部魔影 阿克尚",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "166021",
+      "videoVersion": "待核对"
+    }
+  ]
 }

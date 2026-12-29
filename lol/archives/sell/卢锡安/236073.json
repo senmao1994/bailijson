@@ -47,5 +47,17 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1Jf27zSEP2",
+      "category": "skin",
+      "skinName": "永恒 胜利枪神 卢锡安",
+      "platform": "lol",
+      "lolSkinId": "236073",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

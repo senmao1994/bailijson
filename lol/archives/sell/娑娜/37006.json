@@ -129,5 +129,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1aW4y18767",
+      "bvid": "BV1aW4y18767",
+      "title": "【英雄联盟】DJ 娑娜（琴女） T1终极皮肤 特效&3D展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/c9e10dfc62904f66236177e5ef2f5828e666103b.jpg",
+      "date": "2022-08-24",
+      "lastSync": 1784859138,
+      "skinName": "DJ 娑娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "37006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

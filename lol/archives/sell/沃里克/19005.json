@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "14.23"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1um6MYLENN",
+      "bvid": "BV1um6MYLENN",
+      "title": "【英雄联盟】嗜血狂暴 沃里克 特效皮肤 正式版展示 狼人",
+      "pic": "http://i1.hdslb.com/bfs/archive/c728c1e45f8c750f516ea622bb072720e1699580.jpg",
+      "date": "2024-12-02",
+      "lastSync": 1784858521,
+      "skinName": "嗜血狂暴 沃里克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "19005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

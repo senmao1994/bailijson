@@ -394,5 +394,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV17o6yBWEVy",
+      "bvid": "BV17o6yBWEVy",
+      "title": "【英雄联盟】踏雪寻梅 杰斯 史诗·马年年限皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/6312c83547f59ca0f7ef9dbee279097d0f9e45d0.jpg",
+      "date": "2026-01-31",
+      "lastSync": 1784858593,
+      "skinName": "踏雪寻梅 杰斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "126038",
+      "videoVersion": "待核对"
+    }
+  ]
 }

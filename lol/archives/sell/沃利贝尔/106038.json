@@ -346,5 +346,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1azkQzdERW",
+      "category": "skin",
+      "skinName": "丑毛衣大赛冠军 沃利贝尔",
+      "platform": "lol",
+      "lolSkinId": "106038",
+      "videoVersion": "待核对"
+    }
+  ]
 }

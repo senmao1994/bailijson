@@ -51,5 +51,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1gQVS6ZELa",
+      "bvid": "BV1gQVS6ZELa",
+      "title": "【英雄联盟手游】战斗学院 基兰 超级联赛·史诗皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/622b27ee13f7e630d4dea2d03779c6ec07ee257b.jpg",
+      "date": "2026-05-31",
+      "lastSync": 1784856965,
+      "skinName": "战斗学院",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1008004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

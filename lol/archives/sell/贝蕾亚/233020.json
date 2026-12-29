@@ -400,5 +400,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1x6rDBpE7G",
+      "bvid": "BV1x6rDBpE7G",
+      "title": "【英雄联盟】战斗学院 贝蕾亚 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/aa432a56aab91249f65d54a91b22c69632ac0c54.jpg",
+      "date": "2026-01-18",
+      "lastSync": 1784860154,
+      "skinName": "战斗学院 贝蕾亚",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "233020",
+      "videoVersion": "待核对"
+    }
+  ]
 }

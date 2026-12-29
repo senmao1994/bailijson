@@ -382,5 +382,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Tr4y1o7y2",
+      "bvid": "BV1Tr4y1o7y2",
+      "title": "【英雄联盟】暗星女王 丽桑卓 T3皮肤/全炫彩 正式版展示 冰女",
+      "pic": "http://i0.hdslb.com/bfs/archive/7a4bb61fc508292307b654ee3c36ba82e0961439.jpg",
+      "date": "2023-08-18",
+      "lastSync": 1784859580,
+      "skinName": "暗星女王 丽桑卓",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "127012",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "26.10"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Gh4y1b7s8",
+      "bvid": "BV1Gh4y1b7s8",
+      "title": "【英雄联盟】五杀摇滚女声主唱 凯尔 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/95047a2237d31d01ae4fe941833ed4040ecbb20f.jpg",
+      "date": "2023-05-10",
+      "lastSync": 1784871917,
+      "skinName": "五杀摇滚女声主唱 凯尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "10009",
+      "videoVersion": "待核对"
+    }
+  ]
 }

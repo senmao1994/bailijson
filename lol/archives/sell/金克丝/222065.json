@@ -345,5 +345,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1cf8265EBu",
+      "category": "skin",
+      "skinName": "海之歌 金克丝",
+      "platform": "lol",
+      "lolSkinId": "222065",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -87,5 +87,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1JTn564EHo",
+      "category": "skin",
+      "skinName": "至臻 真实伤害 以我之名 艾克",
+      "platform": "lol",
+      "lolSkinId": "245059",
+      "videoVersion": "待核对"
+    }
+  ]
 }

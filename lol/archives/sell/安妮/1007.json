@@ -46,5 +46,20 @@
     "updateChinese": "特效更新",
     "updateName": "VFX",
     "video": "26.01"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1FNqYBSESd",
+      "bvid": "BV1FNqYBSESd",
+      "title": "【英雄联盟】 科学怪熊的新娘 安妮 特效皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/d9a51868562f74b47479f8857bb4e08cc49b268a.jpg",
+      "date": "2025-12-16",
+      "lastSync": 1785484815,
+      "skinName": "科学怪熊的新娘 安妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1007",
+      "videoVersion": "待核对"
+    }
+  ]
 }

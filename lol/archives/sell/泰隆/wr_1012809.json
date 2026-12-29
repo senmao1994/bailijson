@@ -60,5 +60,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1nezTBDES4",
+      "bvid": "BV1nezTBDES4",
+      "title": "【英雄联盟手游】银龙裁决 泰隆 史诗·限定皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/fa942b584b036f3810a41d97eb51ed9719778913.jpg",
+      "date": "2026-01-23",
+      "lastSync": 1784860028,
+      "skinName": "银龙裁决",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1012809",
+      "videoVersion": "待核对"
+    }
+  ]
 }

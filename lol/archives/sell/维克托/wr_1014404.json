@@ -54,5 +54,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1FnQFBhEdv",
+      "bvid": "BV1FnQFBhEdv",
+      "title": "【英雄联盟手游】斗魂无双 维克托 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/2887d015acf7c3362b7c86713857616bf49aef4e.jpg",
+      "date": "2026-04-10",
+      "lastSync": 1784858171,
+      "skinName": "斗魂无双",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1014404",
+      "videoVersion": "待核对"
+    }
+  ]
 }

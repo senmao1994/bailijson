@@ -46,5 +46,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Q8uA6QE1V",
+      "bvid": "BV1Q8uA6QE1V",
+      "title": "【英雄联盟】后场堡垒 阿利斯塔 普通皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/0c70ac6a2e62766f752d1d0f72a1fb84298f6c64.jpg",
+      "date": "2026-08-04",
+      "lastSync": 1785923982,
+      "skinName": "后场堡垒 阿利斯塔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "12007",
+      "videoVersion": "待核对"
+    }
+  ]
 }

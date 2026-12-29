@@ -11,5 +11,59 @@
     "key": "10132",
     "title": "深海泰坦",
     "platform": "wr"
-  }
+  },
+  "pendingVideos": [
+    {
+      "id": "BV1bv411s75K",
+      "bvid": "BV1bv411s75K",
+      "title": "【英雄联盟】山海绘卷 诺提勒斯（泰坦） 全炫彩 特效&3D展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/37470dbac3e4ada170b9148a1a22699ad9284d8f.jpg",
+      "date": "2021-01-28",
+      "lastSync": 1784860294,
+      "skinName": "山海绘卷 诺提勒斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "111009",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1LG411G7T3",
+      "bvid": "BV1LG411G7T3",
+      "title": "【英雄联盟】魔域梦魇 诺提勒斯 T3皮肤/全炫彩 特效&3D展示 毒菇 泰坦",
+      "pic": "http://i0.hdslb.com/bfs/archive/b80c99b370639c3a07cd9eab7d16e44b8b28f8eb.jpg",
+      "date": "2022-09-19",
+      "lastSync": 1784860294,
+      "skinName": "魔域梦魇 诺提勒斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "111018",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1Hu4y1D7ba",
+      "bvid": "BV1Hu4y1D7ba",
+      "title": "【英雄联盟】星界圣骑 诺提勒斯  T3皮肤/全炫彩 正式版展示 泰坦",
+      "pic": "http://i2.hdslb.com/bfs/archive/38ba234484a4640b223f9f50c3c8a619fcdca763.jpg",
+      "date": "2023-08-28",
+      "lastSync": 1784860294,
+      "skinName": "星界圣骑 诺提勒斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "111027",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV11apEeVESr",
+      "bvid": "BV11apEeVESr",
+      "title": "【英雄联盟】 水晶泰坦 诺提勒斯 神话皮肤/破碎之光炫彩 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/4c05fa2d197d12f9745ed431e637c62ed217109b.jpg",
+      "date": "2024-09-09",
+      "lastSync": 1784860294,
+      "skinName": "水晶泰坦 诺提勒斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "111036",
+      "videoVersion": "待核对"
+    }
+  ]
 }

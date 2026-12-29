@@ -60,5 +60,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1cxr4B1EqL",
+      "bvid": "BV1cxr4B1EqL",
+      "title": "【英雄联盟手游】黎明使者 佛耶戈 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/c4c4ab7acc7926dddec5c203b61d98a1dffc8a03.jpg",
+      "date": "2026-01-15",
+      "lastSync": 1784860103,
+      "skinName": "黎明使者",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1005704",
+      "videoVersion": "待核对"
+    }
+  ]
 }

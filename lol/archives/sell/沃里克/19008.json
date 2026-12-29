@@ -44,5 +44,20 @@
     "updateChinese": "游戏玩法更新",
     "updateName": "",
     "video": "14.23"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV19S6NYLEZz",
+      "bvid": "BV19S6NYLEZz",
+      "title": "【英雄联盟】黑暗骑士 沃里克 普通皮肤 正式版展示 狼人",
+      "pic": "http://i0.hdslb.com/bfs/archive/073ad40d74eab180726f191dafbfe5b89deb5c67.jpg",
+      "date": "2024-12-02",
+      "lastSync": 1784858521,
+      "skinName": "黑暗骑士 沃里克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "19008",
+      "videoVersion": "待核对"
+    }
+  ]
 }

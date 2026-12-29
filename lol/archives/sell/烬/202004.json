@@ -46,5 +46,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1BsjE6dEHM",
+      "bvid": "BV1BsjE6dEHM",
+      "title": "【英雄联盟】源计划：升华 烬 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/8380ba4e1d7c7807d1f0a03b2efb8e7494b5b10e.jpg",
+      "date": "2026-06-20",
+      "lastSync": 1783695235,
+      "skinName": "源计划：升华 烬",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "202004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

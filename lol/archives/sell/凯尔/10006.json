@@ -310,5 +310,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "26.10"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1oB4y1B7r9",
+      "bvid": "BV1oB4y1B7r9",
+      "title": "【英雄联盟】钢铁之翼 凯尔  传说皮肤 全炫彩正式版",
+      "pic": "http://i2.hdslb.com/bfs/archive/88c02c324edde5c21ffde38c7cd82afd13db7f42.jpg",
+      "date": "2022-08-19",
+      "lastSync": 1784871917,
+      "skinName": "钢铁之翼 凯尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "10006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

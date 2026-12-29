@@ -46,5 +46,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1nMdrBsEd2",
+      "bvid": "BV1nMdrBsEd2",
+      "title": "【英雄联盟手游】神龙尊者 驭风啸龙 传说皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/02220b831b2c4ac05915188f705351531df2f61c.jpg",
+      "date": "2026-04-20",
+      "lastSync": 1784601921,
+      "skinName": "神龙尊者 驭风啸龙",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1007009",
+      "videoVersion": "待核对"
+    }
+  ]
 }

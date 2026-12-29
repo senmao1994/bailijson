@@ -272,5 +272,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1ku4y1H7h8",
+      "bvid": "BV1ku4y1H7h8",
+      "title": "【英雄联盟】我，羽饰骑士 崔丝塔娜 T3皮肤/全炫彩 正式版展示 小炮",
+      "pic": "http://i2.hdslb.com/bfs/archive/e33aa7571aca8395b471ba5fb492f6a82dc9423e.jpg",
+      "date": "2023-12-15",
+      "lastSync": 1784860760,
+      "skinName": "我，羽饰骑士 崔丝塔娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "18033",
+      "videoVersion": "待核对"
+    }
+  ]
 }

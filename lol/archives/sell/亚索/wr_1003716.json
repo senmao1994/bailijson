@@ -51,5 +51,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1QJgx6DERp",
+      "bvid": "BV1QJgx6DERp",
+      "title": "【英雄联盟手游】渔帆满载 亚索 神话·臻宝皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/2ef39f043880c04b26a7677d17eab277e8a8398b.jpg",
+      "date": "2026-07-23",
+      "lastSync": 1784855670,
+      "skinName": "渔帆满载",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1003716",
+      "videoVersion": "待核对"
+    }
+  ]
 }

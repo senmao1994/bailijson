@@ -46,5 +46,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1nq4y1C7gj",
+      "bvid": "BV1nq4y1C7gj",
+      "title": "【英雄联盟】哥特萝莉 安妮 限定·特效皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/b1281121be2ea8c887a7dbd6050cbb80cbd61417.jpg",
+      "date": "2022-01-22",
+      "lastSync": 1785484815,
+      "skinName": "哥特萝莉 安妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

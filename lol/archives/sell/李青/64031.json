@@ -320,5 +320,28 @@
     "updateChinese": "视觉美术更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1hm421H7NR",
+      "bvid": "BV1hm421H7NR",
+      "title": "【英雄联盟】神龙尊者 圣龙李青 T2皮肤/全炫彩 ASU2024 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/38ee59937c21dbe37651a8cb5b1d0f9d717cbfb5.jpg",
+      "date": "2024-05-07",
+      "lastSync": 1784860369,
+      "skinName": "神龙尊者 圣龙李青",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "64031",
+      "videoVersion": "待核对"
+    },
+    {
+      "bvid": "BV1UZ4y147v2",
+      "category": "skin",
+      "skinName": "神龙尊者 圣龙李青",
+      "platform": "lol",
+      "lolSkinId": "64031",
+      "videoVersion": "待核对"
+    }
+  ]
 }

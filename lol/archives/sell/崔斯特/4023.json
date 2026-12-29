@@ -81,5 +81,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.04"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1g84y1F75N",
+      "bvid": "BV1g84y1F75N",
+      "title": "【英雄联盟】DWG 崔斯特 S10冠军皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/4599a3ac1a92c917aaa1ef241d331c8cc7806781.jpg",
+      "date": "2021-04-17",
+      "lastSync": 1783704165,
+      "skinName": "DWG 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4023",
+      "videoVersion": "待核对"
+    }
+  ]
 }

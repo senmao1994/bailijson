@@ -288,5 +288,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.12"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1A64y1D75u",
+      "bvid": "BV1A64y1D75u",
+      "title": "【英雄联盟】战斗学院 蕾欧娜 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/b86eb7a8dec1aac57f2bbbaae1647218dbc8ab37.jpg",
+      "date": "2021-03-14",
+      "lastSync": 1783662705,
+      "skinName": "战斗学院 蕾欧娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "89021",
+      "videoVersion": "待核对"
+    }
+  ]
 }

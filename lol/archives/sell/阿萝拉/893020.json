@@ -288,5 +288,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1wijb6FETi",
+      "bvid": "BV1wijb6FETi",
+      "title": "【英雄联盟】绝息圣堂 阿萝拉 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/c6b8d6e40f4ef29aae329183cc7e1db3d6172c26.jpg",
+      "date": "2026-06-21",
+      "lastSync": 1785114989,
+      "skinName": "绝息圣堂 阿萝拉",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "893020",
+      "videoVersion": "待核对"
+    }
+  ]
 }

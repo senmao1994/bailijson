@@ -401,5 +401,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "25.05"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1N4wTexETC",
+      "bvid": "BV1N4wTexETC",
+      "title": "【英雄联盟】点心宝贝 萨勒芬妮 史诗·蛇年年限 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/001c7b4e1631d8aea63ec06c85f6646ee862a1da.jpg",
+      "date": "2025-01-19",
+      "lastSync": 1784216128,
+      "skinName": "点心宝贝 萨勒芬妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "147050",
+      "videoVersion": "待核对"
+    }
+  ]
 }

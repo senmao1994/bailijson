@@ -47,5 +47,17 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "bvid": "BV14gUszpE9F",
+      "category": "skin",
+      "skinName": "凯旋英雄 嘉文四世",
+      "platform": "lol",
+      "lolSkinId": "59004",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

@@ -227,5 +227,15 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.06"
-  }
+  },
+  "videos": [
+    {
+      "bvid": "BV1PDP9zXESQ",
+      "category": "skin",
+      "skinName": "黑夜使者 弗拉基米尔",
+      "platform": "lol",
+      "lolSkinId": "8014",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -46,5 +46,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.01"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1z9q5BAEDT",
+      "bvid": "BV1z9q5BAEDT",
+      "title": "【英雄联盟】十周年纪念 安妮 神话皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/2955d1471f6e620d4143939454b9216f2101e8cd.jpg",
+      "date": "2025-12-17",
+      "lastSync": 1785484815,
+      "skinName": "十周年纪念 安妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1012",
+      "videoVersion": "待核对"
+    }
+  ]
 }

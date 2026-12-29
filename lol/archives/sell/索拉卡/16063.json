@@ -345,5 +345,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1kf8x6XETE",
+      "category": "skin",
+      "skinName": "海之歌 索拉卡",
+      "platform": "lol",
+      "lolSkinId": "16063",
+      "videoVersion": "待核对"
+    }
+  ]
 }

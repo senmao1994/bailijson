@@ -279,5 +279,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.01"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1nV411J7yR",
+      "bvid": "BV1nV411J7yR",
+      "title": "【英雄联盟】屠龙勇士 奥拉夫 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/2a1bbf33d406765a4a0573d9e3723f9369984194.jpg",
+      "date": "2021-04-22",
+      "lastSync": 1783702886,
+      "skinName": "屠龙勇士 奥拉夫",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "2016",
+      "videoVersion": "待核对"
+    }
+  ]
 }

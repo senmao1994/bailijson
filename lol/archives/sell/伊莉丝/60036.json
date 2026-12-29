@@ -47,5 +47,17 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1qZSFzTEWM",
+      "category": "skin",
+      "skinName": "永恒 胜利女神 伊莉丝",
+      "platform": "lol",
+      "lolSkinId": "60036",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

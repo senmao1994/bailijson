@@ -3,5 +3,23 @@
   "name": "易",
   "alias": "Masteryi",
   "key": 11,
-  "title": "无极剑圣"
+  "title": "无极剑圣",
+  "pendingVideos": [
+    {
+      "id": "BV1bedrBiEMF",
+      "bvid": "BV1bedrBiEMF",
+      "title": "【英雄联盟】无极剑圣 易 英雄初始化皮肤档案",
+      "pic": "http://i0.hdslb.com/bfs/archive/7c9e8aa0ca2fa877abed1e5613e73ab2c78fdfc6.jpg",
+      "date": "2026-04-20",
+      "lastSync": 1784601921,
+      "skinName": "无极剑圣",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "11000"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

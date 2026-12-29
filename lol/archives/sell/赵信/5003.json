@@ -44,5 +44,20 @@
     "updateChinese": "视觉更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1r3aPzVErH",
+      "bvid": "BV1r3aPzVErH",
+      "title": "【英雄联盟】绞肉机角斗士 赵信 视觉更新2025 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/6a7205e41dcd8bbfacb066fe5c21b588087e1a16.jpg",
+      "date": "2025-09-02",
+      "lastSync": 1783787991,
+      "skinName": "绞肉机角斗士 赵信",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "5003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

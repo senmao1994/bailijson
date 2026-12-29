@@ -48,5 +48,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1fbKPz6EzZ",
+      "bvid": "BV1fbKPz6EzZ",
+      "title": "【英雄联盟】黎明使者 迦娜 通行证奖励皮肤 正式版展示 风女",
+      "pic": "http://i2.hdslb.com/bfs/archive/6d0f26f7329dd97dcee7e66304569d60161109ea.jpg",
+      "date": "2025-06-20",
+      "lastSync": 1784998879,
+      "skinName": "黎明使者 迦娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "40066",
+      "videoVersion": "待核对"
+    }
+  ]
 }

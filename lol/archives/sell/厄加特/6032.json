@@ -398,5 +398,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1TpZUYvEaR",
+      "bvid": "BV1TpZUYvEaR",
+      "title": "【英雄联盟】洗地教父 厄加特 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/e2445a69411149c86a2d4184b45cc38997deed3a.jpg",
+      "date": "2025-04-04",
+      "lastSync": 1783788048,
+      "skinName": "洗地教父 厄加特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "6032",
+      "videoVersion": "待核对"
+    }
+  ]
 }

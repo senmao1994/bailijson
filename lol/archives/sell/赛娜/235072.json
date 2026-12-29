@@ -399,5 +399,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1snwizaEU5",
+      "bvid": "BV1snwizaEU5",
+      "title": "【英雄联盟】银焰骑士 赛娜 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/079656501d91b68619e80078caeba7a69d3f8ffc.jpg",
+      "date": "2026-03-18",
+      "lastSync": 1784858218,
+      "skinName": "银焰骑士 赛娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "235072",
+      "videoVersion": "待核对"
+    }
+  ]
 }

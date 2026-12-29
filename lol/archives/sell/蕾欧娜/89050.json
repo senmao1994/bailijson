@@ -77,5 +77,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.11"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1kh4y1X72Z",
+      "bvid": "BV1kh4y1X72Z",
+      "title": "【英雄联盟】水晶圣骑 蕾欧娜 神话皮肤/感化之光正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/fedd98062e6cc0a137956c9fffdce1e9c296035a.jpg",
+      "date": "2023-06-16",
+      "lastSync": 1783662705,
+      "skinName": "水晶圣骑 蕾欧娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "89050",
+      "videoVersion": "待核对"
+    }
+  ]
 }

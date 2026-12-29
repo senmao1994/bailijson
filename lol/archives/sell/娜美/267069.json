@@ -346,5 +346,17 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1TRk9zWExQ",
+      "category": "skin",
+      "skinName": "虎鲸姬 娜美",
+      "platform": "lol",
+      "lolSkinId": "267069",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

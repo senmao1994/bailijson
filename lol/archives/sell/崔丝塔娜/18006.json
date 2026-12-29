@@ -160,5 +160,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV194ht6jE24",
+      "category": "skin",
+      "skinName": "火箭达人 崔丝塔娜",
+      "platform": "lol",
+      "lolSkinId": "18006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

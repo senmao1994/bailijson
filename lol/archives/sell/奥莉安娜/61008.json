@@ -122,5 +122,17 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1CfSMzBEBW",
+      "category": "skin",
+      "skinName": "胜利女神 奥莉安娜",
+      "platform": "lol",
+      "lolSkinId": "61008",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

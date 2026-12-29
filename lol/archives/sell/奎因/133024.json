@@ -286,5 +286,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Qu5G6REA8",
+      "bvid": "BV1Qu5G6REA8",
+      "title": "【英雄联盟】源计划：鹰眼 奎因 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/674a23e0c7f623ba16e9dbc104231a37f9d8e5c2.jpg",
+      "date": "2026-05-12",
+      "lastSync": 1784857383,
+      "skinName": "源计划：鹰眼 奎因",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "133024",
+      "videoVersion": "待核对"
+    }
+  ]
 }

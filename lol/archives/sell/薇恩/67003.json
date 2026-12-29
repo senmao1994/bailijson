@@ -136,5 +136,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1apo1BWEwB",
+      "bvid": "BV1apo1BWEwB",
+      "title": "【英雄联盟】屠龙勇士 薇恩 特效皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/76b9d183f0614c1f8261d2a02a92ffced87a519e.jpg",
+      "date": "2026-04-28",
+      "lastSync": 1783702633,
+      "skinName": "屠龙勇士 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "67003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

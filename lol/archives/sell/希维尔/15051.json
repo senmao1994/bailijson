@@ -48,5 +48,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1M14y137US",
+      "bvid": "BV1M14y137US",
+      "title": "【英雄联盟】至臻 剪纸仙灵 希维尔（轮子妈） 神话皮肤 特效&3D展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/c28b20ddf8fb80002e9e45e84c13caa581e47340.jpg",
+      "date": "2023-01-08",
+      "lastSync": 1784858143,
+      "skinName": "至臻 剪纸仙灵 希维尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "15051",
+      "videoVersion": "待核对"
+    }
+  ]
 }

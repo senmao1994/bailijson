@@ -46,5 +46,20 @@
     "updateChinese": "特效修复",
     "updateName": "",
     "video": "26.01"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1zzAsePEeE",
+      "bvid": "BV1zzAsePEeE",
+      "title": "【英雄联盟】海克斯科技 安妮 神话皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/ad0293092770817c69229ed51a90f16141bac42d.jpg",
+      "date": "2025-02-21",
+      "lastSync": 1785484815,
+      "skinName": "海克斯科技 安妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1010",
+      "videoVersion": "待核对"
+    }
+  ]
 }

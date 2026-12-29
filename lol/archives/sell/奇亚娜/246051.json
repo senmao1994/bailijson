@@ -346,5 +346,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1whnM62Eks",
+      "category": "skin",
+      "skinName": "真实伤害 以我之名 奇亚娜",
+      "platform": "lol",
+      "lolSkinId": "246051",
+      "videoVersion": "待核对"
+    }
+  ]
 }

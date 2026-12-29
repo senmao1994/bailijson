@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1oXLm6KEAi",
+      "bvid": "BV1oXLm6KEAi",
+      "title": "【英雄联盟】无限烈焰 黛安娜 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/08cc5f489908e740b5dfe22bafebd202ab08fd85.jpg",
+      "date": "2026-05-20",
+      "lastSync": 1783687407,
+      "skinName": "无限烈焰 黛安娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "131003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -228,5 +228,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1f3ud6yE7U",
+      "category": "skin",
+      "skinName": "创星之灵 璐璐",
+      "platform": "lol",
+      "lolSkinId": "117014",
+      "videoVersion": "待核对"
+    }
+  ]
 }

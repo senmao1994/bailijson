@@ -272,5 +272,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1jmeB6sEcS",
+      "category": "skin",
+      "skinName": "魔女 迦娜",
+      "platform": "lol",
+      "lolSkinId": "40067",
+      "videoVersion": "待核对"
+    }
+  ]
 }

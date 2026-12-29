@@ -47,5 +47,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV19Eu96wE6Z",
+      "category": "skin",
+      "skinName": "星之守护者 璐璐",
+      "platform": "lol",
+      "lolSkinId": "117006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

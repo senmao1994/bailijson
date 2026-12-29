@@ -78,5 +78,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1hK41167BL",
+      "bvid": "BV1hK41167BL",
+      "title": "【英雄联盟】灰烬骑士 莫德凯撒 神话皮肤（余烬觉醒）全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/0aeb4f3f6d3fcaeeed5fefa576347d81f44dc5b4.jpg",
+      "date": "2022-12-10",
+      "lastSync": 1784856822,
+      "skinName": "灰烬骑士 莫德凯撒",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "82042",
+      "videoVersion": "待核对"
+    }
+  ]
 }

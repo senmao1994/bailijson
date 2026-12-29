@@ -399,5 +399,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV17piYBVEKN",
+      "bvid": "BV17piYBVEKN",
+      "title": "【英雄联盟】禁魔石巨像 诺提勒斯 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/974560a6b8671bdbb13e1b5a0e5acdfac9c74423.jpg",
+      "date": "2026-01-03",
+      "lastSync": 1784860294,
+      "skinName": "禁魔石巨像 诺提勒斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "111039",
+      "videoVersion": "待核对"
+    }
+  ]
 }

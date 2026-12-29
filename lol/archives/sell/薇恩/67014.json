@@ -288,5 +288,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.09"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1it4y1t78C",
+      "bvid": "BV1it4y1t78C",
+      "title": "【英雄联盟】灵魂莲华 薇恩 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/27f608efba6798a303b016d4d6fe42e8bd0f98f5.jpg",
+      "date": "2022-07-05",
+      "lastSync": 1783702633,
+      "skinName": "灵魂莲华 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "67014",
+      "videoVersion": "待核对"
+    }
+  ]
 }

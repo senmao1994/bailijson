@@ -49,5 +49,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1s5zvBME9b",
+      "bvid": "BV1s5zvBME9b",
+      "title": "【英雄联盟】冰河时代 奥拉夫 普通皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/949c81de06b9a4941c27c99d6154a0199193cc72.jpg",
+      "date": "2026-01-26",
+      "lastSync": 1783702886,
+      "skinName": "冰河时代 奥拉夫",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "2002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

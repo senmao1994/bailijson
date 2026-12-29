@@ -357,5 +357,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1ofVN65En6",
+      "bvid": "BV1ofVN65En6",
+      "title": "【英雄联盟】永恒星灵 蕾欧娜 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/2b5b36dfb335fe97b104d02d93cbc75c8fa561b8.jpg",
+      "date": "2026-05-26",
+      "lastSync": 1783662705,
+      "skinName": "永恒星灵 蕾欧娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "89064",
+      "videoVersion": "待核对"
+    }
+  ]
 }

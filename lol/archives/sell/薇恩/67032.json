@@ -318,5 +318,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1zL4y1u7k8",
+      "bvid": "BV1zL4y1u7k8",
+      "title": "【英雄联盟】幻灵战斗蝠 薇恩 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/36f95b3f30fa6ec2fa8c70d2fab1faf18c3fc6f0.jpg",
+      "date": "2022-03-11",
+      "lastSync": 1783702633,
+      "skinName": "幻灵战斗蝠 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "67032",
+      "videoVersion": "待核对"
+    }
+  ]
 }

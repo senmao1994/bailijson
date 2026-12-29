@@ -274,5 +274,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1Xy886UEvi",
+      "category": "skin",
+      "skinName": "心之歌 萨勒芬妮",
+      "platform": "lol",
+      "lolSkinId": "147069",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -198,5 +198,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1oA411o7Dw",
+      "bvid": "BV1oA411o7Dw",
+      "title": "【英雄联盟】冬境仙灵 索拉卡 冰雪节·史诗皮肤 全炫彩正式版展示 奶妈",
+      "pic": "http://i0.hdslb.com/bfs/archive/5bf3e0ac4dd462ef58d9e9dd839dece3262fb374.jpg",
+      "date": "2023-01-18",
+      "lastSync": 1784872553,
+      "skinName": "冬境仙灵 索拉卡",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "16009",
+      "videoVersion": "待核对"
+    }
+  ]
 }

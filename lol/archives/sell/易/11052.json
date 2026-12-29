@@ -318,5 +318,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.08"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV14d4y1q7CP",
+      "bvid": "BV14d4y1q7CP",
+      "title": "【英雄联盟】灵魂莲华 易 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/c5c5e42d64c4ec9959da738c84d5709e8a1116f5.jpg",
+      "date": "2022-09-29",
+      "lastSync": 1784601921,
+      "skinName": "灵魂莲华 易",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "11052",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -86,5 +86,28 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1npZ6YYEE4",
+      "bvid": "BV1npZ6YYEE4",
+      "title": "【英雄联盟】永恒之森 乐芙兰 史诗皮肤 视觉更新2025 正式版展示 妖姬",
+      "pic": "http://i0.hdslb.com/bfs/archive/8e018675fdcb7e62edf08be5082ea0cedbf16953.jpg",
+      "date": "2025-03-30",
+      "lastSync": 1783687367,
+      "skinName": "永恒之森 乐芙兰",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "7005",
+      "videoVersion": "待核对"
+    },
+    {
+      "bvid": "BV15Qty6WETM",
+      "category": "skin",
+      "skinName": "永恒之森 乐芙兰",
+      "platform": "lol",
+      "lolSkinId": "7005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -346,5 +346,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1s31iz6EH8",
+      "category": "skin",
+      "skinName": "奥德赛 亚托克斯",
+      "platform": "lol",
+      "lolSkinId": "266011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

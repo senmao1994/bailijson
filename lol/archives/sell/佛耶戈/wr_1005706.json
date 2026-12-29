@@ -61,5 +61,20 @@
     "activityTitle": "兰亭墨韵",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1vqr4BTEXr",
+      "bvid": "BV1vqr4BTEXr",
+      "title": "【英雄联盟手游】纵横墨澜 佛耶戈 传说·兰亭序皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/8bfec90ec307665bfa7ddcbdb62c0c3e819e28f9.jpg",
+      "date": "2026-01-15",
+      "lastSync": 1784860103,
+      "skinName": "纵横墨澜",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1005706",
+      "videoVersion": "待核对"
+    }
+  ]
 }

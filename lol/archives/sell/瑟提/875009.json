@@ -50,5 +50,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "25.09"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1FL4y1z7pN",
+      "bvid": "BV1FL4y1z7pN",
+      "title": "【英雄联盟】至臻 神龙尊者 炎龙瑟提 神话皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/dbca6708bdc94c95ea880f975e25794e180cedc5.jpg",
+      "date": "2021-10-25",
+      "lastSync": 1784859993,
+      "skinName": "至臻 神龙尊者 炎龙瑟提",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "875009",
+      "videoVersion": "待核对"
+    }
+  ]
 }

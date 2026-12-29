@@ -346,5 +346,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Zx4y1i7st",
+      "bvid": "BV1Zx4y1i7st",
+      "title": "【英雄联盟】花仙子 崔丝塔娜 T3皮肤/全炫彩 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/6d53c6d343bf0f25a4321985d0135dc2d5c216d3.jpg",
+      "date": "2024-05-15",
+      "lastSync": 1784860760,
+      "skinName": "花仙子 崔丝塔娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "18061",
+      "videoVersion": "待核对"
+    }
+  ]
 }

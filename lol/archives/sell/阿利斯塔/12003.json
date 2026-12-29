@@ -46,5 +46,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV16UMB6YEQT",
+      "bvid": "BV16UMB6YEQT",
+      "title": "【英雄联盟】斗牛士 阿利斯塔 普通皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/0a4fd7522923ff9e3fde1a634ddd2c88106b8665.jpg",
+      "date": "2026-08-05",
+      "lastSync": 1785923982,
+      "skinName": "斗牛士 阿利斯塔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "12003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

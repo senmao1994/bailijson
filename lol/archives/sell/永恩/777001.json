@@ -401,5 +401,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "25.04"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1GW4y1S7yb",
+      "bvid": "BV1GW4y1S7yb",
+      "title": "【英雄联盟】灵魂莲华 永恩 史诗·伴生皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/8ace756b153a4bbaa2db858685fa1231f9e51511.jpg",
+      "date": "2022-07-09",
+      "lastSync": 1784859722,
+      "skinName": "灵魂莲华 永恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "777001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

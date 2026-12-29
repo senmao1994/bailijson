@@ -5,5 +5,23 @@
     "alias": "Alistar",
     "key": 12,
     "title": "牛头酋长"
-  }
+  },
+  "pendingVideos": [
+    {
+      "id": "BV1JRM66TE9H",
+      "bvid": "BV1JRM66TE9H",
+      "title": "【英雄联盟】牛头酋长 阿利斯塔 英雄档案展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/bb41241f15349c15789b121e5cc22a7b65b74880.jpg",
+      "date": "2026-08-05",
+      "lastSync": 1785923982,
+      "skinName": "牛头酋长",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "12000"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

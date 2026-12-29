@@ -5,5 +5,23 @@
     "alias": "Mel",
     "key": 800,
     "title": "流光镜影"
-  }
+  },
+  "pendingVideos": [
+    {
+      "id": "BV14GwvezEsC",
+      "bvid": "BV14GwvezEsC",
+      "title": "【英雄联盟】流光镜影 梅尔 英雄档案 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/5d975c6d10c1fb4b8d4cc48410199ced66d0e25b.jpg",
+      "date": "2025-01-22",
+      "lastSync": 1784596968,
+      "skinName": "流光镜影",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "800000"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

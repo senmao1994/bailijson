@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "26.08"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV11XDjBUE2w",
+      "bvid": "BV11XDjBUE2w",
+      "title": "【英雄联盟】联合王国 费德提克 普通皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/7d1d265a1e63439b8435ba717897195e5184f867.jpg",
+      "date": "2026-04-08",
+      "lastSync": 1783779464,
+      "skinName": "联合王国 费德提克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "9002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

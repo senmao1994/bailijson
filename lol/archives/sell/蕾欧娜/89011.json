@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.12"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1gT4y1k7wD",
+      "bvid": "BV1gT4y1k7wD",
+      "title": "【英雄联盟】月蚀骑士 蕾欧娜 传说皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/fc06f64fe167b3c326a69bb05508dc408775ec76.jpg",
+      "date": "2022-05-01",
+      "lastSync": 1783662705,
+      "skinName": "月蚀骑士 蕾欧娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "89011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

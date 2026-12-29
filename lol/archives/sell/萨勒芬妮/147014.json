@@ -345,5 +345,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV13a411L7Zz",
+      "bvid": "BV13a411L7Zz",
+      "title": "【英雄联盟】泳池派对 海之歌 萨勒芬妮 T3皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/2b247b2c0e1521e5be2091b2824361b60c0e763c.jpg",
+      "date": "2022-06-07",
+      "lastSync": 1784216128,
+      "skinName": "海之歌 萨勒芬妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "147014",
+      "videoVersion": "待核对"
+    }
+  ]
 }

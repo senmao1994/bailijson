@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV187xdeFE6k",
+      "bvid": "BV187xdeFE6k",
+      "title": "【英雄联盟】 星之|睡衣守护者 索拉卡 炫装史诗皮肤 正式版展示 奶妈",
+      "pic": "http://i1.hdslb.com/bfs/archive/9ab0cffc1a07f14712fba5725f6a70bf1cd3b5b8.jpg",
+      "date": "2024-10-04",
+      "lastSync": 1784872553,
+      "skinName": "睡衣守护者 索拉卡",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "16008",
+      "videoVersion": "待核对"
+    }
+  ]
 }

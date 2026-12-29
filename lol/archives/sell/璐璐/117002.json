@@ -46,5 +46,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1VuuS6XESy",
+      "category": "skin",
+      "skinName": "邪恶女巫 璐璐",
+      "platform": "lol",
+      "lolSkinId": "117002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

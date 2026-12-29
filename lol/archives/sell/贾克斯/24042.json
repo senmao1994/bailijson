@@ -85,5 +85,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1FQ3i6eE1j",
+      "category": "skin",
+      "skinName": "至臻 熔岩大厅 贾克斯",
+      "platform": "lol",
+      "lolSkinId": "24042",
+      "videoVersion": "待核对"
+    }
+  ]
 }

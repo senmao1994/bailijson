@@ -46,5 +46,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1VcH4eCE8R",
+      "bvid": "BV1VcH4eCE8R",
+      "title": "【英雄联盟】法国皇室 厄运小姐·莎拉 皮肤特效更新 正式版展示 女枪",
+      "pic": "http://i0.hdslb.com/bfs/archive/1dfefb7ea4c6a8d5c929d3ddb3027013424b1acd.jpg",
+      "date": "2024-09-03",
+      "lastSync": 1784215775,
+      "skinName": "法国皇室 厄运小姐",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "21002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

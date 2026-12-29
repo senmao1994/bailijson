@@ -224,5 +224,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.02"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1j14y167sq",
+      "bvid": "BV1j14y167sq",
+      "title": "【英雄联盟】斗魂觉醒 佛耶戈 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/6252dc57253fc027c0a0d2325f6da23aa00fbbd4.jpg",
+      "date": "2023-07-29",
+      "lastSync": 1784860103,
+      "skinName": "斗魂觉醒 佛耶戈",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "234030",
+      "videoVersion": "待核对"
+    }
+  ]
 }

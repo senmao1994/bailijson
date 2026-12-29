@@ -227,5 +227,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.12"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1cZ4y1a7Fc",
+      "bvid": "BV1cZ4y1a7Fc",
+      "title": "【英雄联盟】西部魔影 大小姐 蕾欧娜 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/4668b386a111963b2a918afa9dfcaa7565ab05f9.jpg",
+      "date": "2022-05-08",
+      "lastSync": 1783662705,
+      "skinName": "西部魔影 大小姐 蕾欧娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "89034",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.09"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1H34y127fA",
+      "bvid": "BV1H34y127fA",
+      "title": "【英雄联盟】至臻 烈焰美人 薇恩 神话皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/5b4a0f1b40304cb3baf13460172500d11088f772.jpg",
+      "date": "2022-01-28",
+      "lastSync": 1783702633,
+      "skinName": "至臻 烈焰美人 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "67013",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -49,5 +49,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "14.21"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1i4DPYBE9i",
+      "bvid": "BV1i4DPYBE9i",
+      "title": "【英雄联盟】风执事 加里奥 普通皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/1bb3314286d1544b439bc2b0528adce820d99562.jpg",
+      "date": "2024-11-02",
+      "lastSync": 1783658414,
+      "skinName": "风执事 加里奥",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "3005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

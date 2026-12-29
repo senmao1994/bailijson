@@ -5,5 +5,23 @@
     "alias": "Yunara",
     "key": 804,
     "title": "不破之誓"
-  }
+  },
+  "pendingVideos": [
+    {
+      "id": "BV1vDuJzpEPs",
+      "bvid": "BV1vDuJzpEPs",
+      "title": "【英雄联盟】不破之誓 芸阿娜 英雄档案 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/20f26861dceb81a191066d7430706e438b497038.jpg",
+      "date": "2025-07-15",
+      "lastSync": 1783662214,
+      "skinName": "不破之誓",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "804000"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

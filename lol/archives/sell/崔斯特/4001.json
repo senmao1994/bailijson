@@ -50,5 +50,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1CFf5BdEE7",
+      "bvid": "BV1CFf5BdEE7",
+      "title": "【英雄联盟】蓝色忧郁 崔斯特 普通皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/b53550b3635bd265d57b63cf1876c1538786e9f9.jpg",
+      "date": "2026-02-21",
+      "lastSync": 1783704165,
+      "skinName": "蓝色忧郁 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1gWhAzpEZD",
+      "bvid": "BV1gWhAzpEZD",
+      "title": "【英雄联盟】金鱼枫姬 莲华温泉 阿狸 神话幻想皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/04f1d494259f4e32584efd60b3db679ecc5ca509.jpg",
+      "date": "2025-07-30",
+      "lastSync": 1784392060,
+      "skinName": "金鱼枫姬 莲华温泉 阿狸",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "103089",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -151,5 +151,28 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1ixZPYREWb",
+      "bvid": "BV1ixZPYREWb",
+      "title": "【英雄联盟】殿堂传奇 乐芙兰 神话皮肤 视觉更新2025 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/6366b68dc6995b4693687cbc4cbbe89617e4fe34.jpg",
+      "date": "2025-03-29",
+      "lastSync": 1783687367,
+      "skinName": "殿堂传奇 乐芙兰",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "7055",
+      "videoVersion": "待核对"
+    },
+    {
+      "bvid": "BV1Pi421e7fQ",
+      "category": "skin",
+      "skinName": "殿堂传奇 乐芙兰",
+      "platform": "lol",
+      "lolSkinId": "7055",
+      "videoVersion": "待核对"
+    }
+  ]
 }

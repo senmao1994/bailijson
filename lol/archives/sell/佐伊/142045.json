@@ -345,5 +345,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1PNsp6vEmN",
+      "category": "skin",
+      "skinName": "咖啡甜心 佐伊",
+      "platform": "lol",
+      "lolSkinId": "142045",
+      "videoVersion": "待核对"
+    }
+  ]
 }

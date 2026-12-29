@@ -150,5 +150,20 @@
     "updateChinese": "视觉更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1zoMgzYEdQ",
+      "bvid": "BV1zoMgzYEdQ",
+      "title": "【英雄联盟】殿堂传奇 薇恩 神话皮肤 全炫彩正式版",
+      "pic": "http://i0.hdslb.com/bfs/archive/d71984139bd2f9375ee27a40454bac11883fd5c1.jpg",
+      "date": "2025-06-10",
+      "lastSync": 1783702633,
+      "skinName": "殿堂传奇 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "67064",
+      "videoVersion": "待核对"
+    }
+  ]
 }

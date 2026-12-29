@@ -136,5 +136,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.12"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1bT4y1v7zJ",
+      "bvid": "BV1bT4y1v7zJ",
+      "title": "【英雄联盟】泳池派对 蕾欧娜 特效皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/48e7ab0b468ad483be395a1ef8827457a24fb9ed.jpg",
+      "date": "2022-04-04",
+      "lastSync": 1783662705,
+      "skinName": "泳池派对 蕾欧娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "89004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

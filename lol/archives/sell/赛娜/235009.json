@@ -48,5 +48,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1ys4y147zj",
+      "bvid": "BV1ys4y147zj",
+      "title": "【英雄联盟】至臻 真实伤害 赛娜 神话皮肤LV联名 特效&3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/94c901f94c1e6639b8a46d68308bba8430f63e9b.jpg",
+      "date": "2023-01-27",
+      "lastSync": 1784858218,
+      "skinName": "至臻 真实伤害 赛娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "235009",
+      "videoVersion": "待核对"
+    }
+  ]
 }

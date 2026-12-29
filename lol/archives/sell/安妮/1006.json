@@ -46,5 +46,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": "26.01"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV12YqYB8E4Q",
+      "bvid": "BV12YqYB8E4Q",
+      "title": "【英雄联盟】 安伯斯与提妮 安妮 普通皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/81060b0386febe553a56bd6b785eb58be885620d.jpg",
+      "date": "2025-12-16",
+      "lastSync": 1785484815,
+      "skinName": "安伯斯与提妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

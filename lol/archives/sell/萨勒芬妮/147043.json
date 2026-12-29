@@ -273,5 +273,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1V142187FA",
+      "bvid": "BV1V142187FA",
+      "title": "【英雄联盟】幻灵白鸽 萨勒芬妮 T2皮肤/全炫彩 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/8a3b4e832e217b5393d216989f53ad3903837ec2.jpg",
+      "date": "2024-07-18",
+      "lastSync": 1784216128,
+      "skinName": "幻灵白鸽 萨勒芬妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "147043",
+      "videoVersion": "待核对"
+    }
+  ]
 }

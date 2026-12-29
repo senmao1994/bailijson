@@ -384,5 +384,21 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1LV411e7yD",
+      "bvid": "BV1LV411e7yD",
+      "title": "【英雄联盟】太空律动 闪耀灯球 拉克丝 T3皮肤/全炫彩 特效＆3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/0bfd7db30129ec5f0866b52b4c8ecd772b4873b5.jpg",
+      "date": "2021-03-26",
+      "lastSync": 1785034340,
+      "syncSource": "manual-reskin",
+      "skinName": "太空律动 “闪耀灯球” 拉克丝",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "99019",
+      "videoVersion": "待核对"
+    }
+  ]
 }

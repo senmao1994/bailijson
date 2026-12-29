@@ -336,5 +336,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1b8uY6PERE",
+      "category": "skin",
+      "skinName": "花仙子 格温",
+      "platform": "lol",
+      "lolSkinId": "887048",
+      "videoVersion": "待核对"
+    }
+  ]
 }

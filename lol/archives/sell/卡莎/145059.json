@@ -493,5 +493,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.12"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1st421W7dU",
+      "bvid": "BV1st421W7dU",
+      "title": "【英雄联盟】天龙之子 卡莎 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/052e4b654ac70149b63f5e8063f2f11f742b0e83.jpg",
+      "date": "2024-02-01",
+      "lastSync": 1784857712,
+      "skinName": "天龙之子 卡莎",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "145059",
+      "videoVersion": "待核对"
+    }
+  ]
 }

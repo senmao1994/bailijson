@@ -4,5 +4,47 @@
   "alias": "weilusi",
   "key": "10093",
   "title": "惩戒之箭",
-  "platform": "wr"
+  "platform": "wr",
+  "pendingVideos": [
+    {
+      "bvid": "BV1kD421N7V8",
+      "category": "skin",
+      "skinName": "至高天 韦鲁斯",
+      "platform": "lol",
+      "lolSkinId": "110053",
+      "videoVersion": "待核对"
+    },
+    {
+      "bvid": "BV1ac411C7KL",
+      "category": "skin",
+      "skinName": "猎户星神 韦鲁斯",
+      "platform": "lol",
+      "lolSkinId": "110017",
+      "videoVersion": "待核对"
+    },
+    {
+      "bvid": "BV1HLLWzsENn",
+      "category": "skin",
+      "skinName": "灵魂莲华 韦鲁斯",
+      "platform": "lol",
+      "lolSkinId": "110060",
+      "videoVersion": "待核对"
+    },
+    {
+      "bvid": "BV1Ye411r7es",
+      "category": "skin",
+      "skinName": "地狱火 韦鲁斯",
+      "platform": "lol",
+      "lolSkinId": "110009",
+      "videoVersion": "待核对"
+    },
+    {
+      "bvid": "BV1sk4y1L7DD",
+      "category": "skin",
+      "skinName": "净雪之月 韦鲁斯",
+      "platform": "lol",
+      "lolSkinId": "110044",
+      "videoVersion": "待核对"
+    }
+  ]
 }

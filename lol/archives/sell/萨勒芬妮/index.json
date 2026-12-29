@@ -5,5 +5,34 @@
     "alias": "Seraphine",
     "key": 147,
     "title": "星籁歌姬"
-  }
+  },
+  "pendingVideos": [
+    {
+      "id": "BV1j8gLz5Ecr",
+      "bvid": "BV1j8gLz5Ecr",
+      "title": "【英雄联盟手游】碧海长歌 萨勒芬妮 传说皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/cd2abd11579869e54e93fea4a1002b4b99bed9be.jpg",
+      "date": "2025-07-21",
+      "lastSync": 1784216218,
+      "syncSource": "manual-reskin",
+      "skinName": "碧空长歌",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1003411",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1ZKFTz8EPV",
+      "bvid": "BV1ZKFTz8EPV",
+      "title": "【英雄联盟手游】蕊雪盈春：韶朗 萨勒芬妮 史诗·马年限定 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/a2d74af564e658f04b06113db0cc9fe0e9f11c6c.jpg",
+      "date": "2026-02-02",
+      "lastSync": 1784216128,
+      "skinName": "蕊雪盈春：韶朗",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1003414",
+      "videoVersion": "待核对"
+    }
+  ]
 }

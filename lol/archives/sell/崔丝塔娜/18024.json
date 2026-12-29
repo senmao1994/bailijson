@@ -345,5 +345,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1TxYR6DE1v",
+      "category": "skin",
+      "skinName": "小恶魔 崔丝塔娜",
+      "platform": "lol",
+      "lolSkinId": "18024",
+      "videoVersion": "待核对"
+    }
+  ]
 }

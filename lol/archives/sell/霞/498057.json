@@ -351,5 +351,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1tGXeY7ECL",
+      "bvid": "BV1tGXeY7ECL",
+      "title": "【英雄联盟】战斗学院 霞 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/d1e44b1e0263e271d028d03bdcde2a4f1602a20c.jpg",
+      "date": "2025-03-21",
+      "lastSync": 1784859237,
+      "skinName": "战斗学院 霞",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "498057",
+      "videoVersion": "待核对"
+    }
+  ]
 }

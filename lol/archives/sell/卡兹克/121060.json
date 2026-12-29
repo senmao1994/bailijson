@@ -346,5 +346,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1TEkvzKEZy",
+      "category": "skin",
+      "skinName": "奥德赛 卡兹克",
+      "platform": "lol",
+      "lolSkinId": "121060",
+      "videoVersion": "待核对"
+    }
+  ]
 }

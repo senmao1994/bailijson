@@ -55,5 +55,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1diRFBFE6U",
+      "bvid": "BV1diRFBFE6U",
+      "title": "【英雄联盟手游】臻藏 传奇新驱 卡莎 神话·保时捷联名皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/a0faf2d9345d4051aef4dc811ff05d1e241308e2.jpg",
+      "date": "2026-05-03",
+      "lastSync": 1784857712,
+      "skinName": "臻藏 传奇新驱",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1002613",
+      "videoVersion": "待核对"
+    }
+  ]
 }

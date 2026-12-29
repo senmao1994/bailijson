@@ -100,5 +100,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1HG4y1r7qC",
+      "bvid": "BV1HG4y1r7qC",
+      "title": "【英雄联盟】武装战姬 厄运小姐·莎拉 终极皮肤 正式版展示 女枪",
+      "pic": "http://i2.hdslb.com/bfs/archive/b43f769cbf0a23f3b8aa80f30f21233f16f6f420.jpg",
+      "date": "2022-08-23",
+      "lastSync": 1784215775,
+      "skinName": "武装战姬 厄运小姐",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "21016",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -402,5 +402,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1pbFZzUEM2",
+      "bvid": "BV1pbFZzUEM2",
+      "title": "【英雄联盟】龙马烈焰 艾希 史诗·马年年限皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/7f3235144330308f03c40ea5611ba3078023269f.jpg",
+      "date": "2026-02-08",
+      "lastSync": 1785118644,
+      "skinName": "龙马烈焰 艾希",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "22084",
+      "videoVersion": "待核对"
+    }
+  ]
 }

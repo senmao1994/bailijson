@@ -253,5 +253,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.01"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1rT4y1N7eD",
+      "bvid": "BV1rT4y1N7eD",
+      "title": "【英雄联盟】福牛守护者 佛耶戈 伴生皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/0d8ef1b6306d08c18f8b763663d8249c335004a4.jpg",
+      "date": "2021-01-16",
+      "lastSync": 1784860103,
+      "skinName": "福牛守护者 佛耶戈",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "234001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

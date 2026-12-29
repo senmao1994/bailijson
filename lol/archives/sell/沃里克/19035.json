@@ -317,5 +317,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "14.22"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1wP4y1t76K",
+      "bvid": "BV1wP4y1t76K",
+      "title": "【英雄联盟】古神 沃里克 史诗皮肤 全炫彩正式版展示 狼人",
+      "pic": "http://i0.hdslb.com/bfs/archive/3e438154eb2d7df842ab053ea796eaf7f2cd8605.jpg",
+      "date": "2021-07-29",
+      "lastSync": 1784858521,
+      "skinName": "古神 沃里克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "19035",
+      "videoVersion": "待核对"
+    }
+  ]
 }

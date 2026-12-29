@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1WvSaBpEXK",
+      "bvid": "BV1WvSaBpEXK",
+      "title": "【英雄联盟】沉溺暗影 娜美 神话幻想皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/65cfc405765588e9a83a410e9fe7d83eb50ac0fa.jpg",
+      "date": "2025-12-03",
+      "lastSync": 1784860526,
+      "skinName": "沉溺暗影 娜美",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "267068",
+      "videoVersion": "待核对"
+    }
+  ]
 }

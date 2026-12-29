@@ -345,5 +345,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1YVeb6dErk",
+      "category": "skin",
+      "skinName": "古神 艾尼维亚",
+      "platform": "lol",
+      "lolSkinId": "34056",
+      "videoVersion": "待核对"
+    }
+  ]
 }

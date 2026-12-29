@@ -46,5 +46,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1fQMB68EBK",
+      "bvid": "BV1fQMB68EBK",
+      "title": "【英雄联盟】荒野镖客 阿利斯塔 普通皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/d8ea805654d5ff6b3806bf2deb1e55ca6615402c.jpg",
+      "date": "2026-08-04",
+      "lastSync": 1785923982,
+      "skinName": "荒野镖客 阿利斯塔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "12004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

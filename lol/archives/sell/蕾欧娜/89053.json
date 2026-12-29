@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1ef421q7M6",
+      "bvid": "BV1ef421q7M6",
+      "title": "【英雄联盟】至臻 幻灵狮心 蕾欧娜 神话皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/d1c51e2c591b6946504181a00a6d77b9a0679ff3.jpg",
+      "date": "2024-08-01",
+      "lastSync": 1783662705,
+      "skinName": "至臻 幻灵狮心 蕾欧娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "89053",
+      "videoVersion": "待核对"
+    }
+  ]
 }

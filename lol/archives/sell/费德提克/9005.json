@@ -44,5 +44,20 @@
     "updateChinese": "游戏玩法更新",
     "updateName": "",
     "video": "26.08"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1PASfBFEVg",
+      "bvid": "BV1PASfBFEVg",
+      "title": "【英雄联盟】铁钩船长 费德提克 普通皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/a83894948504093b303e24bf0f0b67c08d281c94.jpg",
+      "date": "2026-04-06",
+      "lastSync": 1783779464,
+      "skinName": "铁钩船长 费德提克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "9005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -77,5 +77,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1NNxReJEux",
+      "bvid": "BV1NNxReJEux",
+      "title": "【英雄联盟】 灵魂收割者 索拉卡 特效皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/344807f67d4455caa7f8264232ec0be914a4615d.jpg",
+      "date": "2024-10-03",
+      "lastSync": 1784872553,
+      "skinName": "灵魂收割者 索拉卡",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "16004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

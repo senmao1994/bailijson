@@ -3,5 +3,23 @@
   "name": "亚恒",
   "alias": "Zaahen",
   "key": 904,
-  "title": "不落魔锋"
+  "title": "不落魔锋",
+  "pendingVideos": [
+    {
+      "id": "BV1n9CYBqE4J",
+      "bvid": "BV1n9CYBqE4J",
+      "title": "【英雄联盟】不落魔锋 亚恒 暗裔英雄 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/884a2d3b9a2acec6f785671814ef5e17b8d45e94.jpg",
+      "date": "2025-11-17",
+      "lastSync": 1784872211,
+      "skinName": "不落魔锋",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "904000"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

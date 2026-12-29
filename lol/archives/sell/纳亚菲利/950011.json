@@ -398,5 +398,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1PJ4m1a7Tq",
+      "bvid": "BV1PJ4m1a7Tq",
+      "title": "【英雄联盟】源计划：狂猎 纳亚菲利 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/66404e29dc3ae6969927404a9017b0e45b05a953.jpg",
+      "date": "2024-03-08",
+      "lastSync": 1784858498,
+      "skinName": "源计划：狂猎 纳亚菲利",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "950011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

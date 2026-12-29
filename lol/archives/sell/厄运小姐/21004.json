@@ -47,5 +47,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1H1Hxe9EFZ",
+      "bvid": "BV1H1Hxe9EFZ",
+      "title": "【英雄联盟】圣诞糖果棒 厄运小姐·莎拉 皮肤特效更新 正式版展示 女枪",
+      "pic": "http://i2.hdslb.com/bfs/archive/a159fe9555d4942a40065ba3792e1ba00c335c56.jpg",
+      "date": "2024-09-03",
+      "lastSync": 1784215775,
+      "skinName": "圣诞糖果棒 厄运小姐",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "21004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

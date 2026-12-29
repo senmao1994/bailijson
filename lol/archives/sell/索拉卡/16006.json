@@ -44,5 +44,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1v2xdeMEBE",
+      "bvid": "BV1v2xdeMEBE",
+      "title": "【英雄联盟】 源代码 索拉卡 史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/8567266cc5bf4e70be6ecdd2041176f7f0db31d1.jpg",
+      "date": "2024-10-04",
+      "lastSync": 1784872553,
+      "skinName": "源代码 索拉卡",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "16006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

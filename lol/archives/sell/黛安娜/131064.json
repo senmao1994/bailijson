@@ -444,5 +444,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.11"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1TgyWY8Err",
+      "bvid": "BV1TgyWY8Err",
+      "title": "【英雄联盟】 暗星女王 黛安娜 史诗皮肤 全炫彩正式版展示 皎月",
+      "pic": "http://i0.hdslb.com/bfs/archive/bdb1dfcc11a8b376e596d37c7411f05dd43caa15.jpg",
+      "date": "2024-10-22",
+      "lastSync": 1783687407,
+      "skinName": "暗星女王 黛安娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "131064",
+      "videoVersion": "待核对"
+    }
+  ]
 }

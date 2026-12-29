@@ -91,5 +91,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1E6qTYJEVX",
+      "bvid": "BV1E6qTYJEVX",
+      "title": "【英雄联盟】双城之战2 范德尔 沃里克 史诗皮肤 正式版展示 狼人",
+      "pic": "http://i1.hdslb.com/bfs/archive/d5bfaf1c1c06e7e9466eb6d019723e23850e417b.jpg",
+      "date": "2024-12-09",
+      "lastSync": 1784858521,
+      "skinName": "双城之战2 范德尔 沃里克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "19056",
+      "videoVersion": "待核对"
+    }
+  ]
 }

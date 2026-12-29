@@ -442,5 +442,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1h75Ez9ErY",
+      "bvid": "BV1h75Ez9ErY",
+      "title": "【英雄联盟】胜利之运 崔斯特 S15赛季皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/21c129a7ec4bfb298f6867b26266fc1355b7ff98.jpg",
+      "date": "2025-04-18",
+      "lastSync": 1783704165,
+      "skinName": "胜利之运 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4045",
+      "videoVersion": "待核对"
+    }
+  ]
 }

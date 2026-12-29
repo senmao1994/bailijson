@@ -337,5 +337,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Sv4y1F73Y",
+      "bvid": "BV1Sv4y1F73Y",
+      "title": "【英雄联盟】小怪兽训练师 璐璐 T3皮肤/全炫彩 最终版 特效&3D展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/ece1b2a5955868cf2282d1fbef6c2eb2975db835.jpg",
+      "date": "2022-08-08",
+      "lastSync": 1784856240,
+      "skinName": "小怪兽训练师 璐璐",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "117037",
+      "videoVersion": "待核对"
+    }
+  ]
 }

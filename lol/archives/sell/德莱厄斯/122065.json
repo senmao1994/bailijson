@@ -85,5 +85,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1VP9JYnEig",
+      "bvid": "BV1VP9JYnEig",
+      "title": "【英雄联盟】至臻 凯旋将军 德莱厄斯 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/25933f9b95b9cc8b6c7ddee2fa1f0fc9cc46f4ee.jpg",
+      "date": "2025-03-04",
+      "lastSync": 1784856874,
+      "skinName": "至臻 凯旋将军 德莱厄斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "122065",
+      "videoVersion": "待核对"
+    }
+  ]
 }

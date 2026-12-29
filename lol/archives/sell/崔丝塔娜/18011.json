@@ -48,5 +48,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1HQhz6fEKo",
+      "category": "skin",
+      "skinName": "魅惑女巫 崔丝塔娜",
+      "platform": "lol",
+      "lolSkinId": "18011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

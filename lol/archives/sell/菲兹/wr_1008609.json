@@ -50,5 +50,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV176mmB7En4",
+      "bvid": "BV176mmB7En4",
+      "title": "【英雄联盟手游】山海绘卷 菲兹 超级联赛·史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/1930b94479f94e51a74dacb71bc63fdfd8a06030.jpg",
+      "date": "2025-12-12",
+      "lastSync": 1784860486,
+      "skinName": "山海绘卷",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1008609",
+      "videoVersion": "待核对"
+    }
+  ]
 }

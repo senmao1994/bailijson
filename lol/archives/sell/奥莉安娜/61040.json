@@ -147,5 +147,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1WpbW62Eji",
+      "category": "skin",
+      "skinName": "殿堂传奇 奥莉安娜",
+      "platform": "lol",
+      "lolSkinId": "61040",
+      "videoVersion": "待核对"
+    }
+  ]
 }

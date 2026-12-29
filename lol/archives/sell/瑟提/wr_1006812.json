@@ -60,5 +60,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1x2zkBbEDq",
+      "bvid": "BV1x2zkBbEDq",
+      "title": "【英雄联盟手游】中霆之擎 瑟提 史诗·限定皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/1bcaffe537005716839cb463022da26cf64fe2bc.jpg",
+      "date": "2026-01-24",
+      "lastSync": 1784859993,
+      "skinName": "中霆之擎",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1006812",
+      "videoVersion": "待核对"
+    }
+  ]
 }

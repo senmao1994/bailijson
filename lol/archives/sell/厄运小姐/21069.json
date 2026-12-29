@@ -229,5 +229,21 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1cWNz6ZEsf",
+      "bvid": "BV1cWNz6ZEsf",
+      "title": "【英雄联盟】MVP T1 莎拉·厄运小姐 S15冠军战队皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/f934a47243ca95f529b72395630dba138bd91de5.jpg",
+      "date": "2026-07-15",
+      "lastSync": 1784215871,
+      "syncSource": "manual-reskin",
+      "skinName": "MVP T1 厄运小姐",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "21069",
+      "videoVersion": "待核对"
+    }
+  ]
 }

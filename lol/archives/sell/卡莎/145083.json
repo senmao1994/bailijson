@@ -346,5 +346,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1uax464E9T",
+      "category": "skin",
+      "skinName": "K/DA 生来惹火 卡莎",
+      "platform": "lol",
+      "lolSkinId": "145083",
+      "videoVersion": "待核对"
+    }
+  ]
 }

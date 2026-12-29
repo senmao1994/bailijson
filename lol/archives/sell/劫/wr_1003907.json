@@ -51,5 +51,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1dt421A7XM",
+      "bvid": "BV1dt421A7XM",
+      "title": "【英雄联盟手游】超武乾坤 虹影 劫 T2典藏皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/22b1d8c95399006b0716fc94a96a507b0b6d7779.jpg",
+      "date": "2024-04-16",
+      "lastSync": 1784857814,
+      "skinName": "超武乾坤：虹影",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1003907",
+      "videoVersion": "待核对"
+    }
+  ]
 }

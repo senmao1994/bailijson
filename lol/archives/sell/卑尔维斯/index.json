@@ -5,5 +5,49 @@
     "alias": "Belveth",
     "key": 200,
     "title": "虚空女皇"
-  }
+  },
+  "pendingVideos": [
+    {
+      "id": "BV1Va411L7Ho",
+      "bvid": "BV1Va411L7Ho",
+      "title": "【英雄联盟】虚空女皇 卑尔维斯 第160位英雄 特效&3D展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/798e513f7a23a0c885c6d6e5bd9e906d469a3a79.jpg",
+      "date": "2022-06-10",
+      "lastSync": 1785033005,
+      "skinName": "虚空女皇",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "200000"
+      ],
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV12t4y1n7Jv",
+      "bvid": "BV12t4y1n7Jv",
+      "title": "【英雄联盟】战场BOSS 卑尔维斯 T3伴生皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/6d13c9511c00bb29ffba5463a2ce47cdfead515e.jpg",
+      "date": "2022-06-10",
+      "lastSync": 1785033005,
+      "skinName": "战场BOSS 卑尔维斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "200001",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV15P411Y7tM",
+      "bvid": "BV15P411Y7tM",
+      "title": "【英雄联盟】星界女神 卑尔维斯 T3皮肤/全炫彩 正式版展示 大卑",
+      "pic": "http://i1.hdslb.com/bfs/archive/57a153fca36f653ff5fbfc9b98a76dcdf2c41269.jpg",
+      "date": "2023-08-28",
+      "lastSync": 1785033005,
+      "skinName": "星界女神 卑尔维斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "200010",
+      "videoVersion": "待核对"
+    }
+  ]
 }

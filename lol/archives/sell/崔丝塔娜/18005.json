@@ -47,5 +47,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1x3hR6GExx",
+      "category": "skin",
+      "skinName": "约德尔海贼团 崔丝塔娜",
+      "platform": "lol",
+      "lolSkinId": "18005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

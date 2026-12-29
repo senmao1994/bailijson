@@ -398,5 +398,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1waktBWECt",
+      "bvid": "BV1waktBWECt",
+      "title": "【英雄联盟】神盾机甲 奥恩 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/43d36acba5ae7327d49b8cfe6bfe66a2cca6154b.jpg",
+      "date": "2026-01-18",
+      "lastSync": 1784860127,
+      "skinName": "神盾机甲 奥恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "516029",
+      "videoVersion": "待核对"
+    }
+  ]
 }

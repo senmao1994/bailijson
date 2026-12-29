@@ -1,7 +1,35 @@
-﻿{
-    "id":  "velkoz",
-    "name":  "维克兹",
-    "alias":  "Velkoz",
-    "key":  161,
-    "title":  "虚空之眼"
+{
+  "id": "velkoz",
+  "name": "维克兹",
+  "alias": "Velkoz",
+  "key": 161,
+  "title": "虚空之眼",
+  "pendingVideos": [
+    {
+      "id": "BV1Db4y1D73H",
+      "bvid": "BV1Db4y1D73H",
+      "title": "【英雄联盟】黯晶之眼 维克兹 T3皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/7c1c3e359b764a23d985df135167ff1b695fe631.jpg",
+      "date": "2021-04-19",
+      "lastSync": 1784857051,
+      "skinName": "黯晶之眼 维克兹",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "161011",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1Vz4y1c77h",
+      "bvid": "BV1Vz4y1c77h",
+      "title": "【英雄联盟】天才蜂 维克兹 T3皮肤/全炫彩 正式版展示 大眼",
+      "pic": "http://i1.hdslb.com/bfs/archive/dba16f770f149af0e77311f737b4568c82b9a9b3.jpg",
+      "date": "2023-11-20",
+      "lastSync": 1784857051,
+      "skinName": "天才蜂 维克兹",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "161020",
+      "videoVersion": "待核对"
+    }
+  ]
 }

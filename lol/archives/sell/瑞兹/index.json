@@ -4,5 +4,23 @@
   "alias": "ruizi",
   "key": "10137",
   "title": "符文法师",
-  "platform": "wr"
+  "platform": "wr",
+  "pendingVideos": [
+    {
+      "id": "BV1YKJVzsEe6",
+      "bvid": "BV1YKJVzsEe6",
+      "title": "【英雄联盟】符文法师 瑞兹 英雄视频补档展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/f8cd39165111c36cb0c8dfb278dd9dfb8932ff34.jpg",
+      "date": "2025-05-18",
+      "lastSync": 1783786788,
+      "skinName": "符文法师",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "13000"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

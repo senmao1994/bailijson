@@ -61,5 +61,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1tnZVBbE13",
+      "bvid": "BV1tnZVBbE13",
+      "title": "【英雄联盟手游】金玉贺吉 艾瑞莉娅 史诗·蛇年限定 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/7426aa58f01c392fa35d2ea54aa80a3104f3033c.jpg",
+      "date": "2026-02-17",
+      "lastSync": 1784857072,
+      "skinName": "金玉贺吉",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1009411",
+      "videoVersion": "待核对"
+    }
+  ]
 }

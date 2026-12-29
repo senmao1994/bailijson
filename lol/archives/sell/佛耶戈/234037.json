@@ -268,5 +268,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1GCx7eZEQj",
+      "bvid": "BV1GCx7eZEQj",
+      "title": "【英雄联盟】2024 全球总决赛 佛耶戈 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/b35d670a26bb85f3ae387d922825c1c0050def9c.jpg",
+      "date": "2024-09-26",
+      "lastSync": 1784860103,
+      "skinName": "2024 全球总决赛 佛耶戈",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "234037",
+      "videoVersion": "待核对"
+    }
+  ]
 }

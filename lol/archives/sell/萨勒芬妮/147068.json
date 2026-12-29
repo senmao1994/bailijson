@@ -229,5 +229,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1u9N86jEFg",
+      "bvid": "BV1u9N86jEFg",
+      "title": "【英雄联盟】T1 萨勒芬妮 S15冠军战队皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/e4d40d8903014f4af91f72a5ab740a5a1b4a52c1.jpg",
+      "date": "2026-07-14",
+      "lastSync": 1784216128,
+      "skinName": "T1 萨勒芬妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "147068",
+      "videoVersion": "待核对"
+    }
+  ]
 }

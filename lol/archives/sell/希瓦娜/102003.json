@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1gGwmzBE5p",
+      "bvid": "BV1gGwmzBE5p",
+      "title": "【英雄联盟】黯黑魔龙 希瓦娜 玩法视觉更新2026 特效皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/46eb3cfe304034ace3c168bf91224f82cecb16ae.jpg",
+      "date": "2026-03-16",
+      "lastSync": 1784858546,
+      "skinName": "黯黑魔龙 希瓦娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "102003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

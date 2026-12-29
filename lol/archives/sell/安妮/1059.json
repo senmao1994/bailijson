@@ -47,5 +47,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1PPoBBWE4H",
+      "bvid": "BV1PPoBBWE4H",
+      "title": "【英雄联盟】万魔殿 安妮 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/e186e670e4daf31dbbc7dcd513da34409f8b5ac5.jpg",
+      "date": "2026-04-27",
+      "lastSync": 1785484815,
+      "skinName": "万魔殿 安妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1059",
+      "videoVersion": "待核对"
+    }
+  ]
 }

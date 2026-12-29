@@ -266,5 +266,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1CU4y1o7Yu",
+      "bvid": "BV1CU4y1o7Yu",
+      "title": "【英雄联盟】幻灵战斗队长 厄运小姐·莎拉 传说皮肤 全炫彩正式版 女枪",
+      "pic": "http://i0.hdslb.com/bfs/archive/e381c658ed10e4dad4592b06c66f4bc1bcee3f47.jpg",
+      "date": "2022-03-12",
+      "lastSync": 1784215775,
+      "skinName": "幻灵战斗队长 厄运小姐",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "21031",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -47,5 +47,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1DS421R7R6",
+      "bvid": "BV1DS421R7R6",
+      "title": "【英雄联盟】幻灵战斗兔司令 厄运小姐·莎拉 神话幻想皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/72151420232ad2da701442eb667c26239d169cae.jpg",
+      "date": "2024-07-17",
+      "lastSync": 1784215775,
+      "skinName": "幻灵战斗兔司令 厄运小姐",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "21032",
+      "videoVersion": "待核对"
+    }
+  ]
 }

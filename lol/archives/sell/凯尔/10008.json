@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "26.10"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1co4y147Dp",
+      "bvid": "BV1co4y147Dp",
+      "title": "【英雄联盟】钢铁审判官 凯尔 2023正式版展示 天使",
+      "pic": "http://i0.hdslb.com/bfs/archive/1577e1ae905992f57f60b1b3e2c1e5ebff12575c.jpg",
+      "date": "2023-05-10",
+      "lastSync": 1784871917,
+      "skinName": "钢铁审判官 凯尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "10008",
+      "videoVersion": "待核对"
+    }
+  ]
 }

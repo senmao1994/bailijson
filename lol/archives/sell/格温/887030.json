@@ -400,5 +400,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV11ns4e6Eom",
+      "bvid": "BV11ns4e6Eom",
+      "title": "【英雄联盟】女帝 格温 13周年限定 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/beb31378ebc07bcbfcd5971534e627e949e9911d.jpg",
+      "date": "2024-08-27",
+      "lastSync": 1784859311,
+      "skinName": "女帝 格温",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "887030",
+      "videoVersion": "待核对"
+    }
+  ]
 }

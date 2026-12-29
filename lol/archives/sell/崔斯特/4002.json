@@ -50,5 +50,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1TSfVBYESq",
+      "bvid": "BV1TSfVBYESq",
+      "title": "【英雄联盟】红桃杰克 崔斯特 普通皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/f985a46e61228216b427f57d302ca650de0d5a39.jpg",
+      "date": "2026-02-20",
+      "lastSync": 1783704165,
+      "skinName": "红桃杰克 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -464,5 +464,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1fh8nz2EYw",
+      "bvid": "BV1fh8nz2EYw",
+      "title": "【英雄联盟】莲华温泉 娑娜 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/9af1577d2e93d9295eb81354d919b7a75f59bde7.jpg",
+      "date": "2025-07-28",
+      "lastSync": 1784859138,
+      "skinName": "莲华温泉 娑娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "37066",
+      "videoVersion": "待核对"
+    }
+  ]
 }

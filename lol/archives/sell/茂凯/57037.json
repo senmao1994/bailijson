@@ -47,5 +47,17 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1etUXzyEem",
+      "category": "skin",
+      "skinName": "永恒 胜利之树 茂凯",
+      "platform": "lol",
+      "lolSkinId": "57037",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

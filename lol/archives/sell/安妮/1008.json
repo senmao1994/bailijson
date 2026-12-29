@@ -46,5 +46,20 @@
     "updateName": "",
     "video": "26.01"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV17F411H7Wt",
+      "bvid": "BV17F411H7Wt",
+      "title": "【英雄联盟】“你看见过我的熊猫吗？”安妮 蛇年限定皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/bbdad7cf30fd2def5f9e6f0a2bab36b459a9d3bb.jpg",
+      "date": "2022-01-31",
+      "lastSync": 1785484815,
+      "skinName": "“你看见过我的熊猫吗？”安妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1008",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -47,5 +47,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1sjho62EWF",
+      "category": "skin",
+      "skinName": "粉色萝莉 崔丝塔娜",
+      "platform": "lol",
+      "lolSkinId": "18001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

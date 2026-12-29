@@ -337,5 +337,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV15ExKzRE48",
+      "bvid": "BV15ExKzRE48",
+      "title": "【英雄联盟】绝命花妖 丽桑卓 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/67996b7e301d1e48aacfad736469e69140fd7034.jpg",
+      "date": "2025-10-05",
+      "lastSync": 1784859580,
+      "skinName": "绝命花妖 丽桑卓",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "127043",
+      "videoVersion": "待核对"
+    }
+  ]
 }

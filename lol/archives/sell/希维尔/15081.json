@@ -47,5 +47,17 @@
     "updateChinese": "",
     "updateName": "",
     "video": "27.01"
-  }
+  },
+  "videos": [
+    {
+      "bvid": "BV14tUyzkE8G",
+      "category": "skin",
+      "skinName": "永恒 胜利女神 希维尔",
+      "platform": "lol",
+      "lolSkinId": "15081",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

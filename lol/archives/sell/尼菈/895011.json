@@ -317,5 +317,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "25.12"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Rj41147QT",
+      "bvid": "BV1Rj41147QT",
+      "title": "【英雄联盟】魔女 尼菈 史诗皮肤 全炫彩正式版",
+      "pic": "http://i1.hdslb.com/bfs/archive/76fb092c882638fe99c575328f3f93b3f33ab45f.jpg",
+      "date": "2023-10-10",
+      "lastSync": 1784858637,
+      "skinName": "魔女 尼菈",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "895011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

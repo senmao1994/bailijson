@@ -61,5 +61,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1ANcJz1EqH",
+      "bvid": "BV1ANcJz1EqH",
+      "title": "【英雄联盟手游】告白气球 伊泽瑞尔 告白气球·限定皮肤正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/786b009b1b6fdd39a1f2045e67f7b997d4520ce7.jpg",
+      "date": "2026-02-13",
+      "lastSync": 1784858420,
+      "skinName": "告白气球",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1009816",
+      "videoVersion": "待核对"
+    }
+  ]
 }

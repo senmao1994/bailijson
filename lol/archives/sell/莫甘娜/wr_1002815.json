@@ -55,5 +55,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1vh6tBTE8w",
+      "bvid": "BV1vh6tBTE8w",
+      "title": "【英雄联盟手游】流光仙韵 莫甘娜 神话·臻宝 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/622d056803ac99ee5d9811669a9d24b14e4a5416.jpg",
+      "date": "2026-02-01",
+      "lastSync": 1784859699,
+      "skinName": "流光仙韵",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1002815",
+      "videoVersion": "待核对"
+    }
+  ]
 }

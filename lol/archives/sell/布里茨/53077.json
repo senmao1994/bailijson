@@ -47,5 +47,17 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1VM2NzKEjF",
+      "category": "skin",
+      "skinName": "永恒 胜利机器人 布里茨",
+      "platform": "lol",
+      "lolSkinId": "53077",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

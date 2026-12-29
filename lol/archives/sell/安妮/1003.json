@@ -46,5 +46,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": "26.01"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1xBqWBNEvL",
+      "bvid": "BV1xBqWBNEvL",
+      "title": "【英雄联盟】安妮梦游仙境 国服1周年限定皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/472a30ea35987198804474197f0818bcc8fad0dc.jpg",
+      "date": "2025-12-15",
+      "lastSync": 1785484815,
+      "skinName": "安妮梦游仙境",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

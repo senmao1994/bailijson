@@ -346,5 +346,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1r5H46PEQo",
+      "category": "skin",
+      "skinName": "心之钢 我行我路 厄斐琉斯",
+      "platform": "lol",
+      "lolSkinId": "523041",
+      "videoVersion": "待核对"
+    }
+  ]
 }

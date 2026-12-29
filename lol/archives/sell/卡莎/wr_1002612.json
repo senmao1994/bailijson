@@ -55,5 +55,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1rz9oBhEMq",
+      "bvid": "BV1rz9oBhEMq",
+      "title": "【英雄联盟手游】极速虹影 卡莎 星速竞逐·传说皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/ee3ea669c67a4b145f8bff103ca2dcce3c60c894.jpg",
+      "date": "2026-05-03",
+      "lastSync": 1784857712,
+      "skinName": "极速虹影",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1002612",
+      "videoVersion": "待核对"
+    }
+  ]
 }

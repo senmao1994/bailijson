@@ -10,5 +10,23 @@
     "alias": "Annie",
     "key": 1,
     "title": "黑暗之女"
-  }
+  },
+  "pendingVideos": [
+    {
+      "id": "BV1eDmBBUEth",
+      "bvid": "BV1eDmBBUEth",
+      "title": "【英雄联盟】黑暗之女 安妮 初始皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/a1c91111a4e4d23558a1b96d4e2f82091d9670cf.jpg",
+      "date": "2025-12-14",
+      "lastSync": 1785484815,
+      "skinName": "黑暗之女",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "1000"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

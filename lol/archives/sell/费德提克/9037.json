@@ -286,5 +286,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1gA4m1c7qw",
+      "bvid": "BV1gA4m1c7qw",
+      "title": "【英雄联盟】腥红之月 费德提克 史诗皮肤 全炫彩正式版展示 稻草人",
+      "pic": "http://i0.hdslb.com/bfs/archive/09884d0fbf81a4621aed3c47038b10c24ff8d0a2.jpg",
+      "date": "2024-04-16",
+      "lastSync": 1783779464,
+      "skinName": "腥红之月 费德提克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "9037",
+      "videoVersion": "待核对"
+    }
+  ]
 }

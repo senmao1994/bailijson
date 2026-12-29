@@ -289,5 +289,20 @@
     "updateName": "",
     "video": "26.01"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1XS4y1d7a5",
+      "bvid": "BV1XS4y1d7a5",
+      "title": "【英雄联盟】咖啡甜心 安妮 史诗皮肤 全炫彩正式版",
+      "pic": "http://i2.hdslb.com/bfs/archive/056ec2cc4dab0a1e9c6720e1b690e945125f6826.jpg",
+      "date": "2021-11-14",
+      "lastSync": 1785484815,
+      "skinName": "咖啡甜心 安妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1022",
+      "videoVersion": "待核对"
+    }
+  ]
 }

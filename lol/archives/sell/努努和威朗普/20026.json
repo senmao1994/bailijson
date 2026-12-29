@@ -336,5 +336,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1K34y1k7vM",
+      "bvid": "BV1K34y1k7vM",
+      "title": "【英雄联盟】小蜜蜂 努努和威朗普 T3皮肤/全炫彩 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/49b4360f489198d2e01b1be8f684ac5433f92515.jpg",
+      "date": "2022-02-24",
+      "lastSync": 1784872593,
+      "skinName": "小蜜蜂 努努和威朗普",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "20026",
+      "videoVersion": "待核对"
+    }
+  ]
 }

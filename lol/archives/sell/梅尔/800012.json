@@ -345,5 +345,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1eve868EYM",
+      "category": "skin",
+      "skinName": "魔女 梅尔",
+      "platform": "lol",
+      "lolSkinId": "800012",
+      "videoVersion": "待核对"
+    }
+  ]
 }

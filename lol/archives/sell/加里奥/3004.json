@@ -49,5 +49,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "14.21"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1ygDPYJE64",
+      "bvid": "BV1ygDPYJE64",
+      "title": "【英雄联盟】地狱之门卫士 加里奥 T2传说皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/7137ef0520885d4f735dd1951c2aac4e7ebc685c.jpg",
+      "date": "2024-11-02",
+      "lastSync": 1783658414,
+      "skinName": "地狱之门卫士 加里奥",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "3004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

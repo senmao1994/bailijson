@@ -1,7 +1,25 @@
-﻿{
-    "id":  "viego",
-    "name":  "佛耶戈",
-    "alias":  "Viego",
-    "key":  234,
-    "title":  "破败之王"
+{
+  "id": "viego",
+  "name": "佛耶戈",
+  "alias": "Viego",
+  "key": 234,
+  "title": "破败之王",
+  "pendingVideos": [
+    {
+      "id": "BV14fr6B8EZj",
+      "bvid": "BV14fr6B8EZj",
+      "title": "【英雄联盟】 破败之王 佛耶戈 初始皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/42a10c574b110042ee092b25645c6c7f8eebd348.jpg",
+      "date": "2026-01-16",
+      "lastSync": 1784860103,
+      "skinName": "破败之王",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "234000"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

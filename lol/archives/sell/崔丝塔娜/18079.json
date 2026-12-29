@@ -282,5 +282,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1Fvbx6jEpZ",
+      "category": "skin",
+      "skinName": "殿堂传奇 崔丝塔娜",
+      "platform": "lol",
+      "lolSkinId": "18079",
+      "videoVersion": "待核对"
+    }
+  ]
 }

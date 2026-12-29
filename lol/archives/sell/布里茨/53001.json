@@ -46,5 +46,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1C53J69EMT",
+      "bvid": "BV1C53J69EMT",
+      "title": "【英雄联盟】铁锈斑斑 布里茨 普通皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/1179ece718d52125cc48458fa48efb7c32aee5b5.jpg",
+      "date": "2026-07-26",
+      "lastSync": 1785114895,
+      "skinName": "铁锈斑斑 布里茨",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "53001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

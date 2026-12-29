@@ -230,5 +230,20 @@
     "updateName": "",
     "video": "26.13"
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV13mwxe9E91",
+      "bvid": "BV13mwxe9E91",
+      "title": "【英雄联盟】剪纸仙灵 烬 年限·传说皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/c3dc557ea93c57f7b42fe36fa11ddf8eb5d7ae99.jpg",
+      "date": "2025-01-21",
+      "lastSync": 1783695235,
+      "skinName": "剪纸仙灵 烬",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "202047",
+      "videoVersion": "待核对"
+    }
+  ]
 }

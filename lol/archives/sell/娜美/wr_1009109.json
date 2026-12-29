@@ -51,5 +51,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1KzmcBaEqq",
+      "bvid": "BV1KzmcBaEqq",
+      "title": "【英雄联盟手游】幻灵特战闪鳞 娜美 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/203fbf75c77cc607553c05e12904bde3b4cb0cf2.jpg",
+      "date": "2025-12-07",
+      "lastSync": 1784860526,
+      "skinName": "幻灵特战闪鳞",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1009109",
+      "videoVersion": "待核对"
+    }
+  ]
 }

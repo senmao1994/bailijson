@@ -350,5 +350,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1D96sB9ECi",
+      "bvid": "BV1D96sB9ECi",
+      "title": "【英雄联盟】踏雪寻梅 亚索 史诗·马年年限皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/87f174a2d39f7d7fcf7362483d58120d8ed8c5cf.jpg",
+      "date": "2026-02-01",
+      "lastSync": 1784855670,
+      "skinName": "踏雪寻梅 亚索",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "157088",
+      "videoVersion": "待核对"
+    }
+  ]
 }

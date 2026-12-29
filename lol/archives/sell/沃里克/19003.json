@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "14.23"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1wL6KYbEgt",
+      "bvid": "BV1wL6KYbEgt",
+      "title": "【英雄联盟】狼外婆 沃里克 正式版展示 狼人",
+      "pic": "http://i1.hdslb.com/bfs/archive/202f180559be75257e0ec5a905811445316f9c81.jpg",
+      "date": "2024-12-02",
+      "lastSync": 1784858521,
+      "skinName": "狼外婆 沃里克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "19003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

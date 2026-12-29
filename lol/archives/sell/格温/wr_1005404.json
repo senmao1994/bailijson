@@ -58,5 +58,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1v321BvEqa",
+      "bvid": "BV1v321BvEqa",
+      "title": "【英雄联盟手游】水晶玫瑰 格温 限定·史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/34bcb24d65083be95eee147025a62010d6a3526e.jpg",
+      "date": "2025-12-08",
+      "lastSync": 1784859311,
+      "skinName": "水晶玫瑰",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1005404",
+      "videoVersion": "待核对"
+    }
+  ]
 }

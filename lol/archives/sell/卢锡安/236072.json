@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1H1SeBWEVk",
+      "bvid": "BV1H1SeBWEVk",
+      "title": "【英雄联盟】沉溺暗影 卢锡安 神话幻想皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/a6d10be1c6b5c85fa2d2454d037b2a91331a31a2.jpg",
+      "date": "2025-12-03",
+      "lastSync": 1784860678,
+      "skinName": "沉溺暗影 卢锡安",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "236072",
+      "videoVersion": "待核对"
+    }
+  ]
 }

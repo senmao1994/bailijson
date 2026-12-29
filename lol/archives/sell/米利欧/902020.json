@@ -399,5 +399,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1AWSvBtExF",
+      "bvid": "BV1AWSvBtExF",
+      "title": "【英雄联盟】冬境仙灵 米利欧 冰雪节史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/1a54c76a012e0dc4e70ebd70c3317e718be96035.jpg",
+      "date": "2025-11-30",
+      "lastSync": 1784860699,
+      "skinName": "冬境仙灵 米利欧",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "902020",
+      "videoVersion": "待核对"
+    }
+  ]
 }

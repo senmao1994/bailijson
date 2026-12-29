@@ -51,5 +51,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1yxKB6hEFd",
+      "bvid": "BV1yxKB6hEFd",
+      "title": "【英雄联盟手游】水晶玫瑰 阿狸 限定·传说皮肤 视觉更新2026正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/eea7362aee8bc8a5d7657f76fa18d68269810e08.jpg",
+      "date": "2026-07-19",
+      "lastSync": 1784476469,
+      "skinName": "水晶玫瑰",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1003814",
+      "videoVersion": "待核对"
+    }
+  ]
 }

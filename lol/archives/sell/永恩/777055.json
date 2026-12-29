@@ -228,5 +228,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "25.04"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV18u4m1M7jC",
+      "bvid": "BV18u4m1M7jC",
+      "title": "【英雄联盟】西部魔影 永恩 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/6e1e916049467ac12b1c7bbe0983ab22e7c231da.jpg",
+      "date": "2024-03-19",
+      "lastSync": 1784859722,
+      "skinName": "西部魔影 永恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "777055",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -46,5 +46,20 @@
     "activityTitle": "觉醒之路",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV18i2JBpESk",
+      "bvid": "BV18i2JBpESk",
+      "title": "【英雄联盟手游】狂潮·逆焰 金克丝 觉醒·神话皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/be56884f23f49272a5791e9471f1e4aec22ef70c.jpg",
+      "date": "2025-12-06",
+      "lastSync": 1784860651,
+      "skinName": "狂潮·逆焰",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1001819",
+      "videoVersion": "待核对"
+    }
+  ]
 }

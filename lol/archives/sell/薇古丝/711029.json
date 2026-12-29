@@ -399,5 +399,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1UsXDBXEWw",
+      "bvid": "BV1UsXDBXEWw",
+      "title": "【英雄联盟】惊悚派对 薇古丝 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/23bdde9ef2d773461b84026f5624a382787b863f.jpg",
+      "date": "2026-03-29",
+      "lastSync": 1784858314,
+      "skinName": "惊悚派对 薇古丝",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "711029",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -49,5 +49,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1usEwzSEeR",
+      "bvid": "BV1usEwzSEeR",
+      "title": "【英雄联盟手游】斗魂无双 瑞兹 史诗皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/19af0732b39f0ea9a990475bf5f53fee69fcad2b.jpg",
+      "date": "2025-05-14",
+      "lastSync": 1783786788,
+      "skinName": "斗魂无双",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1013705",
+      "videoVersion": "待核对"
+    }
+  ]
 }

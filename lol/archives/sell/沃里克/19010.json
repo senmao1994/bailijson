@@ -268,5 +268,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "14.22"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1M44y1Z7B7",
+      "bvid": "BV1M44y1Z7B7",
+      "title": "【英雄联盟】南天之怒 沃里克 狗年年限皮肤全炫彩 正式版展示 狼人",
+      "pic": "http://i2.hdslb.com/bfs/archive/88be2f9ef4194ef9e3dabbe7d117c343b91ea96d.jpg",
+      "date": "2022-12-14",
+      "lastSync": 1784858521,
+      "skinName": "南天之怒 沃里克 ",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "19010",
+      "videoVersion": "待核对"
+    }
+  ]
 }

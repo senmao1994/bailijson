@@ -50,5 +50,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1oTZBB5Eze",
+      "bvid": "BV1oTZBB5Eze",
+      "title": "【英雄联盟】逆转裁判 崔斯特 普通皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/676545a2b72ea07e317573175b41fb25a7322176.jpg",
+      "date": "2026-02-20",
+      "lastSync": 1783704165,
+      "skinName": "逆转裁判 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4008",
+      "videoVersion": "待核对"
+    }
+  ]
 }

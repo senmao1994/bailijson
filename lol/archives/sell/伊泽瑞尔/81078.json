@@ -346,5 +346,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1KWHx6uEbR",
+      "category": "skin",
+      "skinName": "心之钢 我行我路 伊泽瑞尔",
+      "platform": "lol",
+      "lolSkinId": "81078",
+      "videoVersion": "待核对"
+    }
+  ]
 }

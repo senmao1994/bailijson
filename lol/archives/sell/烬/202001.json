@@ -287,5 +287,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1k9jz64ES3",
+      "bvid": "BV1k9jz64ES3",
+      "title": "【英雄联盟】西部牛仔 烬 伴生·史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/d8cccda4b61a0d0c203b6e2cd5da9230c4a73831.jpg",
+      "date": "2026-06-20",
+      "lastSync": 1783695235,
+      "skinName": "西部牛仔 烬",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "202001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

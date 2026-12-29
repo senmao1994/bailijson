@@ -159,5 +159,17 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1yhStzbE7w",
+      "category": "skin",
+      "skinName": "胜利枪神 格雷福斯",
+      "platform": "lol",
+      "lolSkinId": "104014",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

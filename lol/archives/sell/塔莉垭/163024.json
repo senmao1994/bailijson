@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1qhiqBWEYq",
+      "bvid": "BV1qhiqBWEYq",
+      "title": "【英雄联盟】杜朗传人 塔莉垭 通行证史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/30f4fa99503fd226bd8df628876a5ff95861a06f.jpg",
+      "date": "2026-01-03",
+      "lastSync": 1784860189,
+      "skinName": "杜朗传人 塔莉垭",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "163024",
+      "videoVersion": "待核对"
+    }
+  ]
 }

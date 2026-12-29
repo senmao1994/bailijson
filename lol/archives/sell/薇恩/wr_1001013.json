@@ -56,5 +56,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1bVRwB9Eg6",
+      "bvid": "BV1bVRwB9Eg6",
+      "title": "【英雄联盟手游】至臻 锐利墨痕 薇恩 神话皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/268c36ffe60d63ea0dbb815a1223b79431049493.jpg",
+      "date": "2026-05-03",
+      "lastSync": 1783702633,
+      "skinName": "至臻 锐利墨痕",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1001013",
+      "videoVersion": "待核对"
+    }
+  ]
 }

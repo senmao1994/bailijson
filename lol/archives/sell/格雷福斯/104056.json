@@ -47,5 +47,17 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV11tStzhE1E",
+      "category": "skin",
+      "skinName": "永恒 胜利枪神 格雷福斯",
+      "platform": "lol",
+      "lolSkinId": "104056",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

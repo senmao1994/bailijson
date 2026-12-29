@@ -196,5 +196,15 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.06"
-  }
+  },
+  "videos": [
+    {
+      "bvid": "BV18fPXztEbJ",
+      "category": "skin",
+      "skinName": "黑潮 弗拉基米尔",
+      "platform": "lol",
+      "lolSkinId": "8008",
+      "videoVersion": "待核对"
+    }
+  ]
 }

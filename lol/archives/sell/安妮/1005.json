@@ -39,5 +39,20 @@
     "priceEndDay": "商城已下架",
     "description": ""
   },
-  "chromas": []
+  "chromas": [],
+  "videos": [
+    {
+      "id": "BV1j3qYB1Eqj",
+      "bvid": "BV1j3qYB1Eqj",
+      "title": "【英雄联盟】冰霜烈焰 安妮 特效皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/4ef81fdf2ee11adc3699d2c0eda2d87dfdb22069.jpg",
+      "date": "2025-12-16",
+      "lastSync": 1785484815,
+      "skinName": "冰霜烈焰 安妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "1005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -317,5 +317,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.06"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV17k4y1G7BM",
+      "bvid": "BV17k4y1G7BM",
+      "title": "【英雄联盟】斗魂觉醒 纳亚菲利 史诗·伴生皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/726d02ac539204e4169dd6391df40edaa30d86d3.jpg",
+      "date": "2023-07-21",
+      "lastSync": 1784858498,
+      "skinName": "斗魂觉醒 纳亚菲利",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "950001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

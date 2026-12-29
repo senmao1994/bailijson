@@ -95,5 +95,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1fQKA6dEuP",
+      "bvid": "BV1fQKA6dEuP",
+      "title": "【英雄联盟手游】幻梦甜心 阿狸 宝典限定·史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/0985c315950c1026ce6a6405d34ccebb3b63531d.jpg",
+      "date": "2026-07-18",
+      "lastSync": 1784392060,
+      "skinName": "幻梦甜心",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1003811",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -318,5 +318,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV17f8dzLEbX",
+      "bvid": "BV17f8dzLEbX",
+      "title": "【英雄联盟】莲华温泉 阿狸 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/a85d27aa5d2d7d6c734568323fdcdffb04116b7f.jpg",
+      "date": "2025-07-29",
+      "lastSync": 1784392060,
+      "skinName": "莲华温泉 阿狸",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "103088",
+      "videoVersion": "待核对"
+    }
+  ]
 }

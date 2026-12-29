@@ -51,5 +51,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1UWiwB3EBv",
+      "bvid": "BV1UWiwB3EBv",
+      "title": "【英雄联盟手游】斗魂无双 孙悟空 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/d06788e6d5bc3932d25f12f5e023d95e41573a1b.jpg",
+      "date": "2026-01-02",
+      "lastSync": 1784860343,
+      "skinName": "斗魂无双",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1000911",
+      "videoVersion": "待核对"
+    }
+  ]
 }

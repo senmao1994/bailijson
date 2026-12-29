@@ -397,5 +397,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1PB6JB8EmV",
+      "bvid": "BV1PB6JB8EmV",
+      "title": "【英雄联盟】踏雪寻梅 卡特琳娜 史诗·马年年限皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/6485c98216f104f8b502a768d06db360095b2205.jpg",
+      "date": "2026-02-01",
+      "lastSync": 1784859772,
+      "skinName": "踏雪寻梅 卡特琳娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "55070",
+      "videoVersion": "待核对"
+    }
+  ]
 }

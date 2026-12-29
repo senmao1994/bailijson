@@ -228,5 +228,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1264y1t7zn",
+      "bvid": "BV1264y1t7zn",
+      "title": "【英雄联盟】光明哨兵 薇恩 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/ba696168449545e4bd8add27893aaca689dfd3e0.jpg",
+      "date": "2021-06-23",
+      "lastSync": 1783702633,
+      "skinName": "光明哨兵 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "67025",
+      "videoVersion": "待核对"
+    }
+  ]
 }

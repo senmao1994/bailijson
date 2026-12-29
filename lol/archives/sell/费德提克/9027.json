@@ -317,5 +317,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.08"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1oB4y1s7rP",
+      "bvid": "BV1oB4y1s7rP",
+      "title": "【英雄联盟】星之吞噬者 费德提克 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/f07de2a73700ee12556e8f11e41e187f1e75934d.jpg",
+      "date": "2022-06-26",
+      "lastSync": 1783779464,
+      "skinName": "星之吞噬者 费德提克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "9027",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1AddfBLEem",
+      "bvid": "BV1AddfBLEem",
+      "title": "【英雄联盟】侍魂 易 普通皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/1acb3e3e469fb740162f086db0b77a1981ae81ba.jpg",
+      "date": "2026-04-19",
+      "lastSync": 1784601921,
+      "skinName": "侍魂 易",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "11004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

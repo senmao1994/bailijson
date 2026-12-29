@@ -394,5 +394,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1By6BBMEWw",
+      "bvid": "BV1By6BBMEWw",
+      "title": "【英雄联盟】踏雪寻梅 卡蜜尔 史诗·马年年限皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/c9c4488d20140905ea6f0e41df1e8f60b38248fa.jpg",
+      "date": "2026-01-31",
+      "lastSync": 1784859827,
+      "skinName": "踏雪寻梅 卡蜜尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "164044",
+      "videoVersion": "待核对"
+    }
+  ]
 }

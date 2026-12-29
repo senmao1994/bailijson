@@ -58,5 +58,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Tx4y147mY",
+      "bvid": "BV1Tx4y147mY",
+      "title": "【英雄联盟手游】至臻 水晶玫瑰 格温 神话皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/b57632c166b015060c24d98308c6bdd76d971abe.jpg",
+      "date": "2024-08-08",
+      "lastSync": 1784859311,
+      "skinName": "至臻 水晶玫瑰",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1005405",
+      "videoVersion": "待核对"
+    }
+  ]
 }

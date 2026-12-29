@@ -374,5 +374,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1WM4y1M7Ks",
+      "bvid": "BV1WM4y1M7Ks",
+      "title": "【英雄联盟】破败军团 厄运小姐·莎拉 T3皮肤 全炫彩正式版展示 女枪",
+      "pic": "http://i0.hdslb.com/bfs/archive/a8a94e194d5e6d48216c6afdcc836e83af6c6731.jpg",
+      "date": "2021-07-09",
+      "lastSync": 1784215775,
+      "skinName": "破败军团 厄运小姐",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "21021",
+      "videoVersion": "待核对"
+    }
+  ]
 }

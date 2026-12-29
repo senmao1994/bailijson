@@ -399,5 +399,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV18HxszvEjN",
+      "bvid": "BV18HxszvEjN",
+      "title": "【英雄联盟】绝命花妖 索拉卡 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/225201756067aaf2f059e76f50c9f773bce810e1.jpg",
+      "date": "2025-10-04",
+      "lastSync": 1784872553,
+      "skinName": "绝命花妖 索拉卡",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "16053",
+      "videoVersion": "待核对"
+    }
+  ]
 }

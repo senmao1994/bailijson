@@ -1,7 +1,25 @@
-﻿{
-    "id":  "shyvana",
-    "name":  "希瓦娜",
-    "alias":  "Shyvana",
-    "key":  102,
-    "title":  "龙血武姬"
+{
+  "id": "shyvana",
+  "name": "希瓦娜",
+  "alias": "Shyvana",
+  "key": 102,
+  "title": "龙血武姬",
+  "pendingVideos": [
+    {
+      "id": "BV1FvwSz8EC2",
+      "bvid": "BV1FvwSz8EC2",
+      "title": "【英雄联盟】龙血武姬 希瓦娜 玩法视觉更新2026 英雄档案展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/37b4f104a7ec4d813911378200be41f1ec0d2df0.jpg",
+      "date": "2026-03-17",
+      "lastSync": 1784858546,
+      "skinName": "龙血武姬",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "102000"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -59,5 +59,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV12qveBZEWQ",
+      "bvid": "BV12qveBZEWQ",
+      "title": "【英雄联盟手游】天神下凡 亚托克斯 神话皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/0bf3b24d3a5b57214d0bc1a422bade563043fead.jpg",
+      "date": "2025-12-30",
+      "lastSync": 1784858444,
+      "skinName": "天神下凡",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1000212",
+      "videoVersion": "待核对"
+    }
+  ]
 }

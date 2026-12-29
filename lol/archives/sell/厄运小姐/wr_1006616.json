@@ -104,5 +104,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1xLkyBuEL2",
+      "bvid": "BV1xLkyBuEL2",
+      "title": "【英雄联盟手游】深海奇域 莎拉·厄运小姐 传说限定皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/0f663f3c63a2f64ede9c4346e0f2039e161ed30f.jpg",
+      "date": "2025-11-11",
+      "lastSync": 1784215775,
+      "skinName": "深海奇域",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1006616",
+      "videoVersion": "待核对"
+    }
+  ]
 }

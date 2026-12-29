@@ -535,5 +535,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.12"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1h2421w7cT",
+      "bvid": "BV1h2421w7cT",
+      "title": "【英雄联盟】天龙之子 伊泽瑞尔 T3皮肤全炫彩 正式版展示 EZ",
+      "pic": "http://i1.hdslb.com/bfs/archive/60b4f316fad500476b756343f4e767d775943650.jpg",
+      "date": "2024-02-04",
+      "lastSync": 1784858420,
+      "skinName": "天龙之子 伊泽瑞尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "81044",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -78,5 +78,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.09"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Kh411c7j4",
+      "bvid": "BV1Kh411c7j4",
+      "title": "【英雄联盟】FPX 薇恩 S9冠军皮肤&涅槃炫彩 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/32015e385c27a20875899008b88a4e1fa9121aff.jpg",
+      "date": "2023-05-27",
+      "lastSync": 1783702633,
+      "skinName": "FPX 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "67015",
+      "videoVersion": "待核对"
+    }
+  ]
 }

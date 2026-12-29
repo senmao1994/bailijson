@@ -52,5 +52,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1i6Agz2EsJ",
+      "bvid": "BV1i6Agz2EsJ",
+      "title": "【英雄联盟手游】臻藏 暗星尊 烬 神话皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/46e89d1d7d1d55f54d615ff10a7ad2be37748d73.jpg",
+      "date": "2026-03-22",
+      "lastSync": 1783695235,
+      "skinName": "臻藏 暗星尊",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1002212",
+      "videoVersion": "待核对"
+    }
+  ]
 }

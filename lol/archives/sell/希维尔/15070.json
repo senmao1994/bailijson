@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.08"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1yV2VYeETq",
+      "bvid": "BV1yV2VYeETq",
+      "title": "【英雄联盟】十五周年纪念 希维尔 神话皮肤 正式版展示 轮子妈",
+      "pic": "http://i0.hdslb.com/bfs/archive/698828aee60e28e5a6e89555f09664d831ac5f21.jpg",
+      "date": "2024-10-10",
+      "lastSync": 1784858143,
+      "skinName": "十五周年纪念 希维尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "15070",
+      "videoVersion": "待核对"
+    }
+  ]
 }

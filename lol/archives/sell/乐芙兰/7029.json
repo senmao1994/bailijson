@@ -179,5 +179,20 @@
     "updateChinese": "视觉更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV14sZqYeE4D",
+      "bvid": "BV14sZqYeE4D",
+      "title": "【英雄联盟】冠军蔷薇 乐芙兰 史诗皮肤 视觉更新2025 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/59c2b7b1af8996ec016acb1daf566eccdc1cb253.jpg",
+      "date": "2025-03-30",
+      "lastSync": 1783687367,
+      "skinName": "冠军蔷薇 乐芙兰",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "7029",
+      "videoVersion": "待核对"
+    }
+  ]
 }

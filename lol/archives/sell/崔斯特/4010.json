@@ -50,5 +50,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1bcZqBhEh9",
+      "bvid": "BV1bcZqBhEh9",
+      "title": "【英雄联盟】腥红之月 崔斯特 史诗皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/1177a3b8761a60b42db767bb60e3d53165737ab7.jpg",
+      "date": "2026-02-19",
+      "lastSync": 1783704165,
+      "skinName": "腥红之月 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4010",
+      "videoVersion": "待核对"
+    }
+  ]
 }

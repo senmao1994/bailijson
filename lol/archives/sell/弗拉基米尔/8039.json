@@ -287,5 +287,15 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "bvid": "BV1ao4y1r7N9",
+      "category": "skin",
+      "skinName": "绝息圣堂 弗拉基米尔",
+      "platform": "lol",
+      "lolSkinId": "8039",
+      "videoVersion": "待核对"
+    }
+  ]
 }

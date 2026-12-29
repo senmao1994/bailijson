@@ -87,5 +87,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1iuHE6vEy6",
+      "category": "skin",
+      "skinName": "至臻 心之钢 我行我路 瑟提",
+      "platform": "lol",
+      "lolSkinId": "875076",
+      "videoVersion": "待核对"
+    }
+  ]
 }

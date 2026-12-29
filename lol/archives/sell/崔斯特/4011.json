@@ -81,5 +81,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1PWZaBgENP",
+      "bvid": "BV1PWZaBgENP",
+      "title": "【英雄联盟】未来战士 崔斯特 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/6e58de905c5c8f60bebd706cd9653e8e06a56798.jpg",
+      "date": "2026-02-19",
+      "lastSync": 1783704165,
+      "skinName": "未来战士 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -311,5 +311,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1y7kYBMEHS",
+      "bvid": "BV1y7kYBMEHS",
+      "title": "【英雄联盟】神盾机甲 加里奥 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/41fa12973f5c1ccf5bb515a5e49c3dd7326055bf.jpg",
+      "date": "2026-01-19",
+      "lastSync": 1783658414,
+      "skinName": "神盾机甲 加里奥",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "3040",
+      "videoVersion": "待核对"
+    }
+  ]
 }

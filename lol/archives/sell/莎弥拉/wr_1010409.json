@@ -51,5 +51,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1GXVJ61Edk",
+      "bvid": "BV1GXVJ61Edk",
+      "title": "【英雄联盟手游】灰烬骑士 莎弥拉 神话皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/04765d4b0ded729e08b9f639abff93a27e2fad6d.jpg",
+      "date": "2026-05-31",
+      "lastSync": 1784857003,
+      "skinName": "灰烬骑士",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1010409",
+      "videoVersion": "待核对"
+    }
+  ]
 }

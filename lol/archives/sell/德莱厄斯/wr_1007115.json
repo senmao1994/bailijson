@@ -56,5 +56,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1ixJ56nE2b",
+      "bvid": "BV1ixJ56nE2b",
+      "title": "【英雄联盟手游】湖人神话 德莱厄斯 NBA联动·臻宝皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/de623fd04f112774d52bc3b74249387f4d24a0dc.jpg",
+      "date": "2026-06-12",
+      "lastSync": 1784856874,
+      "skinName": "湖人神话",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1007115",
+      "videoVersion": "待核对"
+    }
+  ]
 }

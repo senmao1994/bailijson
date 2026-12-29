@@ -319,5 +319,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.11"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1CM4y1u7Yo",
+      "bvid": "BV1CM4y1u7Yo",
+      "title": "【英雄联盟】光明哨兵 黛安娜 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/e0c79932856f19291e8ee0af9a6f8fb42d888f46.jpg",
+      "date": "2021-06-25",
+      "lastSync": 1783687407,
+      "skinName": "光明哨兵 黛安娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "131027",
+      "videoVersion": "待核对"
+    }
+  ]
 }

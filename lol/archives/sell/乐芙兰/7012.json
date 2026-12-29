@@ -310,5 +310,20 @@
     "updateChinese": "视觉更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1BTZrYaEXj",
+      "bvid": "BV1BTZrYaEXj",
+      "title": "【英雄联盟】源代码 乐芙兰 史诗皮肤 视觉更新2025 全炫彩正式版展示 妖姬",
+      "pic": "http://i2.hdslb.com/bfs/archive/9598fe8ab8c089ab564342bf52a42c63a2f092df.jpg",
+      "date": "2025-03-30",
+      "lastSync": 1783687367,
+      "skinName": "源代码 乐芙兰",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "7012",
+      "videoVersion": "待核对"
+    }
+  ]
 }

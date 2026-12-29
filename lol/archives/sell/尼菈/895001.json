@@ -317,5 +317,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "25.13"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1CB4y1p7ku",
+      "bvid": "BV1CB4y1p7ku",
+      "title": "【英雄联盟】星之守护者 尼菈 伴生皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/ec037216796a259c02e0bc1e4b97e7d173d998be.jpg",
+      "date": "2022-06-26",
+      "lastSync": 1784858637,
+      "skinName": "星之守护者 尼菈",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "895001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

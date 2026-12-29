@@ -398,5 +398,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1mQDDB7Eb5",
+      "bvid": "BV1mQDDB7Eb5",
+      "title": "【英雄联盟】源计划：幽灵 希维尔 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/ee2b731abf70d816451973dcca0ca9ec7561ba42.jpg",
+      "date": "2026-04-12",
+      "lastSync": 1784858143,
+      "skinName": "源计划：幽灵 希维尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "15072",
+      "videoVersion": "待核对"
+    }
+  ]
 }

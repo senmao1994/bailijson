@@ -346,5 +346,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Eq4y1k7Vy",
+      "bvid": "BV1Eq4y1k7Vy",
+      "title": "【英雄联盟】咖啡甜心 格温 T3皮肤/全炫彩 特效＆3D展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/b0e7a6ba3024f2ba3c1fc567ac9ab5195b66b7b7.jpg",
+      "date": "2021-11-09",
+      "lastSync": 1784859311,
+      "skinName": "咖啡甜心 格温",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "887011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

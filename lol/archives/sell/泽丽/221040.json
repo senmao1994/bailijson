@@ -311,5 +311,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1jLS1BCEG5",
+      "bvid": "BV1jLS1BCEG5",
+      "title": "【英雄联盟】冬境仙灵 泽丽 冰雪节传说皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/786b9b3632e4fb7d16bb37f16ea8e2bf1e20b5cf.jpg",
+      "date": "2025-12-01",
+      "lastSync": 1784860554,
+      "skinName": "冬境仙灵 泽丽",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "221040",
+      "videoVersion": "待核对"
+    }
+  ]
 }

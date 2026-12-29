@@ -178,5 +178,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "26.08"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1zRSfBWE3P",
+      "bvid": "BV1zRSfBWE3P",
+      "title": "【英雄联盟】惊悚派对 费德提克 传说·限定皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/1c5cbb3225523f07a63cebae91cf4491d6e7635d.jpg",
+      "date": "2026-04-06",
+      "lastSync": 1783779464,
+      "skinName": "惊悚派对 费德提克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "9006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -85,5 +85,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1Bz3z6uEQd",
+      "category": "skin",
+      "skinName": "至臻 熔岩大厅 维迦",
+      "platform": "lol",
+      "lolSkinId": "45067",
+      "videoVersion": "待核对"
+    }
+  ]
 }

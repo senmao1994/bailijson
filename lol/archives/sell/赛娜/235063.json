@@ -398,5 +398,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1T3AretE1S",
+      "bvid": "BV1T3AretE1S",
+      "title": "【英雄联盟】正义假面 赛娜 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/b935a3f2ed0f4aea9b293d9059a9e1a3dd51043a.jpg",
+      "date": "2025-02-19",
+      "lastSync": 1784858218,
+      "skinName": "正义假面 赛娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "235063",
+      "videoVersion": "待核对"
+    }
+  ]
 }

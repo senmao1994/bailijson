@@ -286,5 +286,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1C3GZ6PE6i",
+      "bvid": "BV1C3GZ6PE6i",
+      "title": "【英雄联盟】利刃充饥面包师傅 艾瑞莉娅 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/909db2091f2c248c0852d5bf16f386069e0cddd7.jpg",
+      "date": "2026-05-25",
+      "lastSync": 1784857072,
+      "skinName": "利刃充饥面包师傅 艾瑞莉娅",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "39063",
+      "videoVersion": "待核对"
+    }
+  ]
 }

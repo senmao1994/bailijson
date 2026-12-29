@@ -489,5 +489,33 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.02"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1ah411L7UP",
+      "bvid": "BV1ah411L7UP",
+      "title": "【英雄联盟】墨之影武者 永恩 史诗皮肤 炫彩2023 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/d2f80f7aa8959a7ba6da5f7c739c299ca9eb6968.jpg",
+      "date": "2023-05-03",
+      "lastSync": 1784859722,
+      "skinName": "墨之影武者 永恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "777035",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1rBkEBtEu4",
+      "bvid": "BV1rBkEBtEu4",
+      "title": "【英雄联盟】墨之影武者 永恩 至强 圣堂炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/572ac9bbb60a67fc3100c04c77c857b9d8bb8fb3.jpg",
+      "date": "2026-01-20",
+      "lastSync": 1784859722,
+      "skinName": "墨之影武者 永恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "777035",
+      "videoVersion": "待核对"
+    }
+  ]
 }

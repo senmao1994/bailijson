@@ -287,5 +287,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1QCnPzwEcr",
+      "bvid": "BV1QCnPzwEcr",
+      "title": "【英雄联盟】节制之塔 基兰 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/59a0e3475239b99a02c8f7328e89d9545c9ac711.jpg",
+      "date": "2025-09-22",
+      "lastSync": 1784856965,
+      "skinName": "节制之塔 基兰",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "26024",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -290,5 +290,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1KbnAzXEsJ",
+      "bvid": "BV1KbnAzXEsJ",
+      "title": "【英雄联盟】慧理之贤 阿萝拉 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/47a0b11011ce00e78278f42c467b8087a218b4d3.jpg",
+      "date": "2025-09-23",
+      "lastSync": 1785114989,
+      "skinName": "慧理之贤 阿萝拉",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "893011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

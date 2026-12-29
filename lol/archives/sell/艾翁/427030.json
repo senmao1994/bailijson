@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1a8G2zaETs",
+      "bvid": "BV1a8G2zaETs",
+      "title": "【英雄联盟】灵魂莲华 艾翁 通行证奖励皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/d2a96f93422f6f7e01416250fdc41f4465d5ec16.jpg",
+      "date": "2025-04-29",
+      "lastSync": 1784857327,
+      "skinName": "灵魂莲华 艾翁",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "427030",
+      "videoVersion": "待核对"
+    }
+  ]
 }

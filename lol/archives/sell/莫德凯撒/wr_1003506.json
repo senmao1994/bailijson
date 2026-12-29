@@ -55,5 +55,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1H7Jj6eESV",
+      "bvid": "BV1H7Jj6eESV",
+      "title": "【英雄联盟手游】凯尔特人传奇 莫德凯撒 NBA联动·传说皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/51900169564af1a6b4812838f03269292bae66e7.jpg",
+      "date": "2026-06-13",
+      "lastSync": 1784856822,
+      "skinName": "凯尔特人传奇",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1003506",
+      "videoVersion": "待核对"
+    }
+  ]
 }

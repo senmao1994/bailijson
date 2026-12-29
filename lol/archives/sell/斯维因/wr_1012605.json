@@ -54,5 +54,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1zjApzDEwq",
+      "bvid": "BV1zjApzDEwq",
+      "title": "【英雄联盟手游】黑夜使者 斯维因 史诗皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/63eb042b9f8048837bfcf506b1bd7a796432a2b5.jpg",
+      "date": "2026-03-20",
+      "lastSync": 1783755335,
+      "skinName": "黑夜使者",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1012605",
+      "videoVersion": "待核对"
+    }
+  ]
 }

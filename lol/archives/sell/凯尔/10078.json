@@ -444,5 +444,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1bEKhzAEVv",
+      "bvid": "BV1bEKhzAEVv",
+      "title": "【英雄联盟】灵魂莲华 凯尔 史诗皮肤 全炫彩正式版展示 天使",
+      "pic": "http://i1.hdslb.com/bfs/archive/d7a1908ec92ab8549fd5eabe131f21f4f4a108dd.jpg",
+      "date": "2025-06-23",
+      "lastSync": 1784871917,
+      "skinName": "灵魂莲华 凯尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "10078",
+      "videoVersion": "待核对"
+    }
+  ]
 }

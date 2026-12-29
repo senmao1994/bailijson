@@ -1,7 +1,25 @@
-﻿{
-    "id":  "naafiri",
-    "name":  "纳亚菲利",
-    "alias":  "Naafiri",
-    "key":  950,
-    "title":  "百裂冥犬"
+{
+  "id": "naafiri",
+  "name": "纳亚菲利",
+  "alias": "Naafiri",
+  "key": 950,
+  "title": "百裂冥犬",
+  "pendingVideos": [
+    {
+      "id": "BV1VV4y1t7hq",
+      "bvid": "BV1VV4y1t7hq",
+      "title": "【英雄联盟】百裂冥犬 纳亚菲利 英雄档案 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/32cc3deaa2b7b30f9e4e46b3e9e49fbeac8242ba.jpg",
+      "date": "2023-07-20",
+      "lastSync": 1784858498,
+      "skinName": "百裂冥犬",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "950000"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

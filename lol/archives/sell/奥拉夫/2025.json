@@ -308,5 +308,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.01"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV16p4y1N7QS",
+      "bvid": "BV16p4y1N7QS",
+      "title": "【英雄联盟】光明哨兵 奥拉夫  史诗·慈善皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/020b3f052a4a60d2e73c3453525ff51fba906268.jpg",
+      "date": "2023-09-01",
+      "lastSync": 1783702886,
+      "skinName": "光明哨兵 奥拉夫",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "2025",
+      "videoVersion": "待核对"
+    }
+  ]
 }

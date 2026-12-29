@@ -48,5 +48,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1FWyXzCETt",
+      "category": "skin",
+      "skinName": "海克斯科技 魔腾",
+      "platform": "lol",
+      "lolSkinId": "56016",
+      "videoVersion": "待核对"
+    }
+  ]
 }

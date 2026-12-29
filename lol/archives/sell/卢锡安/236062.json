@@ -458,5 +458,22 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1miAYeMESy",
+      "bvid": "BV1miAYeMESy",
+      "title": "【英雄联盟】正义假面 卢锡安 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/2a0629b3983293b6ef77bb3ff6a7f3edf2a7e10a.jpg",
+      "date": "2025-02-19",
+      "lastSync": 1784860678,
+      "skinName": "正义假面 卢锡安",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "236062",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

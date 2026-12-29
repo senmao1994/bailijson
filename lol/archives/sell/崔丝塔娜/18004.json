@@ -47,5 +47,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1C7hR6MEcF",
+      "category": "skin",
+      "skinName": "游击队员 崔丝塔娜",
+      "platform": "lol",
+      "lolSkinId": "18004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

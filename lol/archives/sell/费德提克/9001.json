@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "26.08"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1JTD7BgE2G",
+      "bvid": "BV1JTD7BgE2G",
+      "title": "【英雄联盟】幽魂 费德提克 特效皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/db850a306a3772a439048169f9d37fca885dbe0e.jpg",
+      "date": "2026-04-08",
+      "lastSync": 1783779464,
+      "skinName": "幽魂 费德提克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "9001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

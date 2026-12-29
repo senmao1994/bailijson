@@ -47,5 +47,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1fCh96hE6S",
+      "category": "skin",
+      "skinName": "烈焰雄心 崔丝塔娜",
+      "platform": "lol",
+      "lolSkinId": "18003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

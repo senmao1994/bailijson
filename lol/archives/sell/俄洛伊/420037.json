@@ -398,5 +398,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1ozGn6JEud",
+      "bvid": "BV1ozGn6JEud",
+      "title": "【英雄联盟】慢炖海鲜意面掌锅人 俄洛伊 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/83d8f576691c560615ec3bba9572d0a55db4caa0.jpg",
+      "date": "2026-05-25",
+      "lastSync": 1784857285,
+      "skinName": "慢炖海鲜意面掌锅人 俄洛伊",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "420037",
+      "videoVersion": "待核对"
+    }
+  ]
 }

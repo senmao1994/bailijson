@@ -136,5 +136,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1FfdoBvEzH",
+      "bvid": "BV1FfdoBvEzH",
+      "title": "【英雄联盟】铁血剑豪 易 特效皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/9e1ac654cf06161953bbee752eb1a928ae1988ee.jpg",
+      "date": "2026-04-19",
+      "lastSync": 1784601921,
+      "skinName": "铁血剑豪 易",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "11005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

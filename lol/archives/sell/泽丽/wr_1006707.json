@@ -50,5 +50,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1DgmwBgEzt",
+      "bvid": "BV1DgmwBgEzt",
+      "title": "【英雄联盟手游】幻灵特战迅鼠 泽丽 史诗皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/37274535e95c94d2d0f9f8b85fe70e87692938d1.jpg",
+      "date": "2025-12-07",
+      "lastSync": 1784860554,
+      "skinName": "幻灵特战迅鼠",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1006707",
+      "videoVersion": "待核对"
+    }
+  ]
 }

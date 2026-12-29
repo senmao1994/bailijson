@@ -358,5 +358,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1VsVN6BEKo",
+      "bvid": "BV1VsVN6BEKo",
+      "title": "【英雄联盟】永恒星灵 黛安娜 传说皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/46208bfa28d12b51fffb7fd94f7edb1aa3cd2153.jpg",
+      "date": "2026-05-26",
+      "lastSync": 1783687407,
+      "skinName": "永恒星灵 黛安娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "131076",
+      "videoVersion": "待核对"
+    }
+  ]
 }

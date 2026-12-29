@@ -47,5 +47,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1fhd6BUEVP",
+      "bvid": "BV1fhd6BUEVP",
+      "title": "【英雄联盟手游】无与伦比 易 神话皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/c2ea443ff93391bd341c0100f038b0430225a9d3.jpg",
+      "date": "2026-04-20",
+      "lastSync": 1784601921,
+      "skinName": "无与伦比",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1007010",
+      "videoVersion": "待核对"
+    }
+  ]
 }

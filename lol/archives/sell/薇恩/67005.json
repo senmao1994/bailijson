@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1wM9QB7EVi",
+      "bvid": "BV1wM9QB7EVi",
+      "title": "【英雄联盟】SKT T1 薇恩 S3冠军皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/b9513bbf09241d3d8d0c85ce01dfe66a465dd32e.jpg",
+      "date": "2026-04-29",
+      "lastSync": 1783702633,
+      "skinName": "SKT T1 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "67005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

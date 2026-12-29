@@ -318,5 +318,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1pP411E7Bx",
+      "bvid": "BV1pP411E7Bx",
+      "title": "【英雄联盟】灵魂莲华 索拉卡 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/38a6a4d91e4cd1789b210dff79dda66228180aed.jpg",
+      "date": "2022-09-30",
+      "lastSync": 1784872553,
+      "skinName": "灵魂莲华 索拉卡",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "16027",
+      "videoVersion": "待核对"
+    }
+  ]
 }

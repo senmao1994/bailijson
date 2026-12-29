@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1u2iqBVEzJ",
+      "bvid": "BV1u2iqBVEzJ",
+      "title": "【英雄联盟】禁魔石巨像 科加斯 通行证史诗皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/3d514bdb3806523f6120d3f3647a99dee77f8235.jpg",
+      "date": "2026-01-03",
+      "lastSync": 1784860224,
+      "skinName": "禁魔石巨像 科加斯",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "31041",
+      "videoVersion": "待核对"
+    }
+  ]
 }

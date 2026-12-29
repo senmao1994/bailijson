@@ -80,5 +80,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.02"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1234y1e74f",
+      "bvid": "BV1234y1e74f",
+      "title": "【英雄联盟】EDG Jiejie 佛耶戈 全炫彩 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/5a0ae7943ce8d08dfbee30d57ba7bbc7c414c89a.jpg",
+      "date": "2022-04-27",
+      "lastSync": 1784860103,
+      "skinName": "EDG 佛耶戈",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "234019",
+      "videoVersion": "待核对"
+    }
+  ]
 }

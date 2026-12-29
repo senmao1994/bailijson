@@ -50,5 +50,20 @@
     "updateChinese": "特效更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1trfuBpEai",
+      "bvid": "BV1trfuBpEai",
+      "title": "【英雄联盟】西部牛仔 崔斯特 特效皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/07f1fc09572aa2be944bf477b799671b8c61e7ed.jpg",
+      "date": "2026-02-20",
+      "lastSync": 1783704165,
+      "skinName": "西部牛仔 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

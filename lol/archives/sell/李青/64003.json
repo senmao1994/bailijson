@@ -385,5 +385,46 @@
     "updateChinese": "视觉美术更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Wb42187du",
+      "bvid": "BV1Wb42187du",
+      "title": "【英雄联盟】龙的传人 李青 T3皮肤/全炫彩 ASU2024 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/2198addd218ce14a6e7271d12bd3a5ad23dfd2fe.jpg",
+      "date": "2024-05-04",
+      "lastSync": 1784860369,
+      "skinName": "龙的传人 李青",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "64003",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1mcsteVE7D",
+      "bvid": "BV1mcsteVE7D",
+      "title": "【英雄联盟】龙的传人 李青 惕龙无咎 14.17版本新增炫彩 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/de492be2c66eeaf044f4ea6804747585a3830f71.jpg",
+      "date": "2024-08-27",
+      "lastSync": 1784860369,
+      "skinName": "龙的传人 李青",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "64003",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1Ex2VY4Etn",
+      "bvid": "BV1Ex2VY4Etn",
+      "title": "【英雄联盟】龙的传人 李青 贯斗双龙 臻彩正式版展示 龙瞎",
+      "pic": "http://i1.hdslb.com/bfs/archive/6c388d8a856a4232bb5f5a42c44e96cda682c408.jpg",
+      "date": "2024-10-10",
+      "lastSync": 1784860369,
+      "skinName": "龙的传人 李青",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "64003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

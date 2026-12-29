@@ -45,5 +45,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1ZCj769EjH",
+      "bvid": "BV1ZCj769EjH",
+      "title": "【英雄联盟】SKT T1 烬 S6冠军限定皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/8964a1f9c4db8b65a7ed1c4b76dac8a21eba0ec8.jpg",
+      "date": "2026-06-20",
+      "lastSync": 1783695235,
+      "skinName": "SKT T1 烬",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "202003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

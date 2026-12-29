@@ -321,5 +321,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.04"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Ly4y1G7qA",
+      "bvid": "BV1Ly4y1G7qA",
+      "title": "【英雄联盟】地下都市 梦魇 崔斯特 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/96c9ed7f0f7028b3323514f443ae36ffbd975578.jpg",
+      "date": "2021-08-25",
+      "lastSync": 1783704165,
+      "skinName": "地下都市 梦魇 崔斯特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "4025",
+      "videoVersion": "待核对"
+    }
+  ]
 }

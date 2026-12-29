@@ -138,5 +138,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV11hZzYMEk5",
+      "bvid": "BV11hZzYMEk5",
+      "title": "【英雄联盟】iG 乐芙兰 视觉更新2025 全炫彩 正式版展示 妖姬",
+      "pic": "http://i0.hdslb.com/bfs/archive/6bd4d56da937602f1976ac16fb763b21f09a4f90.jpg",
+      "date": "2025-03-30",
+      "lastSync": 1783687367,
+      "skinName": "iG 乐芙兰",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "7019",
+      "videoVersion": "待核对"
+    }
+  ]
 }

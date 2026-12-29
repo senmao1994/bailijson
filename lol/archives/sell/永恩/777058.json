@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1gF4m1w75W",
+      "bvid": "BV1gF4m1w75W",
+      "title": "【英雄联盟】西部魔影 炽天使 永恩 神话幻想皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/a1d60238484bec2b3fba8b5f6038d35bff22b335.jpg",
+      "date": "2024-03-17",
+      "lastSync": 1784859722,
+      "skinName": "西部魔影 炽天使 永恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "777058",
+      "videoVersion": "待核对"
+    }
+  ]
 }

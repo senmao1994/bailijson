@@ -46,5 +46,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1xyuA6GEAg",
+      "bvid": "BV1xyuA6GEAg",
+      "title": "【英雄联盟】SKT T1 阿利斯塔 S5冠军皮肤展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/3b01290ae385936d2cb9c1e879b24b8958c355a6.jpg",
+      "date": "2026-08-04",
+      "lastSync": 1785923982,
+      "skinName": "SKT T1 阿利斯塔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "12009",
+      "videoVersion": "待核对"
+    }
+  ]
 }

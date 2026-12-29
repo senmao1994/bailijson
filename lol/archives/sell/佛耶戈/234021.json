@@ -282,5 +282,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.02"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV16U4y1z7ki",
+      "bvid": "BV16U4y1z7ki",
+      "title": "【英雄联盟】国王 佛耶戈 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/85549589e2ff156183d9eb84effa629f8cf29738.jpg",
+      "date": "2022-09-06",
+      "lastSync": 1784860103,
+      "skinName": "国王 佛耶戈",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "234021",
+      "videoVersion": "待核对"
+    }
+  ]
 }

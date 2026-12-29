@@ -45,5 +45,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "25.10"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1UEJPzsEMd",
+      "bvid": "BV1UEJPzsEMd",
+      "title": "【英雄联盟】至死不渝 瑞兹 特效皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/84860336895ccd793b617cceac4c0eca979f83ee.jpg",
+      "date": "2025-05-18",
+      "lastSync": 1783786788,
+      "skinName": "至死不渝 瑞兹",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "13006",
+      "videoVersion": "待核对"
+    }
+  ]
 }

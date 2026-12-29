@@ -49,5 +49,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "14.21"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1QdDAYfEMF",
+      "bvid": "BV1QdDAYfEMF",
+      "title": "【英雄联盟】机械迷城 加里奥 普通皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/47dc71292ff81ef3cde8861fe92b08b52f585222.jpg",
+      "date": "2024-11-02",
+      "lastSync": 1783658414,
+      "skinName": "机械迷城 加里奥",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "3002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

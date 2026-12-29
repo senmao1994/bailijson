@@ -287,5 +287,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV17g4y1T73Z",
+      "bvid": "BV17g4y1T73Z",
+      "title": "【英雄联盟】黎明使者 薇恩 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/bc2460301841aa85a196a5ca58e4b9560a2f6afd.jpg",
+      "date": "2023-04-14",
+      "lastSync": 1783702633,
+      "skinName": "黎明使者 薇恩",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "67044",
+      "videoVersion": "待核对"
+    }
+  ]
 }

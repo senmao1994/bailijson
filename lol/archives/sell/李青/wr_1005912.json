@@ -58,5 +58,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1VkvyBKEmK",
+      "bvid": "BV1VkvyBKEmK",
+      "title": "【英雄联盟手游】夜月星回 李青 灵魂莲华臻宝皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/3dfa3cdb72006f0052ca0a87bbda2f8272962205.jpg",
+      "date": "2025-12-29",
+      "lastSync": 1784860369,
+      "skinName": "夜月星回",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1005912",
+      "videoVersion": "待核对"
+    }
+  ]
 }

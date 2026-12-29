@@ -290,5 +290,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Tgs3ewEtE",
+      "bvid": "BV1Tgs3ewEtE",
+      "title": "【英雄联盟】女帝 厄运小姐·莎拉 史诗皮肤 全炫彩正式版展示 女枪",
+      "pic": "http://i2.hdslb.com/bfs/archive/7fa561189101329b9e81b011d87279d4828c0eff.jpg",
+      "date": "2024-08-28",
+      "lastSync": 1784215775,
+      "skinName": "女帝 厄运小姐",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "21060",
+      "videoVersion": "待核对"
+    }
+  ]
 }

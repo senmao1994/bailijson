@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "26.09"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Ys4y1u76t",
+      "bvid": "BV1Ys4y1u76t",
+      "title": "【英雄联盟】大天使长米迦勒 凯尔 2023正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/2ad7b2d31a802b271769fc0165ad253e4030180f.jpg",
+      "date": "2023-05-09",
+      "lastSync": 1784871917,
+      "skinName": "大天使长米迦勒 凯尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "10003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

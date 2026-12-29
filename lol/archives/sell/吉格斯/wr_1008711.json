@@ -62,5 +62,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1pCziBTEeE",
+      "bvid": "BV1pCziBTEeE",
+      "title": "【英雄联盟手游】百沸鲜香 吉格斯 宝典专属皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/0d30675a83e6206cff8c7435f026300029d57b59.jpg",
+      "date": "2026-01-27",
+      "lastSync": 1784859432,
+      "skinName": "百沸鲜香",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1008711",
+      "videoVersion": "待核对"
+    }
+  ]
 }

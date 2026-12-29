@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.12"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1bjJp6bEFD",
+      "bvid": "BV1bjJp6bEFD",
+      "title": "【英雄联盟】瓦尔基里 蕾欧娜 普通皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/89082f64e7ccdbb1fca4b3a004d439b5995f4140.jpg",
+      "date": "2026-06-13",
+      "lastSync": 1783662705,
+      "skinName": "瓦尔基里 蕾欧娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "89001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

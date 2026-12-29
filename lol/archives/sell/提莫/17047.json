@@ -229,5 +229,21 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1sf2LYrExM",
+      "bvid": "BV1sf2LYrExM",
+      "title": "【英雄联盟】 太空律动 律动队长 提莫 传说皮肤 视觉更新2024 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/1bbe3e47d073991d54c81e1f99e3b1c47f92f454.jpg",
+      "author": "白礼白里白",
+      "date": "2024年10月08日 01:10:00",
+      "lastSync": 1785575531,
+      "skinName": "太空律动 “律动队长” 提莫",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "17047",
+      "videoVersion": "待核对"
+    }
+  ]
 }

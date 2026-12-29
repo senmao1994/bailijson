@@ -399,5 +399,20 @@
     "updateChinese": "视觉更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1DMZYYfEzw",
+      "bvid": "BV1DMZYYfEzw",
+      "title": "【英雄联盟】魅惑女巫 乐芙兰 史诗皮肤 视觉更新2025 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/15f322d3037d4c129c55b75e5fc324104ff18895.jpg",
+      "date": "2025-03-29",
+      "lastSync": 1783687367,
+      "skinName": "魅惑女巫 乐芙兰",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "7045",
+      "videoVersion": "待核对"
+    }
+  ]
 }

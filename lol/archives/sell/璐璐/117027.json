@@ -47,5 +47,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1yN411Q7f9",
+      "bvid": "BV1yN411Q7f9",
+      "title": "【英雄联盟】至臻 太空律动 节奏幻师 璐璐 特效＆3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/36e2cd336fc5680566cf3659e087099261f99def.jpg",
+      "date": "2021-03-17",
+      "lastSync": 1784856240,
+      "skinName": "至臻 太空律动 “节奏幻师” 璐璐",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "117027",
+      "videoVersion": "待核对"
+    }
+  ]
 }

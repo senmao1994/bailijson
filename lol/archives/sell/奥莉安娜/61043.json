@@ -47,5 +47,17 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1nSS3zGEar",
+      "category": "skin",
+      "skinName": "永恒 胜利女神 奥莉安娜",
+      "platform": "lol",
+      "lolSkinId": "61043",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

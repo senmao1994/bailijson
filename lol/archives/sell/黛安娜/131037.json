@@ -317,5 +317,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.11"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Qq4y1w7BW",
+      "bvid": "BV1Qq4y1w7BW",
+      "title": "【英雄联盟】烈焰仙子 黛安娜 史诗年限皮肤 全炫彩 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/5a9d1e7a0c1479f608e95ca8de79410fcfc479a2.jpg",
+      "date": "2022-01-10",
+      "lastSync": 1783687407,
+      "skinName": "烈焰仙子 黛安娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "131037",
+      "videoVersion": "待核对"
+    }
+  ]
 }

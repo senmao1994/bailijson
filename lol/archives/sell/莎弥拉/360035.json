@@ -398,5 +398,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1EdksBgEmz",
+      "bvid": "BV1EdksBgEmz",
+      "title": "【英雄联盟】战斗教授 莎弥拉 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/5397bb5602e7a6bcec15933fac95a504a7a60cfd.jpg",
+      "date": "2026-01-18",
+      "lastSync": 1784857003,
+      "skinName": "战斗教授 莎弥拉",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "360035",
+      "videoVersion": "待核对"
+    }
+  ]
 }

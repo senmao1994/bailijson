@@ -6,5 +6,23 @@
     "key": "10022",
     "title": "戏命师",
     "platform": "wr"
-  }
+  },
+  "pendingVideos": [
+    {
+      "id": "BV1gxjH6XEuf",
+      "bvid": "BV1gxjH6XEuf",
+      "title": "【英雄联盟】戏命师 烬 英雄档案 初始皮肤展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/12e166c0c0c4f5ae3bf3336d7433a124c5f2dc7f.jpg",
+      "date": "2026-06-20",
+      "lastSync": 1783695235,
+      "skinName": "戏命师",
+      "category": "skin",
+      "platform": "lol",
+      "reviewReason": "英雄、平台或皮肤编号待核对",
+      "sourceIds": [
+        "202000"
+      ],
+      "videoVersion": "待核对"
+    }
+  ]
 }

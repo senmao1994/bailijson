@@ -345,5 +345,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1NYeh6DEDH",
+      "category": "skin",
+      "skinName": "古神 厄加特",
+      "platform": "lol",
+      "lolSkinId": "6041",
+      "videoVersion": "待核对"
+    }
+  ]
 }

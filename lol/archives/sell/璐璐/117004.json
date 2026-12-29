@@ -46,5 +46,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1aouQ6tEfP",
+      "category": "skin",
+      "skinName": "寒冬精灵 璐璐",
+      "platform": "lol",
+      "lolSkinId": "117004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

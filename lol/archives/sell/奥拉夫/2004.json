@@ -49,5 +49,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.02"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1MMzvBGEjb",
+      "bvid": "BV1MMzvBGEjb",
+      "title": "【英雄联盟】五杀摇滚鼓手 奥拉夫 特效皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/792c20177cfec6db306820e661263e64c09d2726.jpg",
+      "date": "2026-01-26",
+      "lastSync": 1783702886,
+      "skinName": "五杀摇滚鼓手 奥拉夫",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "2004",
+      "videoVersion": "待核对"
+    }
+  ]
 }

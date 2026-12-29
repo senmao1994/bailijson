@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1srw2zZE3V",
+      "bvid": "BV1srw2zZE3V",
+      "title": "【英雄联盟】骸骨之爪 希瓦娜 玩法视觉更新2026 普通皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/91e1a9225f22d5fb698739d1c0781f706b69fae6.jpg",
+      "date": "2026-03-16",
+      "lastSync": 1784858546,
+      "skinName": "骸骨之爪 希瓦娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "102002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

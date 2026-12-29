@@ -46,5 +46,20 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1RPMr6FErN",
+      "bvid": "BV1RPMr6FErN",
+      "title": "【英雄联盟】金牛座 阿利斯塔 普通皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/2770b55a01d4ab203cc2d18d2ac35351caa8bc82.jpg",
+      "date": "2026-08-05",
+      "lastSync": 1785923982,
+      "skinName": "金牛座 阿利斯塔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "12002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

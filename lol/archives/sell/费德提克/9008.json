@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.08"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1DTSZBqECo",
+      "bvid": "BV1DTSZBqECo",
+      "title": "【英雄联盟】重生之沙 费德提克 史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/282566e2fa7e3d32c3bbbe80ce65bb7ff03c4db2.jpg",
+      "date": "2026-04-06",
+      "lastSync": 1783779464,
+      "skinName": "重生之沙 费德提克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "9008",
+      "videoVersion": "待核对"
+    }
+  ]
 }

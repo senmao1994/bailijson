@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1sJSmYuE37",
+      "bvid": "BV1sJSmYuE37",
+      "title": "【英雄联盟】至臻 狼神英灵 斯维因 神话皮肤 正式版展示 乌鸦",
+      "pic": "http://i0.hdslb.com/bfs/archive/b07a8a1def3d8ad9c4ca48a7c3d6e95307caed6a.jpg",
+      "date": "2024-11-03",
+      "lastSync": 1783755335,
+      "skinName": "至臻 狼神英灵 斯维因",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "50033",
+      "videoVersion": "待核对"
+    }
+  ]
 }

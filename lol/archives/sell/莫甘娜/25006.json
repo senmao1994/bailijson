@@ -47,5 +47,22 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV12E421K7du",
+      "bvid": "BV12E421K7du",
+      "title": "【英雄联盟】胜利女神 莫甘娜 S4赛季纪念皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/89e2bfb65e71cfafcf8731e2ecb500f8d9403eb0.jpg",
+      "date": "2024-04-24",
+      "lastSync": 1784859699,
+      "skinName": "胜利女神 莫甘娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "25006",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

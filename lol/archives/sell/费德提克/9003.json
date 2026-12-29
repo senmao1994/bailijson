@@ -398,5 +398,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "26.08"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1efD7BeE4x",
+      "bvid": "BV1efD7BeE4x",
+      "title": "【英雄联盟】荒野幽灵 费德提克 普通皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/2bc134450ffd2303af8f2b433d6e5315130dc203.jpg",
+      "date": "2026-04-08",
+      "lastSync": 1783779464,
+      "skinName": "荒野幽灵 费德提克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "9003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

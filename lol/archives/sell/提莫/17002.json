@@ -46,5 +46,21 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1eP1oYiEHq",
+      "bvid": "BV1eP1oYiEHq",
+      "title": "【英雄联盟】军情五处 提莫 视觉美术更新2024 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/045b2c68497c3317b7dc426317007ac1a836ea53.jpg",
+      "author": "白礼白里白",
+      "date": "2024年10月06日 01:06:00",
+      "lastSync": 1785575531,
+      "skinName": "军情五处 提莫",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "17002",
+      "videoVersion": "待核对"
+    }
+  ]
 }

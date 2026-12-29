@@ -47,5 +47,17 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1VzUszYEvA",
+      "category": "skin",
+      "skinName": "胜利女神 迦娜",
+      "platform": "lol",
+      "lolSkinId": "40004",
+      "videoVersion": "3.0",
+      "versionSource": "studio",
+      "workbenchPublished": true
+    }
+  ]
 }

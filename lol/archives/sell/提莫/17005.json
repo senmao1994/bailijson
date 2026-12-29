@@ -228,5 +228,21 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1Sc1zYyEpQ",
+      "bvid": "BV1Sc1zYyEpQ",
+      "title": "【英雄联盟】 兔宝宝 提莫 特效皮肤 视觉更新2024 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/4662667aa7d9a1be3928017fcef57ea656bace30.jpg",
+      "author": "白礼白里白",
+      "date": "2024年10月06日 21:21:00",
+      "lastSync": 1785575538,
+      "skinName": "兔宝宝 提莫",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "17005",
+      "videoVersion": "待核对"
+    }
+  ]
 }

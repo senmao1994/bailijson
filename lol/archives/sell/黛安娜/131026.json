@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.11"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1zR4y1974R",
+      "bvid": "BV1zR4y1974R",
+      "title": "【英雄联盟】至臻 女帝 黛安娜 神话皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/4887cf5bf094e1fa403417f8b5353f161d9c4354.jpg",
+      "date": "2022-10-07",
+      "lastSync": 1783687407,
+      "skinName": "至臻 女帝 黛安娜",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "131026",
+      "videoVersion": "待核对"
+    }
+  ]
 }

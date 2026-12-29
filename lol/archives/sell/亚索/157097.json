@@ -235,5 +235,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1SFn36eEYh",
+      "category": "skin",
+      "skinName": "2026 全球总决赛 真实伤害 亚索",
+      "platform": "lol",
+      "lolSkinId": "157097",
+      "videoVersion": "待核对"
+    }
+  ]
 }

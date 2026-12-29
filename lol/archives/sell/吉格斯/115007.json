@@ -272,5 +272,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1ygk4zzEbV",
+      "category": "skin",
+      "skinName": "奥德赛 吉格斯",
+      "platform": "lol",
+      "lolSkinId": "115007",
+      "videoVersion": "待核对"
+    }
+  ]
 }

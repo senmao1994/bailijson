@@ -45,5 +45,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Rz421U7J1",
+      "bvid": "BV1Rz421U7J1",
+      "title": "【英雄联盟】至臻 至高天 凯尔 神话皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/3a2c82b73871eb55446a4ab2f9826a5d764f079e.jpg",
+      "date": "2024-05-03",
+      "lastSync": 1784871917,
+      "skinName": "至臻 至高天 凯尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "10067",
+      "videoVersion": "待核对"
+    }
+  ]
 }

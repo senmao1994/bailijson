@@ -49,5 +49,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "14.21"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV12WDAYQExK",
+      "bvid": "BV12WDAYQExK",
+      "title": "【英雄联盟】 幽蓝梦魇 加里奥 皮肤 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/dbd4f7ae587f4666c90a83068ee132f8271dcc23.jpg",
+      "date": "2024-11-02",
+      "lastSync": 1783658414,
+      "skinName": "幽蓝梦魇 加里奥",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "3001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

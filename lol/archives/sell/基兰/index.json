@@ -3,5 +3,33 @@
   "name": "基兰",
   "alias": "Zilean",
   "key": 26,
-  "title": "时光守护者"
+  "title": "时光守护者",
+  "pendingVideos": [
+    {
+      "id": "BV1vG411676V",
+      "bvid": "BV1vG411676V",
+      "title": "【英雄联盟】糖果大战 基兰 T3皮肤/全炫彩 正式版展示 时光老头",
+      "pic": "http://i2.hdslb.com/bfs/archive/cca5d72dab950952d83dd75b5007487274074f65.jpg",
+      "date": "2023-12-26",
+      "lastSync": 1784856965,
+      "skinName": "糖果大战 基兰",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "26006",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1z14y1K7z4",
+      "bvid": "BV1z14y1K7z4",
+      "title": "【英雄联盟】北极星圣贤 基兰（时光） T3冰雪节皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/9fffe44096f9b76b52d1fd9b105e4f2d454368cb.jpg",
+      "date": "2022-12-08",
+      "lastSync": 1784856965,
+      "skinName": "北极星圣贤 基兰",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "26014",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -139,5 +139,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Gf9oBmENE",
+      "bvid": "BV1Gf9oBmENE",
+      "title": "【英雄联盟手游】极速虹影 阿萝拉 星速竞逐·史诗皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/2f6d8fa9a7932e6e8cca33d1ccc5558a17361294.jpg",
+      "date": "2026-05-03",
+      "lastSync": 1785114989,
+      "skinName": "极速虹影",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1008502",
+      "videoVersion": "待核对"
+    }
+  ]
 }

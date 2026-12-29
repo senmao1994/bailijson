@@ -265,5 +265,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "14.21"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1x8SHYiE61",
+      "bvid": "BV1x8SHYiE61",
+      "title": "【英雄联盟】地狱火 加里奥 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/b38bab65882710ec44f27ad8db3a5892ecfec3b9.jpg",
+      "date": "2024-10-31",
+      "lastSync": 1783658414,
+      "skinName": "地狱火 加里奥",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "3013",
+      "videoVersion": "待核对"
+    }
+  ]
 }

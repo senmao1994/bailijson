@@ -346,5 +346,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV17MCVz4ENh",
+      "category": "skin",
+      "skinName": "圣诞老公公 约里克",
+      "platform": "lol",
+      "lolSkinId": "83059",
+      "videoVersion": "待核对"
+    }
+  ]
 }

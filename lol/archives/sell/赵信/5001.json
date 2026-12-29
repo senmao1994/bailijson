@@ -44,5 +44,20 @@
     "updateChinese": "视觉更新",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1DqaKzPEXQ",
+      "bvid": "BV1DqaKzPEXQ",
+      "title": "【英雄联盟】特战先锋 赵信 视觉更新2025 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/e2daeac75cd724e45f63f1e23d103597bd142aff.jpg",
+      "date": "2025-09-02",
+      "lastSync": 1783787991,
+      "skinName": "特战先锋 赵信",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "5001",
+      "videoVersion": "待核对"
+    }
+  ]
 }

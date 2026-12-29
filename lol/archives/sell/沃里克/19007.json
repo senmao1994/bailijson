@@ -44,5 +44,20 @@
     "updateChinese": "视觉玩法更新",
     "updateName": "",
     "video": "14.23"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1yR6MYzEbi",
+      "bvid": "BV1yR6MYzEbi",
+      "title": "【英雄联盟】荒野豺狼 沃里克 特效皮肤 正式版展示 狼人",
+      "pic": "http://i1.hdslb.com/bfs/archive/a04755cd5e1056bd4d3c6c1d86b5d9e0981b923a.jpg",
+      "date": "2024-12-02",
+      "lastSync": 1784858521,
+      "skinName": "荒野豺狼 沃里克",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "19007",
+      "videoVersion": "待核对"
+    }
+  ]
 }

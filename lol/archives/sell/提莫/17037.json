@@ -319,5 +319,21 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "id": "BV1qr1iYDErk",
+      "bvid": "BV1qr1iYDErk",
+      "title": "【英雄联盟】 招财进宝 提莫 史诗皮肤 视觉更新2024 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/138ef5151f00a7e0d98efa8455c9db93c559926c.jpg",
+      "author": "白礼白里白",
+      "date": "2024年10月06日 20:00:00",
+      "lastSync": 1785575531,
+      "skinName": "招财进宝 提莫",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "17037",
+      "videoVersion": "待核对"
+    }
+  ]
 }

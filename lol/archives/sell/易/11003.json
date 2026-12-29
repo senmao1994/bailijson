@@ -44,5 +44,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1vYdfBcEnA",
+      "bvid": "BV1vYdfBcEnA",
+      "title": "【英雄联盟】天人合一 易 普通皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/656b20c42e981edb6912a70c729b6914a8404e24.jpg",
+      "date": "2026-04-19",
+      "lastSync": 1784601921,
+      "skinName": "天人合一 易",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "11003",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -354,5 +354,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.05"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1tC4y1g7cN",
+      "bvid": "BV1tC4y1g7cN",
+      "title": "【英雄联盟】星之守护者cos 厄加特 史诗皮肤 全炫彩 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/2d1a82351737573d03abe8df1f7ad879c257ea1a.jpg",
+      "date": "2023-12-18",
+      "lastSync": 1783788048,
+      "skinName": "星之守护者COS 厄加特",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "6015",
+      "videoVersion": "待核对"
+    }
+  ]
 }

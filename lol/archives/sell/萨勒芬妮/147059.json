@@ -394,5 +394,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV16hFWzJEhJ",
+      "bvid": "BV16hFWzJEhJ",
+      "title": "【英雄联盟】龙马烈焰 萨勒芬妮 史诗·马年年限皮肤 全炫彩正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/883933a715328340f8e4febef89ce98eaa8b147e.jpg",
+      "date": "2026-02-07",
+      "lastSync": 1784216128,
+      "skinName": "龙马烈焰 萨勒芬妮",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "147059",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -54,5 +54,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1DPXMBTEs6",
+      "bvid": "BV1DPXMBTEs6",
+      "title": "【英雄联盟手游】越塔需谨慎！潘森 史诗·限定皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/00594b882b6a88ad7e9b66cd0ac4844b62df9bd2.jpg",
+      "date": "2026-03-27",
+      "lastSync": 1784858367,
+      "skinName": "越塔需谨慎！",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1003011",
+      "videoVersion": "待核对"
+    }
+  ]
 }

@@ -1,7 +1,35 @@
-﻿{
-    "id":  "illaoi",
-    "name":  "俄洛伊",
-    "alias":  "Illaoi",
-    "key":  420,
-    "title":  "海兽祭司"
+{
+  "id": "illaoi",
+  "name": "俄洛伊",
+  "alias": "Illaoi",
+  "key": 420,
+  "title": "海兽祭司",
+  "pendingVideos": [
+    {
+      "id": "BV1cSzNYpEuZ",
+      "bvid": "BV1cSzNYpEuZ",
+      "title": "【英雄联盟】水瓶星神 俄洛伊 史诗皮肤全炫彩 正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/814b1f60248408c7f4731ba6d2097b9a7f538f52.jpg",
+      "date": "2024-11-25",
+      "lastSync": 1784857285,
+      "skinName": "水瓶星神 俄洛伊",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "420010",
+      "videoVersion": "待核对"
+    },
+    {
+      "id": "BV1tL4y1A7ui",
+      "bvid": "BV1tL4y1A7ui",
+      "title": "【英雄联盟】净雪之月 俄洛伊 T3皮肤/全炫彩 特效&3D展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/a2f06cce1abc59a7ef61bde6895285b80f382ef4.jpg",
+      "date": "2022-06-16",
+      "lastSync": 1784857285,
+      "skinName": "净雪之月 俄洛伊",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "420018",
+      "videoVersion": "待核对"
+    }
+  ]
 }

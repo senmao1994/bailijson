@@ -287,5 +287,20 @@
     "updateChinese": "",
     "updateName": "",
     "video": "26.10"
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1vk4y1j7dN",
+      "bvid": "BV1vk4y1j7dN",
+      "title": "【英雄联盟】灵能特工 凯尔 史诗皮肤 全炫彩正式版展示",
+      "pic": "http://i2.hdslb.com/bfs/archive/31b02f27180154c739c8209d1490bfdcfacd331d.jpg",
+      "date": "2023-05-10",
+      "lastSync": 1784871917,
+      "skinName": "灵能特工 凯尔",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "10015",
+      "videoVersion": "待核对"
+    }
+  ]
 }

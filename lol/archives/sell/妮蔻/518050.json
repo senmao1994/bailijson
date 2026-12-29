@@ -345,5 +345,15 @@
     "updateName": "",
     "video": ""
   },
-  "platform": "lol"
+  "platform": "lol",
+  "videos": [
+    {
+      "bvid": "BV1Fgsn6WELT",
+      "category": "skin",
+      "skinName": "咖啡甜心 妮蔻",
+      "platform": "lol",
+      "lolSkinId": "518050",
+      "videoVersion": "待核对"
+    }
+  ]
 }

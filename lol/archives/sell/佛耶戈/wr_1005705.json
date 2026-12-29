@@ -61,5 +61,20 @@
     "activityTitle": "",
     "price": "",
     "priceUnit": ""
-  }
+  },
+  "videos": [
+    {
+      "id": "BV1Hsr4BjETX",
+      "bvid": "BV1Hsr4BjETX",
+      "title": "【英雄联盟手游】黎明使者 破晓之殇 佛耶戈 神话·限定皮肤 正式版展示",
+      "pic": "http://i1.hdslb.com/bfs/archive/ef7b22d2a80ce6cda34b83bc7a380bdc8c7e311d.jpg",
+      "date": "2026-01-15",
+      "lastSync": 1784860103,
+      "skinName": "黎明使者 破晓之殇",
+      "category": "skin",
+      "platform": "wr",
+      "wrSkinId": "1005705",
+      "videoVersion": "待核对"
+    }
+  ]
 }
