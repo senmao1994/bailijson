@@ -95,7 +95,13 @@
       "videoVersion": "1.0",
       "versionSource": "scan",
       "fingerprint": "http://i2.hdslb.com/bfs/archive/4b9b58f8f8950ca22e6f2d642c0ab611ea4dfbbb.jpg|0",
-      "coverEvidence": "classicLegacy"
+      "coverEvidence": "classicLegacy",
+      "additionalSkins": [
+        {
+          "platform": "lol",
+          "id": "266008"
+        }
+      ]
     },
     {
       "id": "BV1rorCBtEcq",

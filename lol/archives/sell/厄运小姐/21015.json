@@ -64,7 +64,13 @@
       "videoVersion": "2.0",
       "versionSource": "scan",
       "fingerprint": "http://i2.hdslb.com/bfs/archive/0fc1781a5003952bc069faaf4cc0cafe68989846.jpg|0",
-      "coverEvidence": "offsetBadge"
+      "coverEvidence": "offsetBadge",
+      "additionalSkins": [
+        {
+          "platform": "lol",
+          "id": "21017"
+        }
+      ]
     }
   ]
 }

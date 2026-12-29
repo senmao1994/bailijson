@@ -230,7 +230,13 @@
       "videoVersion": "1.0",
       "versionSource": "scan",
       "fingerprint": "http://i0.hdslb.com/bfs/archive/5513a9cea82751d0c1d2ea754d8e727b741c6d5c.jpg|0",
-      "coverEvidence": "classicLegacy"
+      "coverEvidence": "classicLegacy",
+      "additionalSkins": [
+        {
+          "platform": "lol",
+          "id": "92007"
+        }
+      ]
     },
     {
       "id": "BV1BM4y1o74p",
@@ -262,7 +268,13 @@
       "videoVersion": "1.0",
       "versionSource": "scan",
       "fingerprint": "http://i0.hdslb.com/bfs/archive/e2db247dd7a2fd38f694a46ecfdd4401a5dee765.jpg|0",
-      "coverEvidence": "classicLegacy"
+      "coverEvidence": "classicLegacy",
+      "additionalSkins": [
+        {
+          "platform": "lol",
+          "id": "92001"
+        }
+      ]
     }
   ]
 }
