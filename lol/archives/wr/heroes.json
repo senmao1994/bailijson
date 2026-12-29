@@ -1,7 +1,24 @@
 {
-  "updatedAt": "2026-12-29T15:28:20.675765",
+  "updatedAt": "2026-12-29T23:56:45.307564",
   "count": 144,
   "heroes": [
+    {
+      "heroId": 10057,
+      "name": "佛耶戈",
+      "title": "破败之王",
+      "total": 6,
+      "lastRelease": "2027-01-07",
+      "daysAgo": -9,
+      "alias": "foyege",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10057.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1005701.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Viego_0.jpg",
+      "lane": "打野;单人路",
+      "intro": "“破败之王”佛耶戈加入你的队伍。\n<color=#5A5A5A>“永失吾爱，举目破败。”</color>",
+      "roles": [
+        "战士"
+      ]
+    },
     {
       "heroId": 10011,
       "name": "艾克",
@@ -122,23 +139,6 @@
       ]
     },
     {
-      "heroId": 10127,
-      "name": "黑默丁格",
-      "title": "大发明家",
-      "total": 3,
-      "lastRelease": "2026-12-11",
-      "daysAgo": 18,
-      "alias": "heimodingge",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10127.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1012701.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Heimerdinger_0.jpg",
-      "lane": "中路",
-      "intro": "“大发明家”黑默丁格加入你的队伍\n<color=#5A5A5A>“你是说，不可能？胡说八道。等我让你看看我的计算！”</color>",
-      "roles": [
-        "法师"
-      ]
-    },
-    {
       "heroId": 10081,
       "name": "阿利斯塔",
       "title": "牛头酋长",
@@ -156,20 +156,20 @@
       ]
     },
     {
-      "heroId": 10060,
-      "name": "库奇",
-      "title": "英勇投弹手",
-      "total": 7,
-      "lastRelease": "2026-12-04",
-      "daysAgo": 25,
-      "alias": "kuqi",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10060.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1006001.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Corki_0.jpg",
-      "lane": "射手;中路",
-      "intro": "“英勇投弹手”库奇加入你的队伍\n<color=#5A5A5A>“王牌飞行员申请出战！”</color>",
+      "heroId": 10127,
+      "name": "黑默丁格",
+      "title": "大发明家",
+      "total": 3,
+      "lastRelease": "2026-12-11",
+      "daysAgo": 18,
+      "alias": "heimodingge",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10127.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1012701.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Heimerdinger_0.jpg",
+      "lane": "中路",
+      "intro": "“大发明家”黑默丁格加入你的队伍\n<color=#5A5A5A>“你是说，不可能？胡说八道。等我让你看看我的计算！”</color>",
       "roles": [
-        "射手"
+        "法师"
       ]
     },
     {
@@ -241,6 +241,23 @@
       ]
     },
     {
+      "heroId": 10060,
+      "name": "库奇",
+      "title": "英勇投弹手",
+      "total": 7,
+      "lastRelease": "2026-12-04",
+      "daysAgo": 25,
+      "alias": "kuqi",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10060.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1006001.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Corki_0.jpg",
+      "lane": "射手;中路",
+      "intro": "“英勇投弹手”库奇加入你的队伍\n<color=#5A5A5A>“王牌飞行员申请出战！”</color>",
+      "roles": [
+        "射手"
+      ]
+    },
+    {
       "heroId": 10074,
       "name": "茂凯",
       "title": "扭曲树精",
@@ -292,35 +309,18 @@
       ]
     },
     {
-      "heroId": 10053,
-      "name": "图奇",
-      "title": "瘟疫之源",
-      "total": 5,
+      "heroId": 10055,
+      "name": "卡蜜尔",
+      "title": "青钢影",
+      "total": 6,
       "lastRelease": "2026-11-20",
       "daysAgo": 39,
-      "alias": "tuqi",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10053.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1005301.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Twitch_0.jpg",
-      "lane": "射手",
-      "intro": "“瘟疫之源”图奇加入你的队伍\n<color=#5A5A5A>“哈呼，你想要什么？”</color>",
-      "roles": [
-        "射手"
-      ]
-    },
-    {
-      "heroId": 10072,
-      "name": "格雷福斯",
-      "title": "枪火狂徒",
-      "total": 12,
-      "lastRelease": "2026-11-20",
-      "daysAgo": 39,
-      "alias": "geleifusi",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10072.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1007201.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Graves_0.jpg",
-      "lane": "打野",
-      "intro": "“枪火狂徒”格雷福斯加入你的队伍\n<color=#5A5A5A>“我与死亡同行。”</color>",
+      "alias": "kamier",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10055.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1005501.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Camille_0.jpg",
+      "lane": "单人路;打野",
+      "intro": "“青钢影”卡蜜尔加入你的队伍\n<color=#5A5A5A>“精准与否，就是屠宰与手术的区别。”</color>",
       "roles": [
         "战士"
       ]
@@ -343,23 +343,6 @@
       ]
     },
     {
-      "heroId": 10055,
-      "name": "卡蜜尔",
-      "title": "青钢影",
-      "total": 6,
-      "lastRelease": "2026-11-20",
-      "daysAgo": 39,
-      "alias": "kamier",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10055.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1005501.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Camille_0.jpg",
-      "lane": "单人路;打野",
-      "intro": "“青钢影”卡蜜尔加入你的队伍\n<color=#5A5A5A>“精准与否，就是屠宰与手术的区别。”</color>",
-      "roles": [
-        "战士"
-      ]
-    },
-    {
       "heroId": 10065,
       "name": "内瑟斯",
       "title": "沙漠死神",
@@ -374,6 +357,40 @@
       "intro": "“沙漠死神”内瑟斯加入你的队伍\n<color=#5A5A5A>“生与死轮回不止，我们生，他们死。”</color>",
       "roles": [
         "战士"
+      ]
+    },
+    {
+      "heroId": 10072,
+      "name": "格雷福斯",
+      "title": "枪火狂徒",
+      "total": 12,
+      "lastRelease": "2026-11-20",
+      "daysAgo": 39,
+      "alias": "geleifusi",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10072.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1007201.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Graves_0.jpg",
+      "lane": "打野",
+      "intro": "“枪火狂徒”格雷福斯加入你的队伍\n<color=#5A5A5A>“我与死亡同行。”</color>",
+      "roles": [
+        "战士"
+      ]
+    },
+    {
+      "heroId": 10053,
+      "name": "图奇",
+      "title": "瘟疫之源",
+      "total": 5,
+      "lastRelease": "2026-11-20",
+      "daysAgo": 39,
+      "alias": "tuqi",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10053.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1005301.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Twitch_0.jpg",
+      "lane": "射手",
+      "intro": "“瘟疫之源”图奇加入你的队伍\n<color=#5A5A5A>“哈呼，你想要什么？”</color>",
+      "roles": [
+        "射手"
       ]
     },
     {
@@ -411,23 +428,6 @@
       ]
     },
     {
-      "heroId": 10031,
-      "name": "阿卡丽",
-      "title": "离群之刺",
-      "total": 11,
-      "lastRelease": "2026-11-04",
-      "daysAgo": 55,
-      "alias": "ekali",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10031.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1003101.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Akali_0.jpg",
-      "lane": "中路;单人路",
-      "intro": "“离群之刺”阿卡丽加入你的队伍\n<color=#5A5A5A>“给我一把好刀，再给我一个目标，就行了。”</color>",
-      "roles": [
-        "刺客"
-      ]
-    },
-    {
       "heroId": 10038,
       "name": "阿狸",
       "title": "九尾妖狐",
@@ -442,23 +442,6 @@
       "intro": "“九尾妖狐”阿狸加入你的队伍\n<color=#5A5A5A>“我们心有灵犀，不是吗？”</color>",
       "roles": [
         "法师"
-      ]
-    },
-    {
-      "heroId": 10029,
-      "name": "伊芙琳",
-      "title": "痛苦之拥",
-      "total": 7,
-      "lastRelease": "2026-11-04",
-      "daysAgo": 55,
-      "alias": "yifulin",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10029.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1002901.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Evelynn_0.jpg",
-      "lane": "打野",
-      "intro": "“痛苦之拥”伊芙琳加入你的队伍\n<color=#5A5A5A>“承认吧，你就是想我。”</color>",
-      "roles": [
-        "刺客"
       ]
     },
     {
@@ -479,20 +462,37 @@
       ]
     },
     {
-      "heroId": 10083,
-      "name": "墨菲特",
-      "title": "熔岩巨兽",
-      "total": 8,
-      "lastRelease": "2026-10-30",
-      "daysAgo": 60,
-      "alias": "mofeite",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10083.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1008301.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Malphite_0.jpg",
-      "lane": "辅助;单人路",
-      "intro": "“熔岩巨兽”墨菲特加入你的队伍\n<color=#5A5A5A>“坚如磐石。”</color>",
+      "heroId": 10029,
+      "name": "伊芙琳",
+      "title": "痛苦之拥",
+      "total": 7,
+      "lastRelease": "2026-11-04",
+      "daysAgo": 55,
+      "alias": "yifulin",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10029.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1002901.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Evelynn_0.jpg",
+      "lane": "打野",
+      "intro": "“痛苦之拥”伊芙琳加入你的队伍\n<color=#5A5A5A>“承认吧，你就是想我。”</color>",
       "roles": [
-        "坦克"
+        "刺客"
+      ]
+    },
+    {
+      "heroId": 10031,
+      "name": "阿卡丽",
+      "title": "离群之刺",
+      "total": 11,
+      "lastRelease": "2026-11-04",
+      "daysAgo": 55,
+      "alias": "ekali",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10031.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1003101.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Akali_0.jpg",
+      "lane": "中路;单人路",
+      "intro": "“离群之刺”阿卡丽加入你的队伍\n<color=#5A5A5A>“给我一把好刀，再给我一个目标，就行了。”</color>",
+      "roles": [
+        "刺客"
       ]
     },
     {
@@ -513,20 +513,20 @@
       ]
     },
     {
-      "heroId": 10063,
-      "name": "婕拉",
-      "title": "荆棘之兴",
-      "total": 4,
-      "lastRelease": "2026-10-23",
-      "daysAgo": 67,
-      "alias": "jiela",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10063.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1006301.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Zyra_0.jpg",
-      "lane": "辅助;中路",
-      "intro": "“荆棘之兴”婕拉加入你的队伍\n<color=#5A5A5A>“感受荆棘的拥抱吧。”</color>",
+      "heroId": 10083,
+      "name": "墨菲特",
+      "title": "熔岩巨兽",
+      "total": 8,
+      "lastRelease": "2026-10-30",
+      "daysAgo": 60,
+      "alias": "mofeite",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10083.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1008301.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Malphite_0.jpg",
+      "lane": "辅助;单人路",
+      "intro": "“熔岩巨兽”墨菲特加入你的队伍\n<color=#5A5A5A>“坚如磐石。”</color>",
       "roles": [
-        "法师"
+        "坦克"
       ]
     },
     {
@@ -564,6 +564,23 @@
       ]
     },
     {
+      "heroId": 10063,
+      "name": "婕拉",
+      "title": "荆棘之兴",
+      "total": 4,
+      "lastRelease": "2026-10-23",
+      "daysAgo": 67,
+      "alias": "jiela",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10063.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1006301.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Zyra_0.jpg",
+      "lane": "辅助;中路",
+      "intro": "“荆棘之兴”婕拉加入你的队伍\n<color=#5A5A5A>“感受荆棘的拥抱吧。”</color>",
+      "roles": [
+        "法师"
+      ]
+    },
+    {
       "heroId": 10107,
       "name": "希维尔",
       "title": "战争女神",
@@ -576,23 +593,6 @@
       "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Sivir_0.jpg",
       "lane": "射手",
       "intro": "“战争女神”希维尔加入你的队伍\n<color=#5A5A5A>“金币也许能买一天你的技艺，但绝对买不到忠诚。”</color>",
-      "roles": [
-        "射手"
-      ]
-    },
-    {
-      "heroId": 10051,
-      "name": "霞",
-      "title": "逆羽",
-      "total": 10,
-      "lastRelease": "2026-10-16",
-      "daysAgo": 74,
-      "alias": "xia",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10051.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1005101.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Xayah_0.jpg",
-      "lane": "射手",
-      "intro": "“逆羽”霞加入你的队伍\n<color=#5A5A5A>“我怎能拒绝共舞一曲的邀请呢！”</color>",
       "roles": [
         "射手"
       ]
@@ -612,6 +612,23 @@
       "intro": "“封魔剑魂”永恩加入你的队伍。\n<color=#5A5A5A>“一剑诛恶，一剑镇魂。”</color>",
       "roles": [
         "战士"
+      ]
+    },
+    {
+      "heroId": 10051,
+      "name": "霞",
+      "title": "逆羽",
+      "total": 10,
+      "lastRelease": "2026-10-16",
+      "daysAgo": 74,
+      "alias": "xia",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10051.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1005101.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Xayah_0.jpg",
+      "lane": "射手",
+      "intro": "“逆羽”霞加入你的队伍\n<color=#5A5A5A>“我怎能拒绝共舞一曲的邀请呢！”</color>",
+      "roles": [
+        "射手"
       ]
     },
     {
@@ -649,18 +666,18 @@
       ]
     },
     {
-      "heroId": 10133,
-      "name": "费德提克",
-      "title": "远古恐惧",
-      "total": 3,
+      "heroId": 10126,
+      "name": "斯维因",
+      "title": "诺克萨斯统领",
+      "total": 5,
       "lastRelease": "2026-09-29",
       "daysAgo": 91,
-      "alias": "feidetike",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10133.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1013301.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Fiddlesticks_0.jpg",
-      "lane": "打野",
-      "intro": "“远古恐惧”费德提克加入你的队伍\n<color=#5A5A5A>“听候您的吩咐，主人。”</color>",
+      "alias": "siweiyin",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10126.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1012601.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Swain_0.jpg",
+      "lane": "中路;辅助;单人路",
+      "intro": "“诺克萨斯统领”斯维因加入你的队伍。 \n<color=#5A5A5A>“畏惧看不见的力量吧。”</color>",
       "roles": [
         "法师"
       ]
@@ -734,18 +751,18 @@
       ]
     },
     {
-      "heroId": 10126,
-      "name": "斯维因",
-      "title": "诺克萨斯统领",
-      "total": 5,
+      "heroId": 10133,
+      "name": "费德提克",
+      "title": "远古恐惧",
+      "total": 3,
       "lastRelease": "2026-09-29",
       "daysAgo": 91,
-      "alias": "siweiyin",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10126.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1012601.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Swain_0.jpg",
-      "lane": "中路;辅助;单人路",
-      "intro": "“诺克萨斯统领”斯维因加入你的队伍。 \n<color=#5A5A5A>“畏惧看不见的力量吧。”</color>",
+      "alias": "feidetike",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10133.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1013301.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Fiddlesticks_0.jpg",
+      "lane": "打野",
+      "intro": "“远古恐惧”费德提克加入你的队伍\n<color=#5A5A5A>“听候您的吩咐，主人。”</color>",
       "roles": [
         "法师"
       ]
@@ -768,23 +785,6 @@
       ]
     },
     {
-      "heroId": 10119,
-      "name": "布兰德",
-      "title": "复仇焰魂",
-      "total": 9,
-      "lastRelease": "2026-09-22",
-      "daysAgo": 98,
-      "alias": "bulande",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10119.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1011901.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Brand_0.jpg",
-      "lane": "中路;辅助",
-      "intro": "“复仇焰魂”布兰德加入你的队伍\n<color=#5A5A5A>“准备好进入火焰世界了吗？”</color>",
-      "roles": [
-        "法师"
-      ]
-    },
-    {
       "heroId": 10138,
       "name": "斯莫德",
       "title": "炽炎雏龙",
@@ -802,23 +802,6 @@
       ]
     },
     {
-      "heroId": 10062,
-      "name": "蒙多医生",
-      "title": "祖安狂人",
-      "total": 6,
-      "lastRelease": "2026-09-22",
-      "daysAgo": 98,
-      "alias": "mengduoyisheng",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10062.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1006201.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/DrMundo_0.jpg",
-      "lane": "单人路;打野",
-      "intro": "“祖安狂人”蒙多医生加入你的队伍\n<color=#5A5A5A>“蒙多！”</color>",
-      "roles": [
-        "坦克"
-      ]
-    },
-    {
       "heroId": 10068,
       "name": "瑟提",
       "title": "腕豪",
@@ -833,6 +816,40 @@
       "intro": "“腕豪”瑟提已加入你的队伍",
       "roles": [
         "战士"
+      ]
+    },
+    {
+      "heroId": 10119,
+      "name": "布兰德",
+      "title": "复仇焰魂",
+      "total": 9,
+      "lastRelease": "2026-09-22",
+      "daysAgo": 98,
+      "alias": "bulande",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10119.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1011901.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Brand_0.jpg",
+      "lane": "中路;辅助",
+      "intro": "“复仇焰魂”布兰德加入你的队伍\n<color=#5A5A5A>“准备好进入火焰世界了吗？”</color>",
+      "roles": [
+        "法师"
+      ]
+    },
+    {
+      "heroId": 10062,
+      "name": "蒙多医生",
+      "title": "祖安狂人",
+      "total": 6,
+      "lastRelease": "2026-09-22",
+      "daysAgo": 98,
+      "alias": "mengduoyisheng",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10062.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1006201.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/DrMundo_0.jpg",
+      "lane": "单人路;打野",
+      "intro": "“祖安狂人”蒙多医生加入你的队伍\n<color=#5A5A5A>“蒙多！”</color>",
+      "roles": [
+        "坦克"
       ]
     },
     {
@@ -989,37 +1006,20 @@
       ]
     },
     {
-      "heroId": 10066,
-      "name": "厄运小姐",
-      "title": "赏金猎人",
-      "total": 12,
+      "heroId": 10044,
+      "name": "蕾欧娜",
+      "title": "曙光女神",
+      "total": 8,
       "lastRelease": "2026-08-14",
       "daysAgo": 137,
-      "alias": "eyunxiaojie",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10066.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1006601.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/MissFortune_0.jpg",
-      "lane": "射手",
-      "intro": "“赏金猎人”厄运小姐加入你的队伍\n<color=#5A5A5A>“好运不会眷顾傻瓜。”</color>",
+      "alias": "leiouna",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10044.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1004401.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Leona_0.jpg",
+      "lane": "辅助",
+      "intro": "“曙光女神”蕾欧娜加入你的队伍\n<color=#5A5A5A>“黎明就在眼前。”</color>",
       "roles": [
-        "射手"
-      ]
-    },
-    {
-      "heroId": 10013,
-      "name": "黛安娜",
-      "title": "皎月女神",
-      "total": 9,
-      "lastRelease": "2026-08-14",
-      "daysAgo": 137,
-      "alias": "daianna",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10013.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1001301.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Diana_0.jpg",
-      "lane": "中路;打野",
-      "intro": "“皎月女神”黛安娜加入你的队伍\n<color=#5A5A5A>“一轮新月正在冉冉升起。”</color>",
-      "roles": [
-        "刺客"
+        "坦克"
       ]
     },
     {
@@ -1057,6 +1057,40 @@
       ]
     },
     {
+      "heroId": 10066,
+      "name": "厄运小姐",
+      "title": "赏金猎人",
+      "total": 12,
+      "lastRelease": "2026-08-14",
+      "daysAgo": 137,
+      "alias": "eyunxiaojie",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10066.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1006601.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/MissFortune_0.jpg",
+      "lane": "射手",
+      "intro": "“赏金猎人”厄运小姐加入你的队伍\n<color=#5A5A5A>“好运不会眷顾傻瓜。”</color>",
+      "roles": [
+        "射手"
+      ]
+    },
+    {
+      "heroId": 10013,
+      "name": "黛安娜",
+      "title": "皎月女神",
+      "total": 9,
+      "lastRelease": "2026-08-14",
+      "daysAgo": 137,
+      "alias": "daianna",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10013.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1001301.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Diana_0.jpg",
+      "lane": "中路;打野",
+      "intro": "“皎月女神”黛安娜加入你的队伍\n<color=#5A5A5A>“一轮新月正在冉冉升起。”</color>",
+      "roles": [
+        "刺客"
+      ]
+    },
+    {
       "heroId": 10091,
       "name": "娜美",
       "title": "唤潮鲛姬",
@@ -1074,23 +1108,6 @@
       ]
     },
     {
-      "heroId": 10044,
-      "name": "蕾欧娜",
-      "title": "曙光女神",
-      "total": 8,
-      "lastRelease": "2026-08-14",
-      "daysAgo": 137,
-      "alias": "leiouna",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10044.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1004401.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Leona_0.jpg",
-      "lane": "辅助",
-      "intro": "“曙光女神”蕾欧娜加入你的队伍\n<color=#5A5A5A>“黎明就在眼前。”</color>",
-      "roles": [
-        "坦克"
-      ]
-    },
-    {
       "heroId": 10036,
       "name": "安妮",
       "title": "黑暗之女",
@@ -1103,23 +1120,6 @@
       "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Annie_0.jpg",
       "lane": "中路",
       "intro": "“黑暗之女”安妮加入你的队伍\n<color=#5A5A5A>“火焰是我最喜欢的玩具。”</color>",
-      "roles": [
-        "法师"
-      ]
-    },
-    {
-      "heroId": 10024,
-      "name": "辛德拉",
-      "title": "暗黑元首",
-      "total": 5,
-      "lastRelease": "2026-07-24",
-      "daysAgo": 158,
-      "alias": "xindela",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10024.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1002401.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Syndra_0.jpg",
-      "lane": "中路",
-      "intro": "“暗黑元首”辛德拉加入你的队伍。\n<color=#5A5A5A>“我的能量，无穷无尽。”</color>",
       "roles": [
         "法师"
       ]
@@ -1142,6 +1142,23 @@
       ]
     },
     {
+      "heroId": 10007,
+      "name": "卡尔玛",
+      "title": "天启者",
+      "total": 7,
+      "lastRelease": "2026-07-24",
+      "daysAgo": 158,
+      "alias": "kaerma",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10007.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1000701.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Karma_0.jpg",
+      "lane": "辅助;中路",
+      "intro": "“天启者”卡尔玛加入你的队伍\n<color=#5A5A5A>“要永远相信你的灵魂。”</color>",
+      "roles": [
+        "法师"
+      ]
+    },
+    {
       "heroId": 10028,
       "name": "莫甘娜",
       "title": "堕落天使",
@@ -1159,18 +1176,18 @@
       ]
     },
     {
-      "heroId": 10007,
-      "name": "卡尔玛",
-      "title": "天启者",
-      "total": 7,
+      "heroId": 10024,
+      "name": "辛德拉",
+      "title": "暗黑元首",
+      "total": 5,
       "lastRelease": "2026-07-24",
       "daysAgo": 158,
-      "alias": "kaerma",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10007.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1000701.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Karma_0.jpg",
-      "lane": "辅助;中路",
-      "intro": "“天启者”卡尔玛加入你的队伍\n<color=#5A5A5A>“要永远相信你的灵魂。”</color>",
+      "alias": "xindela",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10024.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1002401.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Syndra_0.jpg",
+      "lane": "中路",
+      "intro": "“暗黑元首”辛德拉加入你的队伍。\n<color=#5A5A5A>“我的能量，无穷无尽。”</color>",
       "roles": [
         "法师"
       ]
@@ -1193,23 +1210,6 @@
       ]
     },
     {
-      "heroId": 10048,
-      "name": "璐璐",
-      "title": "仙灵女巫",
-      "total": 10,
-      "lastRelease": "2026-07-10",
-      "daysAgo": 172,
-      "alias": "lulu",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10048.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1004801.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Lulu_0.jpg",
-      "lane": "辅助",
-      "intro": "“仙灵女巫”璐璐加入你的队伍\n<color=#5A5A5A>“见到你很高兴！”</color>",
-      "roles": [
-        "辅助"
-      ]
-    },
-    {
       "heroId": 10121,
       "name": "雷克顿",
       "title": "荒漠屠夫",
@@ -1227,54 +1227,20 @@
       ]
     },
     {
-      "heroId": 10148,
-      "name": "芸阿娜",
-      "title": "不破之誓",
-      "total": 1,
-      "lastRelease": "2026-07-09",
-      "daysAgo": 173,
-      "alias": "yunena",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10148.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1014801.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Yunara_0.jpg",
-      "lane": "射手",
-      "intro": "“不破之誓”芸阿娜加入你的队伍\n<color=#5A5A5A>“今，当修剪节外之木。”</color>",
+      "heroId": 10048,
+      "name": "璐璐",
+      "title": "仙灵女巫",
+      "total": 10,
+      "lastRelease": "2026-07-10",
+      "daysAgo": 172,
+      "alias": "lulu",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10048.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1004801.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Lulu_0.jpg",
+      "lane": "辅助",
+      "intro": "“仙灵女巫”璐璐加入你的队伍\n<color=#5A5A5A>“见到你很高兴！”</color>",
       "roles": [
-        "射手"
-      ]
-    },
-    {
-      "heroId": 10151,
-      "name": "魔腾",
-      "title": "永恒梦魇",
-      "total": 2,
-      "lastRelease": "2026-07-09",
-      "daysAgo": 173,
-      "alias": "moteng",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10151.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1015101.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Nocturne_0.jpg",
-      "lane": "打野",
-      "intro": "“永恒梦魇”魔腾加入你的队伍\n<color=#5A5A5A>“拥抱黑暗吧！”</color>",
-      "roles": [
-        "刺客"
-      ]
-    },
-    {
-      "heroId": 10137,
-      "name": "瑞兹",
-      "title": "符文法师",
-      "total": 2,
-      "lastRelease": "2026-07-09",
-      "daysAgo": 173,
-      "alias": "ruizi",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10137.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1013701.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Ryze_0.jpg",
-      "lane": "中路;单人路",
-      "intro": "“符文法师”瑞兹加入你的队伍\n<color=#5A5A5A>“灾难始终慢我一步。”</color>",
-      "roles": [
-        "法师"
+        "辅助"
       ]
     },
     {
@@ -1312,18 +1278,35 @@
       ]
     },
     {
-      "heroId": 10098,
-      "name": "伊泽瑞尔",
-      "title": "探险家",
-      "total": 15,
+      "heroId": 10151,
+      "name": "魔腾",
+      "title": "永恒梦魇",
+      "total": 2,
       "lastRelease": "2026-07-09",
       "daysAgo": 173,
-      "alias": "yizeruier",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10098.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1009801.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Ezreal_0.jpg",
+      "alias": "moteng",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10151.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1015101.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Nocturne_0.jpg",
+      "lane": "打野",
+      "intro": "“永恒梦魇”魔腾加入你的队伍\n<color=#5A5A5A>“拥抱黑暗吧！”</color>",
+      "roles": [
+        "刺客"
+      ]
+    },
+    {
+      "heroId": 10148,
+      "name": "芸阿娜",
+      "title": "不破之誓",
+      "total": 1,
+      "lastRelease": "2026-07-09",
+      "daysAgo": 173,
+      "alias": "yunena",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10148.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1014801.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Yunara_0.jpg",
       "lane": "射手",
-      "intro": "“探险家”伊泽瑞尔加入你的队伍\n<color=#5A5A5A>“任务已接受。等等，我们要去哪儿？”</color>",
+      "intro": "“不破之誓”芸阿娜加入你的队伍\n<color=#5A5A5A>“今，当修剪节外之木。”</color>",
       "roles": [
         "射手"
       ]
@@ -1346,6 +1329,23 @@
       ]
     },
     {
+      "heroId": 10137,
+      "name": "瑞兹",
+      "title": "符文法师",
+      "total": 2,
+      "lastRelease": "2026-07-09",
+      "daysAgo": 173,
+      "alias": "ruizi",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10137.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1013701.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Ryze_0.jpg",
+      "lane": "中路;单人路",
+      "intro": "“符文法师”瑞兹加入你的队伍\n<color=#5A5A5A>“灾难始终慢我一步。”</color>",
+      "roles": [
+        "法师"
+      ]
+    },
+    {
       "heroId": 10090,
       "name": "弗拉基米尔",
       "title": "猩红收割者",
@@ -1363,6 +1363,23 @@
       ]
     },
     {
+      "heroId": 10098,
+      "name": "伊泽瑞尔",
+      "title": "探险家",
+      "total": 15,
+      "lastRelease": "2026-07-09",
+      "daysAgo": 173,
+      "alias": "yizeruier",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10098.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1009801.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Ezreal_0.jpg",
+      "lane": "射手",
+      "intro": "“探险家”伊泽瑞尔加入你的队伍\n<color=#5A5A5A>“任务已接受。等等，我们要去哪儿？”</color>",
+      "roles": [
+        "射手"
+      ]
+    },
+    {
       "heroId": 10001,
       "name": "盖伦",
       "title": "德玛西亚之力",
@@ -1375,23 +1392,6 @@
       "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Garen_0.jpg",
       "lane": "单人路",
       "intro": "“德玛西亚之力”盖伦加入你的队伍\n<color=#5A5A5A>“人在塔在。”</color>",
-      "roles": [
-        "战士"
-      ]
-    },
-    {
-      "heroId": 10102,
-      "name": "厄加特",
-      "title": "无畏战车",
-      "total": 5,
-      "lastRelease": "2026-06-25",
-      "daysAgo": 187,
-      "alias": "ejiate",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10102.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1010201.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Urgot_0.jpg",
-      "lane": "单人路",
-      "intro": "“无畏战车”厄加特加入你的队伍\n<color=#5A5A5A>“永恒的生命，无尽的折磨。”</color>",
       "roles": [
         "战士"
       ]
@@ -1426,6 +1426,23 @@
       "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Tryndamere_0.jpg",
       "lane": "打野;单人路",
       "intro": "“蛮族之王”泰达米尔加入你的队伍\n<color=#5A5A5A>“我的大刀早已饥渴难耐了。”</color>",
+      "roles": [
+        "战士"
+      ]
+    },
+    {
+      "heroId": 10102,
+      "name": "厄加特",
+      "title": "无畏战车",
+      "total": 5,
+      "lastRelease": "2026-06-25",
+      "daysAgo": 187,
+      "alias": "ejiate",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10102.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1010201.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Urgot_0.jpg",
+      "lane": "单人路",
+      "intro": "“无畏战车”厄加特加入你的队伍\n<color=#5A5A5A>“永恒的生命，无尽的折磨。”</color>",
       "roles": [
         "战士"
       ]
@@ -1533,20 +1550,37 @@
       ]
     },
     {
-      "heroId": 10094,
-      "name": "艾瑞莉娅",
-      "title": "刀锋舞者",
-      "total": 9,
+      "heroId": 10085,
+      "name": "阿萝拉",
+      "title": "双界灵兔",
+      "total": 3,
       "lastRelease": "2026-04-30",
       "daysAgo": 243,
-      "alias": "airuiliya",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10094.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1009401.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Irelia_0.jpg",
-      "lane": "中路;单人路",
-      "intro": "“刀锋舞者”艾瑞莉娅加入你的队伍\n<color=#5A5A5A>“为初生之土而战。”</color>",
+      "alias": "eluola",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10085.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1008501.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Aurora_0.jpg",
+      "lane": "单人路;中路",
+      "intro": "“双界灵兔”阿萝拉加入你的队伍\n<color=#5A5A5A>“面纱之外，亦有世界。”</color>",
       "roles": [
-        "战士"
+        "法师"
+      ]
+    },
+    {
+      "heroId": 10089,
+      "name": "古拉加斯",
+      "title": "酒桶",
+      "total": 5,
+      "lastRelease": "2026-04-30",
+      "daysAgo": 243,
+      "alias": "gulajiasi",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10089.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1008901.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Gragas_0.jpg",
+      "lane": "打野;单人路",
+      "intro": "“酒桶”古拉加斯加入你的队伍\n<color=#5A5A5A>“你买单，我就来！”</color>",
+      "roles": [
+        "法师"
       ]
     },
     {
@@ -1584,54 +1618,20 @@
       ]
     },
     {
-      "heroId": 10085,
-      "name": "阿萝拉",
-      "title": "双界灵兔",
-      "total": 3,
+      "heroId": 10094,
+      "name": "艾瑞莉娅",
+      "title": "刀锋舞者",
+      "total": 9,
       "lastRelease": "2026-04-30",
       "daysAgo": 243,
-      "alias": "eluola",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10085.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1008501.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Aurora_0.jpg",
-      "lane": "单人路;中路",
-      "intro": "“双界灵兔”阿萝拉加入你的队伍\n<color=#5A5A5A>“面纱之外，亦有世界。”</color>",
+      "alias": "airuiliya",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10094.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1009401.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Irelia_0.jpg",
+      "lane": "中路;单人路",
+      "intro": "“刀锋舞者”艾瑞莉娅加入你的队伍\n<color=#5A5A5A>“为初生之土而战。”</color>",
       "roles": [
-        "法师"
-      ]
-    },
-    {
-      "heroId": 10089,
-      "name": "古拉加斯",
-      "title": "酒桶",
-      "total": 5,
-      "lastRelease": "2026-04-30",
-      "daysAgo": 243,
-      "alias": "gulajiasi",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10089.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1008901.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Gragas_0.jpg",
-      "lane": "打野;单人路",
-      "intro": "“酒桶”古拉加斯加入你的队伍\n<color=#5A5A5A>“你买单，我就来！”</color>",
-      "roles": [
-        "法师"
-      ]
-    },
-    {
-      "heroId": 10136,
-      "name": "奥恩",
-      "title": "山隐之焰",
-      "total": 3,
-      "lastRelease": "2026-04-10",
-      "daysAgo": 263,
-      "alias": "aoen",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10136.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1013601.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Ornn_0.jpg",
-      "lane": "单人路;辅助",
-      "intro": "“山隐之焰”奥恩加入你的队伍。 \n<color=#5A5A5A>“好的，我们走。”</color>",
-      "roles": [
-        "坦克"
+        "战士"
       ]
     },
     {
@@ -1652,20 +1652,20 @@
       ]
     },
     {
-      "heroId": 10123,
-      "name": "赛娜",
-      "title": "涤魂圣枪",
-      "total": 5,
-      "lastRelease": "2026-04-09",
-      "daysAgo": 264,
-      "alias": "saina",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10123.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1012301.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Senna_0.jpg",
-      "lane": "射手;辅助",
-      "intro": "“涤魂圣枪”赛娜加入你的队伍\n<color=#5A5A5A>“再起来啊，打到你不敢。”</color>",
+      "heroId": 10136,
+      "name": "奥恩",
+      "title": "山隐之焰",
+      "total": 3,
+      "lastRelease": "2026-04-10",
+      "daysAgo": 263,
+      "alias": "aoen",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10136.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1013601.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Ornn_0.jpg",
+      "lane": "单人路;辅助",
+      "intro": "“山隐之焰”奥恩加入你的队伍。 \n<color=#5A5A5A>“好的，我们走。”</color>",
       "roles": [
-        "射手"
+        "坦克"
       ]
     },
     {
@@ -1686,20 +1686,20 @@
       ]
     },
     {
-      "heroId": 10057,
-      "name": "佛耶戈",
-      "title": "破败之王",
-      "total": 6,
+      "heroId": 10123,
+      "name": "赛娜",
+      "title": "涤魂圣枪",
+      "total": 5,
       "lastRelease": "2026-04-09",
       "daysAgo": 264,
-      "alias": "foyege",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10057.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1005701.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Viego_0.jpg",
-      "lane": "打野;单人路",
-      "intro": "“破败之王”佛耶戈加入你的队伍。\n<color=#5A5A5A>“永失吾爱，举目破败。”</color>",
+      "alias": "saina",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10123.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1012301.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Senna_0.jpg",
+      "lane": "射手;辅助",
+      "intro": "“涤魂圣枪”赛娜加入你的队伍\n<color=#5A5A5A>“再起来啊，打到你不敢。”</color>",
       "roles": [
-        "战士"
+        "射手"
       ]
     },
     {
@@ -1805,6 +1805,23 @@
       ]
     },
     {
+      "heroId": 10092,
+      "name": "锐雯",
+      "title": "放逐之刃",
+      "total": 11,
+      "lastRelease": "2026-02-13",
+      "daysAgo": 319,
+      "alias": "ruiwen",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10092.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1009201.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Riven_0.jpg",
+      "lane": "单人路;打野",
+      "intro": "“放逐之刃”锐雯加入你的队伍\n<color=#5A5A5A>“断剑重铸之日，骑士归来之时。”</color>",
+      "roles": [
+        "战士"
+      ]
+    },
+    {
       "heroId": 10003,
       "name": "拉克丝",
       "title": "光辉女郎",
@@ -1839,23 +1856,6 @@
       ]
     },
     {
-      "heroId": 10092,
-      "name": "锐雯",
-      "title": "放逐之刃",
-      "total": 11,
-      "lastRelease": "2026-02-13",
-      "daysAgo": 319,
-      "alias": "ruiwen",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10092.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1009201.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Riven_0.jpg",
-      "lane": "单人路;打野",
-      "intro": "“放逐之刃”锐雯加入你的队伍\n<color=#5A5A5A>“断剑重铸之日，骑士归来之时。”</color>",
-      "roles": [
-        "战士"
-      ]
-    },
-    {
       "heroId": 10135,
       "name": "莉莉娅",
       "title": "含羞蓓蕾",
@@ -1868,23 +1868,6 @@
       "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Lillia_0.jpg",
       "lane": "打野",
       "intro": "“含羞蓓蕾”莉莉娅加入你的队伍。\n<color=#5A5A5A>“是我吗？梦成真了……”</color>",
-      "roles": [
-        "法师"
-      ]
-    },
-    {
-      "heroId": 10109,
-      "name": "丽桑卓",
-      "title": "冰霜女巫",
-      "total": 5,
-      "lastRelease": "2026-02-04",
-      "daysAgo": 328,
-      "alias": "lisangzhuo",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10109.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1010901.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Lissandra_0.jpg",
-      "lane": "中路",
-      "intro": "“冰霜女巫”丽桑卓加入你的队伍\n<color=#5A5A5A>“所有人都将臣服，只是时机未到。”</color>",
       "roles": [
         "法师"
       ]
@@ -1907,6 +1890,23 @@
       ]
     },
     {
+      "heroId": 10109,
+      "name": "丽桑卓",
+      "title": "冰霜女巫",
+      "total": 5,
+      "lastRelease": "2026-02-04",
+      "daysAgo": 328,
+      "alias": "lisangzhuo",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10109.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1010901.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Lissandra_0.jpg",
+      "lane": "中路",
+      "intro": "“冰霜女巫”丽桑卓加入你的队伍\n<color=#5A5A5A>“所有人都将臣服，只是时机未到。”</color>",
+      "roles": [
+        "法师"
+      ]
+    },
+    {
       "heroId": 10096,
       "name": "辛吉德",
       "title": "炼金术士",
@@ -1924,23 +1924,6 @@
       ]
     },
     {
-      "heroId": 10078,
-      "name": "纳尔",
-      "title": "迷失之牙",
-      "total": 2,
-      "lastRelease": "2025-12-11",
-      "daysAgo": 383,
-      "alias": "naer",
-      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10078.png",
-      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1007801.png",
-      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Gnar_0.jpg",
-      "lane": "单人路",
-      "intro": "“迷失之牙”纳尔加入你的队伍\n<color=#5A5A5A>“Gnar gada!”</color>",
-      "roles": [
-        "战士"
-      ]
-    },
-    {
       "heroId": 10086,
       "name": "菲兹",
       "title": "潮汐海灵",
@@ -1955,6 +1938,23 @@
       "intro": "“潮汐海灵”菲兹加入你的队伍\n<color=#5A5A5A>“让我吃掉他们！”</color>",
       "roles": [
         "刺客"
+      ]
+    },
+    {
+      "heroId": 10078,
+      "name": "纳尔",
+      "title": "迷失之牙",
+      "total": 2,
+      "lastRelease": "2025-12-11",
+      "daysAgo": 383,
+      "alias": "naer",
+      "avatar": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10078.png",
+      "card": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1007801.png",
+      "poster": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Gnar_0.jpg",
+      "lane": "单人路",
+      "intro": "“迷失之牙”纳尔加入你的队伍\n<color=#5A5A5A>“Gnar gada!”</color>",
+      "roles": [
+        "战士"
       ]
     },
     {
