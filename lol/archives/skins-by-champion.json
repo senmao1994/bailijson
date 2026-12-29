@@ -1,6 +1,7 @@
 {
-  "updatedAt": "2026-12-18T00:56:34.982310",
+  "updatedAt": "2026-12-29T15:05:07.167598",
   "count": 173,
+  "channel": "pbe",
   "champions": [
     {
       "championId": 92,
@@ -8,7 +9,7 @@
       "name": "锐雯",
       "total": 19,
       "lastSkin": "2026-12-09",
-      "daysAgo": 9
+      "daysAgo": 20
     },
     {
       "championId": 106,
@@ -16,7 +17,7 @@
       "name": "沃利贝尔",
       "total": 11,
       "lastSkin": "2026-12-09",
-      "daysAgo": 9
+      "daysAgo": 20
     },
     {
       "championId": 267,
@@ -24,7 +25,7 @@
       "name": "娜美",
       "total": 15,
       "lastSkin": "2026-12-09",
-      "daysAgo": 9
+      "daysAgo": 20
     },
     {
       "championId": 83,
@@ -32,7 +33,7 @@
       "name": "约里克",
       "total": 10,
       "lastSkin": "2026-12-09",
-      "daysAgo": 9
+      "daysAgo": 20
     },
     {
       "championId": 518,
@@ -40,7 +41,7 @@
       "name": "妮蔻",
       "total": 10,
       "lastSkin": "2026-11-18",
-      "daysAgo": 30
+      "daysAgo": 41
     },
     {
       "championId": 37,
@@ -48,7 +49,7 @@
       "name": "娑娜",
       "total": 18,
       "lastSkin": "2026-11-18",
-      "daysAgo": 30
+      "daysAgo": 41
     },
     {
       "championId": 142,
@@ -56,7 +57,7 @@
       "name": "佐伊",
       "total": 10,
       "lastSkin": "2026-11-18",
-      "daysAgo": 30
+      "daysAgo": 41
     },
     {
       "championId": 145,
@@ -64,7 +65,7 @@
       "name": "卡莎",
       "total": 15,
       "lastSkin": "2026-11-04",
-      "daysAgo": 44
+      "daysAgo": 55
     },
     {
       "championId": 84,
@@ -72,7 +73,7 @@
       "name": "阿卡丽",
       "total": 23,
       "lastSkin": "2026-11-04",
-      "daysAgo": 44
+      "daysAgo": 55
     },
     {
       "championId": 96,
@@ -80,7 +81,7 @@
       "name": "克格莫",
       "total": 17,
       "lastSkin": "2026-11-04",
-      "daysAgo": 44
+      "daysAgo": 55
     },
     {
       "championId": 28,
@@ -88,7 +89,7 @@
       "name": "伊芙琳",
       "total": 18,
       "lastSkin": "2026-11-04",
-      "daysAgo": 44
+      "daysAgo": 55
     },
     {
       "championId": 103,
@@ -96,7 +97,7 @@
       "name": "阿狸",
       "total": 21,
       "lastSkin": "2026-11-04",
-      "daysAgo": 44
+      "daysAgo": 55
     },
     {
       "championId": 246,
@@ -104,7 +105,7 @@
       "name": "奇亚娜",
       "total": 10,
       "lastSkin": "2026-10-21",
-      "daysAgo": 58
+      "daysAgo": 69
     },
     {
       "championId": 245,
@@ -112,7 +113,7 @@
       "name": "艾克",
       "total": 13,
       "lastSkin": "2026-10-21",
-      "daysAgo": 58
+      "daysAgo": 69
     },
     {
       "championId": 235,
@@ -120,7 +121,7 @@
       "name": "赛娜",
       "total": 12,
       "lastSkin": "2026-10-21",
-      "daysAgo": 58
+      "daysAgo": 69
     },
     {
       "championId": 157,
@@ -128,7 +129,7 @@
       "name": "亚索",
       "total": 19,
       "lastSkin": "2026-10-21",
-      "daysAgo": 58
+      "daysAgo": 69
     },
     {
       "championId": 897,
@@ -136,7 +137,7 @@
       "name": "奎桑提",
       "total": 4,
       "lastSkin": "2026-10-07",
-      "daysAgo": 72
+      "daysAgo": 83
     },
     {
       "championId": 875,
@@ -144,7 +145,7 @@
       "name": "瑟提",
       "total": 11,
       "lastSkin": "2026-10-07",
-      "daysAgo": 72
+      "daysAgo": 83
     },
     {
       "championId": 81,
@@ -152,7 +153,7 @@
       "name": "伊泽瑞尔",
       "total": 22,
       "lastSkin": "2026-10-07",
-      "daysAgo": 72
+      "daysAgo": 83
     },
     {
       "championId": 777,
@@ -160,7 +161,7 @@
       "name": "永恩",
       "total": 12,
       "lastSkin": "2026-10-07",
-      "daysAgo": 72
+      "daysAgo": 83
     },
     {
       "championId": 523,
@@ -168,7 +169,7 @@
       "name": "厄斐琉斯",
       "total": 7,
       "lastSkin": "2026-10-07",
-      "daysAgo": 72
+      "daysAgo": 83
     },
     {
       "championId": 141,
@@ -176,7 +177,7 @@
       "name": "凯隐",
       "total": 8,
       "lastSkin": "2026-10-07",
-      "daysAgo": 72
+      "daysAgo": 83
     },
     {
       "championId": 6,
@@ -184,7 +185,7 @@
       "name": "厄加特",
       "total": 8,
       "lastSkin": "2026-09-23",
-      "daysAgo": 86
+      "daysAgo": 97
     },
     {
       "championId": 800,
@@ -192,7 +193,7 @@
       "name": "梅尔",
       "total": 3,
       "lastSkin": "2026-09-23",
-      "daysAgo": 86
+      "daysAgo": 97
     },
     {
       "championId": 34,
@@ -200,7 +201,7 @@
       "name": "艾尼维亚",
       "total": 14,
       "lastSkin": "2026-09-23",
-      "daysAgo": 86
+      "daysAgo": 97
     },
     {
       "championId": 40,
@@ -208,7 +209,7 @@
       "name": "迦娜",
       "total": 18,
       "lastSkin": "2026-09-23",
-      "daysAgo": 86
+      "daysAgo": 97
     },
     {
       "championId": 18,
@@ -216,7 +217,7 @@
       "name": "崔丝塔娜",
       "total": 17,
       "lastSkin": "2026-09-10",
-      "daysAgo": 99
+      "daysAgo": 110
     },
     {
       "championId": 61,
@@ -224,7 +225,7 @@
       "name": "奥莉安娜",
       "total": 14,
       "lastSkin": "2026-09-10",
-      "daysAgo": 99
+      "daysAgo": 110
     },
     {
       "championId": 16,
@@ -232,7 +233,7 @@
       "name": "索拉卡",
       "total": 18,
       "lastSkin": "2026-08-26",
-      "daysAgo": 114
+      "daysAgo": 125
     },
     {
       "championId": 222,
@@ -240,7 +241,7 @@
       "name": "金克丝",
       "total": 15,
       "lastSkin": "2026-08-26",
-      "daysAgo": 114
+      "daysAgo": 125
     },
     {
       "championId": 147,
@@ -248,7 +249,7 @@
       "name": "萨勒芬妮",
       "total": 11,
       "lastSkin": "2026-08-26",
-      "daysAgo": 114
+      "daysAgo": 125
     },
     {
       "championId": 117,
@@ -256,7 +257,7 @@
       "name": "璐璐",
       "total": 14,
       "lastSkin": "2026-08-12",
-      "daysAgo": 128
+      "daysAgo": 139
     },
     {
       "championId": 887,
@@ -264,7 +265,7 @@
       "name": "格温",
       "total": 6,
       "lastSkin": "2026-08-12",
-      "daysAgo": 128
+      "daysAgo": 139
     },
     {
       "championId": 200,
@@ -272,7 +273,7 @@
       "name": "卑尔维斯",
       "total": 4,
       "lastSkin": "2026-08-12",
-      "daysAgo": 128
+      "daysAgo": 139
     },
     {
       "championId": 10,
@@ -280,7 +281,7 @@
       "name": "凯尔",
       "total": 18,
       "lastSkin": "2026-08-12",
-      "daysAgo": 128
+      "daysAgo": 139
     },
     {
       "championId": 12,
@@ -288,7 +289,7 @@
       "name": "阿利斯塔",
       "total": 16,
       "lastSkin": "2026-07-29",
-      "daysAgo": 142
+      "daysAgo": 153
     },
     {
       "championId": 53,
@@ -296,7 +297,7 @@
       "name": "布里茨",
       "total": 19,
       "lastSkin": "2026-07-29",
-      "daysAgo": 142
+      "daysAgo": 153
     },
     {
       "championId": 1,
@@ -304,7 +305,7 @@
       "name": "安妮",
       "total": 19,
       "lastSkin": "2026-07-29",
-      "daysAgo": 142
+      "daysAgo": 153
     },
     {
       "championId": 45,
@@ -312,7 +313,7 @@
       "name": "维迦",
       "total": 16,
       "lastSkin": "2026-07-29",
-      "daysAgo": 142
+      "daysAgo": 153
     },
     {
       "championId": 24,
@@ -320,7 +321,7 @@
       "name": "贾克斯",
       "total": 17,
       "lastSkin": "2026-07-29",
-      "daysAgo": 142
+      "daysAgo": 153
     },
     {
       "championId": 33,
@@ -328,7 +329,7 @@
       "name": "拉莫斯",
       "total": 12,
       "lastSkin": "2026-07-29",
-      "daysAgo": 142
+      "daysAgo": 153
     },
     {
       "championId": 799,
@@ -336,7 +337,7 @@
       "name": "安蓓萨",
       "total": 2,
       "lastSkin": "2026-07-15",
-      "daysAgo": 156
+      "daysAgo": 167
     },
     {
       "championId": 21,
@@ -344,7 +345,7 @@
       "name": "厄运小姐",
       "total": 23,
       "lastSkin": "2026-07-15",
-      "daysAgo": 156
+      "daysAgo": 167
     },
     {
       "championId": 804,
@@ -352,7 +353,7 @@
       "name": "芸阿娜",
       "total": 2,
       "lastSkin": "2026-07-15",
-      "daysAgo": 156
+      "daysAgo": 167
     },
     {
       "championId": 107,
@@ -360,7 +361,7 @@
       "name": "雷恩加尔",
       "total": 10,
       "lastSkin": "2026-07-15",
-      "daysAgo": 156
+      "daysAgo": 167
     },
     {
       "championId": 5,
@@ -368,7 +369,7 @@
       "name": "赵信",
       "total": 12,
       "lastSkin": "2026-07-15",
-      "daysAgo": 156
+      "daysAgo": 167
     },
     {
       "championId": 3,
@@ -376,7 +377,7 @@
       "name": "加里奥",
       "total": 11,
       "lastSkin": "2026-07-15",
-      "daysAgo": 156
+      "daysAgo": 167
     },
     {
       "championId": 202,
@@ -384,7 +385,7 @@
       "name": "烬",
       "total": 13,
       "lastSkin": "2026-06-24",
-      "daysAgo": 177
+      "daysAgo": 188
     },
     {
       "championId": 805,
@@ -392,7 +393,7 @@
       "name": "洛克",
       "total": 1,
       "lastSkin": "2026-06-24",
-      "daysAgo": 177
+      "daysAgo": 188
     },
     {
       "championId": 98,
@@ -400,7 +401,7 @@
       "name": "慎",
       "total": 13,
       "lastSkin": "2026-06-24",
-      "daysAgo": 177
+      "daysAgo": 188
     },
     {
       "championId": 893,
@@ -408,7 +409,7 @@
       "name": "阿萝拉",
       "total": 3,
       "lastSkin": "2026-06-24",
-      "daysAgo": 177
+      "daysAgo": 188
     },
     {
       "championId": 166,
@@ -416,7 +417,7 @@
       "name": "阿克尚",
       "total": 4,
       "lastSkin": "2026-06-24",
-      "daysAgo": 177
+      "daysAgo": 188
     },
     {
       "championId": 63,
@@ -424,7 +425,7 @@
       "name": "布兰德",
       "total": 13,
       "lastSkin": "2026-06-10",
-      "daysAgo": 191
+      "daysAgo": 202
     },
     {
       "championId": 7,
@@ -432,7 +433,7 @@
       "name": "乐芙兰",
       "total": 14,
       "lastSkin": "2026-06-10",
-      "daysAgo": 191
+      "daysAgo": 202
     },
     {
       "championId": 910,
@@ -440,7 +441,7 @@
       "name": "彗",
       "total": 3,
       "lastSkin": "2026-06-10",
-      "daysAgo": 191
+      "daysAgo": 202
     },
     {
       "championId": 131,
@@ -448,7 +449,7 @@
       "name": "黛安娜",
       "total": 16,
       "lastSkin": "2026-05-28",
-      "daysAgo": 204
+      "daysAgo": 215
     },
     {
       "championId": 14,
@@ -456,7 +457,7 @@
       "name": "赛恩",
       "total": 11,
       "lastSkin": "2026-05-28",
-      "daysAgo": 204
+      "daysAgo": 215
     },
     {
       "championId": 161,
@@ -464,7 +465,7 @@
       "name": "维克兹",
       "total": 7,
       "lastSkin": "2026-05-28",
-      "daysAgo": 204
+      "daysAgo": 215
     },
     {
       "championId": 420,
@@ -472,7 +473,7 @@
       "name": "俄洛伊",
       "total": 6,
       "lastSkin": "2026-05-28",
-      "daysAgo": 204
+      "daysAgo": 215
     },
     {
       "championId": 89,
@@ -480,7 +481,7 @@
       "name": "蕾欧娜",
       "total": 18,
       "lastSkin": "2026-05-28",
-      "daysAgo": 204
+      "daysAgo": 215
     },
     {
       "championId": 39,
@@ -488,7 +489,7 @@
       "name": "艾瑞莉娅",
       "total": 16,
       "lastSkin": "2026-05-28",
-      "daysAgo": 204
+      "daysAgo": 215
     },
     {
       "championId": 133,
@@ -496,7 +497,7 @@
       "name": "奎因",
       "total": 7,
       "lastSkin": "2026-05-13",
-      "daysAgo": 219
+      "daysAgo": 230
     },
     {
       "championId": 427,
@@ -504,7 +505,7 @@
       "name": "艾翁",
       "total": 6,
       "lastSkin": "2026-05-13",
-      "daysAgo": 219
+      "daysAgo": 230
     },
     {
       "championId": 201,
@@ -512,7 +513,7 @@
       "name": "布隆",
       "total": 10,
       "lastSkin": "2026-04-30",
-      "daysAgo": 232
+      "daysAgo": 243
     },
     {
       "championId": 203,
@@ -520,7 +521,7 @@
       "name": "千珏",
       "total": 9,
       "lastSkin": "2026-04-29",
-      "daysAgo": 233
+      "daysAgo": 244
     },
     {
       "championId": 35,
@@ -528,7 +529,7 @@
       "name": "萨科",
       "total": 16,
       "lastSkin": "2026-04-29",
-      "daysAgo": 233
+      "daysAgo": 244
     },
     {
       "championId": 67,
@@ -536,7 +537,7 @@
       "name": "薇恩",
       "total": 19,
       "lastSkin": "2026-04-29",
-      "daysAgo": 233
+      "daysAgo": 244
     },
     {
       "championId": 15,
@@ -544,7 +545,7 @@
       "name": "希维尔",
       "total": 20,
       "lastSkin": "2026-04-15",
-      "daysAgo": 247
+      "daysAgo": 258
     },
     {
       "championId": 11,
@@ -552,7 +553,7 @@
       "name": "易",
       "total": 19,
       "lastSkin": "2026-04-15",
-      "daysAgo": 247
+      "daysAgo": 258
     },
     {
       "championId": 8,
@@ -560,7 +561,7 @@
       "name": "弗拉基米尔",
       "total": 14,
       "lastSkin": "2026-04-15",
-      "daysAgo": 247
+      "daysAgo": 258
     },
     {
       "championId": 154,
@@ -568,7 +569,7 @@
       "name": "扎克",
       "total": 7,
       "lastSkin": "2026-04-15",
-      "daysAgo": 247
+      "daysAgo": 258
     },
     {
       "championId": 82,
@@ -576,7 +577,7 @@
       "name": "莫德凯撒",
       "total": 13,
       "lastSkin": "2026-04-01",
-      "daysAgo": 261
+      "daysAgo": 272
     },
     {
       "championId": 711,
@@ -584,7 +585,7 @@
       "name": "薇古丝",
       "total": 4,
       "lastSkin": "2026-04-01",
-      "daysAgo": 261
+      "daysAgo": 272
     },
     {
       "championId": 113,
@@ -592,7 +593,7 @@
       "name": "瑟庄妮",
       "total": 14,
       "lastSkin": "2026-04-01",
-      "daysAgo": 261
+      "daysAgo": 272
     },
     {
       "championId": 50,
@@ -600,7 +601,7 @@
       "name": "斯维因",
       "total": 10,
       "lastSkin": "2026-04-01",
-      "daysAgo": 261
+      "daysAgo": 272
     },
     {
       "championId": 223,
@@ -608,7 +609,7 @@
       "name": "塔姆",
       "total": 7,
       "lastSkin": "2026-04-01",
-      "daysAgo": 261
+      "daysAgo": 272
     },
     {
       "championId": 950,
@@ -616,7 +617,7 @@
       "name": "纳亚菲利",
       "total": 4,
       "lastSkin": "2026-03-19",
-      "daysAgo": 274
+      "daysAgo": 285
     },
     {
       "championId": 19,
@@ -624,7 +625,7 @@
       "name": "沃里克",
       "total": 16,
       "lastSkin": "2026-03-19",
-      "daysAgo": 274
+      "daysAgo": 285
     },
     {
       "championId": 101,
@@ -632,7 +633,7 @@
       "name": "泽拉斯",
       "total": 9,
       "lastSkin": "2026-03-04",
-      "daysAgo": 289
+      "daysAgo": 300
     },
     {
       "championId": 57,
@@ -640,7 +641,7 @@
       "name": "茂凯",
       "total": 12,
       "lastSkin": "2026-03-04",
-      "daysAgo": 289
+      "daysAgo": 300
     },
     {
       "championId": 126,
@@ -648,7 +649,7 @@
       "name": "杰斯",
       "total": 12,
       "lastSkin": "2026-02-19",
-      "daysAgo": 302
+      "daysAgo": 313
     },
     {
       "championId": 136,
@@ -656,7 +657,7 @@
       "name": "奥瑞利安·索尔",
       "total": 6,
       "lastSkin": "2026-02-19",
-      "daysAgo": 302
+      "daysAgo": 313
     },
     {
       "championId": 55,
@@ -664,7 +665,7 @@
       "name": "卡特琳娜",
       "total": 19,
       "lastSkin": "2026-02-19",
-      "daysAgo": 302
+      "daysAgo": 313
     },
     {
       "championId": 164,
@@ -672,7 +673,7 @@
       "name": "卡蜜尔",
       "total": 8,
       "lastSkin": "2026-02-19",
-      "daysAgo": 302
+      "daysAgo": 313
     },
     {
       "championId": 876,
@@ -680,7 +681,7 @@
       "name": "莉莉娅",
       "total": 6,
       "lastSkin": "2026-02-19",
-      "daysAgo": 302
+      "daysAgo": 313
     },
     {
       "championId": 78,
@@ -688,7 +689,7 @@
       "name": "波比",
       "total": 13,
       "lastSkin": "2026-02-04",
-      "daysAgo": 317
+      "daysAgo": 328
     },
     {
       "championId": 350,
@@ -696,7 +697,7 @@
       "name": "悠米",
       "total": 10,
       "lastSkin": "2026-02-04",
-      "daysAgo": 317
+      "daysAgo": 328
     },
     {
       "championId": 115,
@@ -704,7 +705,7 @@
       "name": "吉格斯",
       "total": 12,
       "lastSkin": "2026-02-04",
-      "daysAgo": 317
+      "daysAgo": 328
     },
     {
       "championId": 51,
@@ -712,7 +713,7 @@
       "name": "凯特琳",
       "total": 20,
       "lastSkin": "2026-02-04",
-      "daysAgo": 317
+      "daysAgo": 328
     },
     {
       "championId": 22,
@@ -720,7 +721,7 @@
       "name": "艾希",
       "total": 20,
       "lastSkin": "2026-02-04",
-      "daysAgo": 317
+      "daysAgo": 328
     },
     {
       "championId": 516,
@@ -728,7 +729,7 @@
       "name": "奥恩",
       "total": 5,
       "lastSkin": "2026-01-22",
-      "daysAgo": 330
+      "daysAgo": 341
     },
     {
       "championId": 233,
@@ -736,7 +737,7 @@
       "name": "贝蕾亚",
       "total": 3,
       "lastSkin": "2026-01-22",
-      "daysAgo": 330
+      "daysAgo": 341
     },
     {
       "championId": 234,
@@ -744,7 +745,7 @@
       "name": "佛耶戈",
       "total": 7,
       "lastSkin": "2026-01-22",
-      "daysAgo": 330
+      "daysAgo": 341
     },
     {
       "championId": 360,
@@ -752,7 +753,7 @@
       "name": "莎弥拉",
       "total": 6,
       "lastSkin": "2026-01-22",
-      "daysAgo": 330
+      "daysAgo": 341
     },
     {
       "championId": 111,
@@ -760,7 +761,7 @@
       "name": "诺提勒斯",
       "total": 11,
       "lastSkin": "2026-01-08",
-      "daysAgo": 344
+      "daysAgo": 355
     },
     {
       "championId": 25,
@@ -768,7 +769,7 @@
       "name": "莫甘娜",
       "total": 18,
       "lastSkin": "2026-01-08",
-      "daysAgo": 344
+      "daysAgo": 355
     },
     {
       "championId": 119,
@@ -776,7 +777,7 @@
       "name": "德莱文",
       "total": 15,
       "lastSkin": "2026-01-08",
-      "daysAgo": 344
+      "daysAgo": 355
     },
     {
       "championId": 163,
@@ -784,7 +785,7 @@
       "name": "塔莉垭",
       "total": 6,
       "lastSkin": "2026-01-08",
-      "daysAgo": 344
+      "daysAgo": 355
     },
     {
       "championId": 31,
@@ -792,7 +793,7 @@
       "name": "科加斯",
       "total": 12,
       "lastSkin": "2026-01-08",
-      "daysAgo": 344
+      "daysAgo": 355
     },
     {
       "championId": 902,
@@ -800,7 +801,7 @@
       "name": "米利欧",
       "total": 3,
       "lastSkin": "2025-12-03",
-      "daysAgo": 380
+      "daysAgo": 391
     },
     {
       "championId": 901,
@@ -808,7 +809,7 @@
       "name": "斯莫德",
       "total": 3,
       "lastSkin": "2025-12-03",
-      "daysAgo": 380
+      "daysAgo": 391
     },
     {
       "championId": 221,
@@ -816,7 +817,7 @@
       "name": "泽丽",
       "total": 6,
       "lastSkin": "2025-12-03",
-      "daysAgo": 380
+      "daysAgo": 391
     },
     {
       "championId": 236,
@@ -824,7 +825,7 @@
       "name": "卢锡安",
       "total": 15,
       "lastSkin": "2025-12-03",
-      "daysAgo": 380
+      "daysAgo": 391
     },
     {
       "championId": 904,
@@ -832,7 +833,7 @@
       "name": "亚恒",
       "total": 1,
       "lastSkin": "2025-11-19",
-      "daysAgo": 394
+      "daysAgo": 405
     },
     {
       "championId": 62,
@@ -840,7 +841,7 @@
       "name": "孙悟空",
       "total": 9,
       "lastSkin": "2025-11-05",
-      "daysAgo": 408
+      "daysAgo": 419
     },
     {
       "championId": 99,
@@ -848,7 +849,7 @@
       "name": "拉克丝",
       "total": 22,
       "lastSkin": "2025-11-05",
-      "daysAgo": 408
+      "daysAgo": 419
     },
     {
       "championId": 122,
@@ -856,7 +857,7 @@
       "name": "德莱厄斯",
       "total": 15,
       "lastSkin": "2025-11-05",
-      "daysAgo": 408
+      "daysAgo": 419
     },
     {
       "championId": 112,
@@ -864,7 +865,7 @@
       "name": "维克托",
       "total": 8,
       "lastSkin": "2025-11-05",
-      "daysAgo": 408
+      "daysAgo": 419
     },
     {
       "championId": 72,
@@ -872,7 +873,7 @@
       "name": "斯卡纳",
       "total": 6,
       "lastSkin": "2025-10-22",
-      "daysAgo": 422
+      "daysAgo": 433
     },
     {
       "championId": 9,
@@ -880,7 +881,7 @@
       "name": "费德提克",
       "total": 12,
       "lastSkin": "2025-10-08",
-      "daysAgo": 436
+      "daysAgo": 447
     },
     {
       "championId": 127,
@@ -888,7 +889,7 @@
       "name": "丽桑卓",
       "total": 9,
       "lastSkin": "2025-10-08",
-      "daysAgo": 436
+      "daysAgo": 447
     },
     {
       "championId": 30,
@@ -896,7 +897,7 @@
       "name": "卡尔萨斯",
       "total": 10,
       "lastSkin": "2025-09-24",
-      "daysAgo": 450
+      "daysAgo": 461
     },
     {
       "championId": 26,
@@ -904,7 +905,7 @@
       "name": "基兰",
       "total": 8,
       "lastSkin": "2025-09-24",
-      "daysAgo": 450
+      "daysAgo": 461
     },
     {
       "championId": 150,
@@ -912,7 +913,7 @@
       "name": "纳尔",
       "total": 10,
       "lastSkin": "2025-09-10",
-      "daysAgo": 464
+      "daysAgo": 475
     },
     {
       "championId": 110,
@@ -920,7 +921,7 @@
       "name": "韦鲁斯",
       "total": 15,
       "lastSkin": "2025-09-10",
-      "daysAgo": 464
+      "daysAgo": 475
     },
     {
       "championId": 254,
@@ -928,7 +929,7 @@
       "name": "蔚",
       "total": 13,
       "lastSkin": "2025-09-10",
-      "daysAgo": 464
+      "daysAgo": 475
     },
     {
       "championId": 517,
@@ -936,7 +937,7 @@
       "name": "塞拉斯",
       "total": 9,
       "lastSkin": "2025-09-10",
-      "daysAgo": 464
+      "daysAgo": 475
     },
     {
       "championId": 555,
@@ -944,7 +945,7 @@
       "name": "派克",
       "total": 12,
       "lastSkin": "2025-09-10",
-      "daysAgo": 464
+      "daysAgo": 475
     },
     {
       "championId": 23,
@@ -952,7 +953,7 @@
       "name": "泰达米尔",
       "total": 14,
       "lastSkin": "2025-08-27",
-      "daysAgo": 478
+      "daysAgo": 489
     },
     {
       "championId": 59,
@@ -960,7 +961,7 @@
       "name": "嘉文四世",
       "total": 16,
       "lastSkin": "2025-08-27",
-      "daysAgo": 478
+      "daysAgo": 489
     },
     {
       "championId": 86,
@@ -968,7 +969,7 @@
       "name": "盖伦",
       "total": 16,
       "lastSkin": "2025-08-27",
-      "daysAgo": 478
+      "daysAgo": 489
     },
     {
       "championId": 114,
@@ -976,7 +977,7 @@
       "name": "菲奥娜",
       "total": 17,
       "lastSkin": "2025-08-13",
-      "daysAgo": 492
+      "daysAgo": 503
     },
     {
       "championId": 42,
@@ -984,7 +985,7 @@
       "name": "库奇",
       "total": 11,
       "lastSkin": "2025-08-13",
-      "daysAgo": 492
+      "daysAgo": 503
     },
     {
       "championId": 17,
@@ -992,7 +993,7 @@
       "name": "提莫",
       "total": 15,
       "lastSkin": "2025-07-30",
-      "daysAgo": 506
+      "daysAgo": 517
     },
     {
       "championId": 120,
@@ -1000,7 +1001,7 @@
       "name": "赫卡里姆",
       "total": 12,
       "lastSkin": "2025-07-16",
-      "daysAgo": 520
+      "daysAgo": 531
     },
     {
       "championId": 429,
@@ -1008,7 +1009,7 @@
       "name": "卡莉丝塔",
       "total": 6,
       "lastSkin": "2025-07-16",
-      "daysAgo": 520
+      "daysAgo": 531
     },
     {
       "championId": 76,
@@ -1016,7 +1017,7 @@
       "name": "奈德丽",
       "total": 16,
       "lastSkin": "2025-06-25",
-      "daysAgo": 541
+      "daysAgo": 552
     },
     {
       "championId": 43,
@@ -1024,7 +1025,7 @@
       "name": "卡尔玛",
       "total": 15,
       "lastSkin": "2025-06-25",
-      "daysAgo": 541
+      "daysAgo": 552
     },
     {
       "championId": 238,
@@ -1032,7 +1033,7 @@
       "name": "劫",
       "total": 14,
       "lastSkin": "2025-06-25",
-      "daysAgo": 541
+      "daysAgo": 552
     },
     {
       "championId": 895,
@@ -1040,7 +1041,7 @@
       "name": "尼菈",
       "total": 4,
       "lastSkin": "2025-06-11",
-      "daysAgo": 555
+      "daysAgo": 566
     },
     {
       "championId": 64,
@@ -1048,7 +1049,7 @@
       "name": "李青",
       "total": 19,
       "lastSkin": "2025-06-11",
-      "daysAgo": 555
+      "daysAgo": 566
     },
     {
       "championId": 58,
@@ -1056,7 +1057,7 @@
       "name": "雷克顿",
       "total": 15,
       "lastSkin": "2025-06-11",
-      "daysAgo": 555
+      "daysAgo": 566
     },
     {
       "championId": 13,
@@ -1064,7 +1065,7 @@
       "name": "瑞兹",
       "total": 14,
       "lastSkin": "2025-05-14",
-      "daysAgo": 583
+      "daysAgo": 594
     },
     {
       "championId": 4,
@@ -1072,7 +1073,7 @@
       "name": "崔斯特",
       "total": 17,
       "lastSkin": "2025-04-30",
-      "daysAgo": 597
+      "daysAgo": 608
     },
     {
       "championId": 29,
@@ -1080,7 +1081,7 @@
       "name": "图奇",
       "total": 14,
       "lastSkin": "2025-04-30",
-      "daysAgo": 597
+      "daysAgo": 608
     },
     {
       "championId": 432,
@@ -1088,7 +1089,7 @@
       "name": "巴德",
       "total": 8,
       "lastSkin": "2025-04-30",
-      "daysAgo": 597
+      "daysAgo": 608
     },
     {
       "championId": 143,
@@ -1096,7 +1097,7 @@
       "name": "婕拉",
       "total": 12,
       "lastSkin": "2025-04-30",
-      "daysAgo": 597
+      "daysAgo": 608
     },
     {
       "championId": 44,
@@ -1104,7 +1105,7 @@
       "name": "塔里克",
       "total": 7,
       "lastSkin": "2025-04-16",
-      "daysAgo": 611
+      "daysAgo": 622
     },
     {
       "championId": 90,
@@ -1112,7 +1113,7 @@
       "name": "玛尔扎哈",
       "total": 13,
       "lastSkin": "2025-04-16",
-      "daysAgo": 611
+      "daysAgo": 622
     },
     {
       "championId": 75,
@@ -1120,7 +1121,7 @@
       "name": "内瑟斯",
       "total": 13,
       "lastSkin": "2025-04-16",
-      "daysAgo": 611
+      "daysAgo": 622
     },
     {
       "championId": 54,
@@ -1128,7 +1129,7 @@
       "name": "墨菲特",
       "total": 14,
       "lastSkin": "2025-04-02",
-      "daysAgo": 625
+      "daysAgo": 636
     },
     {
       "championId": 497,
@@ -1136,7 +1137,7 @@
       "name": "洛",
       "total": 12,
       "lastSkin": "2025-03-19",
-      "daysAgo": 639
+      "daysAgo": 650
     },
     {
       "championId": 498,
@@ -1144,7 +1145,7 @@
       "name": "霞",
       "total": 12,
       "lastSkin": "2025-03-19",
-      "daysAgo": 639
+      "daysAgo": 650
     },
     {
       "championId": 91,
@@ -1152,7 +1153,7 @@
       "name": "泰隆",
       "total": 12,
       "lastSkin": "2025-03-05",
-      "daysAgo": 653
+      "daysAgo": 664
     },
     {
       "championId": 526,
@@ -1160,7 +1161,7 @@
       "name": "芮尔",
       "total": 4,
       "lastSkin": "2025-03-05",
-      "daysAgo": 653
+      "daysAgo": 664
     },
     {
       "championId": 134,
@@ -1168,7 +1169,7 @@
       "name": "辛德拉",
       "total": 13,
       "lastSkin": "2025-02-05",
-      "daysAgo": 681
+      "daysAgo": 692
     },
     {
       "championId": 32,
@@ -1176,7 +1177,7 @@
       "name": "阿木木",
       "total": 14,
       "lastSkin": "2025-02-05",
-      "daysAgo": 681
+      "daysAgo": 692
     },
     {
       "championId": 69,
@@ -1184,7 +1185,7 @@
       "name": "卡西奥佩娅",
       "total": 9,
       "lastSkin": "2025-01-23",
-      "daysAgo": 694
+      "daysAgo": 705
     },
     {
       "championId": 60,
@@ -1192,7 +1193,7 @@
       "name": "伊莉丝",
       "total": 10,
       "lastSkin": "2025-01-09",
-      "daysAgo": 708
+      "daysAgo": 719
     },
     {
       "championId": 888,
@@ -1200,7 +1201,7 @@
       "name": "烈娜塔 · 戈拉斯克",
       "total": 5,
       "lastSkin": "2025-01-09",
-      "daysAgo": 708
+      "daysAgo": 719
     },
     {
       "championId": 74,
@@ -1208,7 +1209,7 @@
       "name": "黑默丁格",
       "total": 9,
       "lastSkin": "2024-12-11",
-      "daysAgo": 737
+      "daysAgo": 748
     },
     {
       "championId": 27,
@@ -1216,7 +1217,7 @@
       "name": "辛吉德",
       "total": 12,
       "lastSkin": "2024-11-26",
-      "daysAgo": 752
+      "daysAgo": 763
     },
     {
       "championId": 80,
@@ -1224,7 +1225,7 @@
       "name": "潘森",
       "total": 13,
       "lastSkin": "2024-11-06",
-      "daysAgo": 772
+      "daysAgo": 783
     },
     {
       "championId": 48,
@@ -1232,7 +1233,7 @@
       "name": "特朗德尔",
       "total": 8,
       "lastSkin": "2024-10-09",
-      "daysAgo": 800
+      "daysAgo": 811
     },
     {
       "championId": 79,
@@ -1240,7 +1241,7 @@
       "name": "古拉加斯",
       "total": 14,
       "lastSkin": "2024-10-09",
-      "daysAgo": 800
+      "daysAgo": 811
     },
     {
       "championId": 20,
@@ -1248,7 +1249,7 @@
       "name": "努努和威朗普",
       "total": 12,
       "lastSkin": "2024-09-25",
-      "daysAgo": 814
+      "daysAgo": 825
     },
     {
       "championId": 412,
@@ -1256,7 +1257,7 @@
       "name": "锤石",
       "total": 16,
       "lastSkin": "2024-09-11",
-      "daysAgo": 828
+      "daysAgo": 839
     },
     {
       "championId": 268,
@@ -1264,7 +1265,7 @@
       "name": "阿兹尔",
       "total": 7,
       "lastSkin": "2024-09-11",
-      "daysAgo": 828
+      "daysAgo": 839
     },
     {
       "championId": 266,
@@ -1272,7 +1273,7 @@
       "name": "亚托克斯",
       "total": 13,
       "lastSkin": "2024-07-31",
-      "daysAgo": 870
+      "daysAgo": 881
     },
     {
       "championId": 421,
@@ -1280,7 +1281,7 @@
       "name": "雷克塞",
       "total": 5,
       "lastSkin": "2024-07-17",
-      "daysAgo": 884
+      "daysAgo": 895
     },
     {
       "championId": 105,
@@ -1288,7 +1289,7 @@
       "name": "菲兹",
       "total": 13,
       "lastSkin": "2024-06-26",
-      "daysAgo": 905
+      "daysAgo": 916
     },
     {
       "championId": 2,
@@ -1296,7 +1297,7 @@
       "name": "奥拉夫",
       "total": 11,
       "lastSkin": "2024-05-30",
-      "daysAgo": 932
+      "daysAgo": 943
     },
     {
       "championId": 56,
@@ -1304,7 +1305,7 @@
       "name": "魔腾",
       "total": 10,
       "lastSkin": "2024-05-01",
-      "daysAgo": 961
+      "daysAgo": 972
     },
     {
       "championId": 121,
@@ -1312,7 +1313,7 @@
       "name": "卡兹克",
       "total": 8,
       "lastSkin": "2024-03-20",
-      "daysAgo": 1003
+      "daysAgo": 1014
     },
     {
       "championId": 41,
@@ -1320,7 +1321,7 @@
       "name": "普朗克",
       "total": 12,
       "lastSkin": "2024-03-06",
-      "daysAgo": 1017
+      "daysAgo": 1028
     },
     {
       "championId": 104,
@@ -1328,7 +1329,7 @@
       "name": "格雷福斯",
       "total": 14,
       "lastSkin": "2024-02-22",
-      "daysAgo": 1030
+      "daysAgo": 1041
     },
     {
       "championId": 38,
@@ -1336,7 +1337,7 @@
       "name": "卡萨丁",
       "total": 9,
       "lastSkin": "2024-01-09",
-      "daysAgo": 1074
+      "daysAgo": 1085
     },
     {
       "championId": 68,
@@ -1344,7 +1345,7 @@
       "name": "兰博",
       "total": 6,
       "lastSkin": "2023-10-25",
-      "daysAgo": 1150
+      "daysAgo": 1161
     },
     {
       "championId": 36,
@@ -1352,7 +1353,7 @@
       "name": "蒙多医生",
       "total": 11,
       "lastSkin": "2023-09-13",
-      "daysAgo": 1192
+      "daysAgo": 1203
     },
     {
       "championId": 102,
@@ -1360,7 +1361,7 @@
       "name": "希瓦娜",
       "total": 8,
       "lastSkin": "2023-08-16",
-      "daysAgo": 1220
+      "daysAgo": 1231
     },
     {
       "championId": 77,
@@ -1368,7 +1369,7 @@
       "name": "乌迪尔",
       "total": 6,
       "lastSkin": "2023-05-03",
-      "daysAgo": 1325
+      "daysAgo": 1336
     },
     {
       "championId": 240,
@@ -1376,7 +1377,7 @@
       "name": "克烈",
       "total": 4,
       "lastSkin": "2023-04-06",
-      "daysAgo": 1352
+      "daysAgo": 1363
     },
     {
       "championId": 85,
@@ -1384,7 +1385,7 @@
       "name": "凯南",
       "total": 10,
       "lastSkin": "2023-02-24",
-      "daysAgo": 1393
+      "daysAgo": 1404
     }
   ]
 }
