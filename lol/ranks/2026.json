@@ -1932,7 +1932,7 @@
     "splashPath": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_uncentered_76.project_jade.jpg",
     "salesEndDate": "",
     "releaseDate": "2026-07-29",
-    "releaseVersion": "",
+    "releaseVersion": "26.15",
     "specialEventNotes": "",
     "totalSkinsCount": null,
     "currentRanking": null,
@@ -1942,7 +1942,12 @@
     "rankingPending": false,
     "registrationDate": "2026-12-11T12:12:04.622685",
     "acquisitionMethod": "other",
-    "acquisitionEndDate": ""
+    "acquisitionEndDate": "",
+    "emblemLabel": "",
+    "tencentPriceType": "",
+    "tencentPriceTypeChinese": "",
+    "rarity": "",
+    "acquisitionCustomLabel": "经典模式20场/蓝色精萃10w"
   },
   {
     "skinId": 53075,
