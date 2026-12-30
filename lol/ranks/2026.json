@@ -1999,7 +1999,7 @@
     "skinId": 1060,
     "skinName": "哥特萝莉 安妮 现代",
     "heroName": "",
-    "avatarUrl": "",
+    "avatarUrl": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_annie/skins/skin60/images/jade_annie_splash_tile_60.jpg",
     "tilePath": "/lol-game-data/assets/ASSETS/Characters/Jade_Annie/Skins/Skin60/Images/jade_annie_splash_tile_60.jpg",
     "splashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Annie/Skins/Skin60/Images/jade_annie_splash_centered_60.jpg",
     "salesEndDate": "",
@@ -2013,8 +2013,13 @@
     "coefficient": null,
     "rankingPending": false,
     "registrationDate": "2026-12-11T19:58:07.894971",
-    "acquisitionMethod": "bundleOnly",
-    "acquisitionEndDate": ""
+    "acquisitionMethod": "other",
+    "acquisitionEndDate": "",
+    "emblemLabel": "",
+    "tencentPriceType": "",
+    "tencentPriceTypeChinese": "",
+    "rarity": "",
+    "acquisitionCustomLabel": "经典模式通行证280礼包"
   },
   {
     "skinId": 136038,
