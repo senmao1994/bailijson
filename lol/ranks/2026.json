@@ -181,8 +181,9 @@
     "tencentPriceType": "",
     "tencentPriceTypeChinese": "",
     "rarity": "",
-    "acquisitionMethod": "free",
-    "rankingPending": false
+    "acquisitionMethod": "other",
+    "rankingPending": false,
+    "acquisitionCustomLabel": "2026春节活动赠送"
   },
   {
     "skinId": 157097,
