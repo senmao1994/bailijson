@@ -2066,7 +2066,7 @@
     "skinId": 12049,
     "skinName": "暗黑灵魂 阿利斯塔 现代",
     "heroName": "",
-    "avatarUrl": "",
+    "avatarUrl": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_alistar/skins/skin49/images/jade_alistar_splash_tile_49.jpg",
     "tilePath": "/lol-game-data/assets/ASSETS/Characters/Jade_Alistar/Skins/Skin49/Images/jade_alistar_splash_tile_49.jpg",
     "splashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Alistar/Skins/Skin49/Images/jade_alistar_splash_centered_49.jpg",
     "salesEndDate": "",
@@ -2080,8 +2080,13 @@
     "coefficient": null,
     "rankingPending": false,
     "registrationDate": "2026-12-11T19:58:07.894971",
-    "acquisitionMethod": "bundleOnly",
-    "acquisitionEndDate": ""
+    "acquisitionMethod": "other",
+    "acquisitionEndDate": "",
+    "emblemLabel": "",
+    "tencentPriceType": "",
+    "tencentPriceTypeChinese": "",
+    "rarity": "",
+    "acquisitionCustomLabel": "经典模式通行证608礼包"
   },
   {
     "skinId": 11116,
