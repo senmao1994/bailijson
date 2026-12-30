@@ -1,4 +1,5 @@
 {
+  "platform": "lol",
   "id": 40008,
   "name": "玉剑传说 风仙子",
   "roitName": "",
@@ -191,7 +192,7 @@
       "id": 40074,
       "name": "玉剑传说 风仙子 天璇",
       "sortName": "天璇",
-      "colorName": "",
+      "colorName": "冰蓝 / 粉紫",
       "tencent": {
         "price": 0,
         "priceType": "臻彩",
@@ -228,6 +229,5 @@
   ],
   "formsCount": 0,
   "forms": [],
-  "tiers": [],
-  "platform": "lol"
+  "tiers": []
 }
