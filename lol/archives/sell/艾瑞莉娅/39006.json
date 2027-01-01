@@ -1,4 +1,5 @@
 {
+  "platform": "lol",
   "id": 39006,
   "name": "玉剑传说 舞剑仙",
   "roitName": "",
@@ -304,7 +305,7 @@
       "id": 39044,
       "name": "玉剑传说 舞剑仙 空翠烟霏",
       "sortName": "空翠烟霏",
-      "colorName": "",
+      "colorName": "青绿色 / 金黄",
       "tencent": {
         "price": 0,
         "priceType": "",
@@ -342,13 +343,13 @@
       "id": 39073,
       "name": "玉剑传说 舞剑仙 瑶光",
       "sortName": "瑶光",
-      "colorName": "",
+      "colorName": "金黄 / 浅蓝色",
       "tencent": {
         "price": 0,
         "priceType": "臻彩",
         "priceStartDay": "2027年1月1日",
         "priceEndDay": "2027年1月31日",
-        "description": "幸运之门·召唤",
+        "description": "幸运之门 · 召唤抽奖",
         "hasFullGiftPack": false,
         "wildRiftSell": null,
         "ExquisitePath": "https://game.gtimg.cn/images/lol/act/a20230715chromahub/skin/site3-7731df6e-bd84-46b8-b1e4-6bc6f0c75b26.jpg"
@@ -379,6 +380,5 @@
   ],
   "formsCount": 0,
   "forms": [],
-  "tiers": [],
-  "platform": "lol"
+  "tiers": []
 }
