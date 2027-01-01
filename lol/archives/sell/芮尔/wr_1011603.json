@@ -42,8 +42,8 @@
   "chromas": [
     {
       "id": 101160301,
-      "name": "姜饼骑士 芮尔 炫彩 1",
-      "sortName": "炫彩 1",
+      "name": "姜饼骑士 可可 芮尔",
+      "sortName": "",
       "colorName": "",
       "tencent": {
         "price": 0,
@@ -68,9 +68,9 @@
         "priceEndDay": "",
         "description": ""
       },
-      "riotName": null,
+      "riotName": "",
       "wikiChroma": "1011603/rell/gingerbreadknight/Blue",
-      "chromasPath": null,
+      "chromasPath": "https://raw.githubusercontent.com/senmao1994/bailiGallery/main/heroes/rell/姜饼骑士 姜饼骑士 可可 芮尔 炫彩头像.png",
       "mythicIcon": null,
       "type": "normal",
       "borderPath": null,
