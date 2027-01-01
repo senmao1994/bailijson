@@ -1,9 +1,27 @@
 {
+  "videos": [
+    {
+      "id": "BV1gWhAzpEZD",
+      "bvid": "BV1gWhAzpEZD",
+      "title": "【英雄联盟】金鱼枫姬 莲华温泉 阿狸 神话幻想皮肤 正式版展示",
+      "pic": "http://i0.hdslb.com/bfs/archive/04f1d494259f4e32584efd60b3db679ecc5ca509.jpg",
+      "date": "2025-07-30",
+      "lastSync": 1784392060,
+      "skinName": "金鱼枫姬 莲华温泉 阿狸",
+      "category": "skin",
+      "platform": "lol",
+      "lolSkinId": "103089",
+      "videoVersion": "2.0",
+      "versionSource": "scan",
+      "fingerprint": "http://i0.hdslb.com/bfs/archive/04f1d494259f4e32584efd60b3db679ecc5ca509.jpg|0",
+      "coverEvidence": "offsetBadge"
+    }
+  ],
   "id": 103089,
   "name": "金鱼枫姬 莲华温泉 阿狸",
   "roitName": "After Hours Spirit Blossom Springs Ahri",
   "sortName": null,
-  "rarity": null,
+  "rarity": "神话",
   "raritySubType": null,
   "price": null,
   "priceUnit": null,
@@ -27,6 +45,7 @@
   },
   "tencentPrice": 40,
   "icon": "6913",
+  "emote": null,
   "tencent": {
     "price": 40,
     "priceType": "圣堂抽奖",
@@ -37,8 +56,9 @@
     "hasFullGiftPack": true
   },
   "chromas": [],
-  "formsCount": null,
+  "formsCount": 0,
   "forms": [],
+  "tiers": [],
   "version": {
     "push": "25.15",
     "update": "",
@@ -46,22 +66,5 @@
     "updateName": "",
     "video": ""
   },
-  "videos": [
-    {
-      "id": "BV1gWhAzpEZD",
-      "bvid": "BV1gWhAzpEZD",
-      "title": "【英雄联盟】金鱼枫姬 莲华温泉 阿狸 神话幻想皮肤 正式版展示",
-      "pic": "http://i0.hdslb.com/bfs/archive/04f1d494259f4e32584efd60b3db679ecc5ca509.jpg",
-      "date": "2025-07-30",
-      "lastSync": 1784392060,
-      "skinName": "金鱼枫姬 莲华温泉 阿狸",
-      "category": "skin",
-      "platform": "lol",
-      "lolSkinId": "103089",
-      "videoVersion": "2.0",
-      "versionSource": "scan",
-      "fingerprint": "http://i0.hdslb.com/bfs/archive/04f1d494259f4e32584efd60b3db679ecc5ca509.jpg|0",
-      "coverEvidence": "offsetBadge"
-    }
-  ]
+  "platform": "lol"
 }
