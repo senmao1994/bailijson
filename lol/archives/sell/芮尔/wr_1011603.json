@@ -1,0 +1,53 @@
+{
+  "id": 1011603,
+  "name": "姜饼骑士 芮尔",
+  "roitName": "Gingerbread Knight Rell",
+  "sortName": null,
+  "rarity": "其他",
+  "raritySubType": null,
+  "price": "450",
+  "priceUnit": "点券",
+  "skinline": null,
+  "universe": null,
+  "pushDate": null,
+  "series": null,
+  "backstory": "芮尔的回归适逢冰雪节庆典。她披满节庆装饰，化作孩子们的欢乐守卫，派送糖果与温暖。她的铠甲一向冰冷坚硬，却在此刻少见地衬出暖意。",
+  "accessories": [
+    "边框"
+  ],
+  "splashPath": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Rell_2.jpg",
+  "splashHDPath": "https://raw.githubusercontent.com/senmao1994/bailiGallery/main/heroes/rell/姜饼骑士 高清插画.jpg",
+  "squarePath": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/S_rell_skin02.png",
+  "circlePath": "https://cdn.jsdelivr.net/gh/senmao1994/bailiGallery@main/heroes/rell/姜饼骑士 头像.png",
+  "loadingPath": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1011603.png",
+  "roit": {
+    "price": 0,
+    "priceType": "",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": ""
+  },
+  "tencentPrice": 0,
+  "icon": "",
+  "emote": null,
+  "tencent": {
+    "price": 0,
+    "priceType": "",
+    "priceTypeChinese": "",
+    "priceStartDay": "",
+    "priceEndDay": "",
+    "description": "",
+    "hasFullGiftPack": false
+  },
+  "chromas": [],
+  "formsCount": 0,
+  "forms": [],
+  "tiers": [],
+  "version": {
+    "push": "7.3",
+    "update": "",
+    "updateChinese": "",
+    "updateName": "",
+    "video": ""
+  }
+}
