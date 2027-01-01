@@ -39,7 +39,56 @@
     "description": "",
     "hasFullGiftPack": false
   },
-  "chromas": [],
+  "chromas": [
+    {
+      "id": 101160301,
+      "name": "姜饼骑士 芮尔 炫彩 1",
+      "sortName": "炫彩 1",
+      "colorName": "",
+      "tencent": {
+        "price": 0,
+        "priceType": "",
+        "priceStartDay": "",
+        "priceEndDay": "",
+        "description": "",
+        "hasFullGiftPack": false,
+        "wildRiftSell": {
+          "startDate": "",
+          "endDate": "",
+          "description": "",
+          "activityTitle": "",
+          "price": "",
+          "priceUnit": "点券"
+        }
+      },
+      "roit": {
+        "price": 0,
+        "priceType": "",
+        "priceStartDay": "",
+        "priceEndDay": "",
+        "description": ""
+      },
+      "riotName": null,
+      "chromasPath": null,
+      "mythicIcon": null,
+      "type": "normal",
+      "borderPath": null,
+      "loadingMythicPath": null,
+      "splashMythicPath": null,
+      "modelPath": null,
+      "closeUpPath": null,
+      "emote": null,
+      "wildRiftSell": {
+        "startDate": "",
+        "endDate": "",
+        "description": "",
+        "activityTitle": "",
+        "price": "",
+        "priceUnit": "点券"
+      },
+      "colors": []
+    }
+  ],
   "formsCount": 0,
   "forms": [],
   "tiers": [],
