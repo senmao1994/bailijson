@@ -3,7 +3,7 @@
   "name": "姜饼骑士 芮尔",
   "roitName": "Gingerbread Knight Rell",
   "sortName": null,
-  "rarity": "其他",
+  "rarity": "特效",
   "raritySubType": null,
   "price": "450",
   "priceUnit": "点券",
@@ -57,7 +57,7 @@
           "endDate": "",
           "description": "",
           "activityTitle": "",
-          "price": "",
+          "price": "240",
           "priceUnit": "点券"
         }
       },
@@ -69,6 +69,7 @@
         "description": ""
       },
       "riotName": null,
+      "wikiChroma": "1011603/rell/gingerbreadknight/Blue",
       "chromasPath": null,
       "mythicIcon": null,
       "type": "normal",
@@ -83,7 +84,7 @@
         "endDate": "",
         "description": "",
         "activityTitle": "",
-        "price": "",
+        "price": "240",
         "priceUnit": "点券"
       },
       "colors": []
