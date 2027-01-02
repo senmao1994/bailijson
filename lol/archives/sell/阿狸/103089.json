@@ -21,6 +21,48 @@
   "id": 103089,
   "name": "金鱼枫姬 莲华温泉 阿狸",
   "roitName": "After Hours Spirit Blossom Springs Ahri",
+  "salesBatches": {
+    "version": 1,
+    "skinId": 103089,
+    "wr": false,
+    "selected": "original",
+    "entries": [
+      {
+        "id": "original",
+        "kind": "原登记",
+        "title": "",
+        "source": "原登记",
+        "fields": {
+          "售价": 40,
+          "方式": "圣堂抽奖",
+          "类型": "神话幻想",
+          "开始": "2025年7月31日版本更新后",
+          "结束": "2025年8月24日9:59",
+          "说明": "S阶皮肤，A阶奖池为灵魂莲华",
+          "含完全体礼包": true,
+          "自定义售价": "",
+          "单位": ""
+        }
+      },
+      {
+        "id": "1798878775576503",
+        "kind": "返场",
+        "title": "幸运之门·召唤",
+        "source": "https://lol.qq.com/news/detail.shtml?docid=10644039738432830151 https://lol.qq.com/act/a202701017998prizewheel/index.html?exchangeType=1&autoRefreshCookie=1&page=1&qd=true&zmGameId=lol",
+        "fields": {
+          "售价": 0,
+          "方式": "特殊获取",
+          "类型": "",
+          "开始": "2027年01月01日",
+          "结束": "2027年01月31日 23:59",
+          "说明": "首轮首次召唤免费，奖励随机。",
+          "含完全体礼包": false,
+          "自定义售价": "",
+          "单位": ""
+        }
+      }
+    ]
+  },
   "sortName": null,
   "rarity": "神话",
   "raritySubType": null,
