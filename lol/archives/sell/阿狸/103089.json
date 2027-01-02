@@ -17,6 +17,7 @@
       "coverEvidence": "offsetBadge"
     }
   ],
+  "platform": "lol",
   "id": 103089,
   "name": "金鱼枫姬 莲华温泉 阿狸",
   "roitName": "After Hours Spirit Blossom Springs Ahri",
@@ -36,6 +37,7 @@
   "centeredPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/skins/skin89/images/ahri_splash_centered_89.jpg",
   "loadingPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/skins/skin89/ahriloadscreen_89.jpg",
   "loadingSpecialEditionPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/skins/skin89/ahriloadscreen_89_le.jpg",
+  "emotePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/events/spiritblossom/onsen/4899_mythic_variant_onsen_ahri_emote_inventory.png",
   "roit": {
     "price": 40,
     "priceType": "圣堂抽奖",
@@ -65,6 +67,5 @@
     "updateChinese": "",
     "updateName": "",
     "video": ""
-  },
-  "platform": "lol"
+  }
 }
